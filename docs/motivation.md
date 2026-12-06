@@ -1,15 +1,17 @@
-# Why transport carbon needs an address
+# Why it matters: five problems in Finland
 
 {.msg}
 Five problems Finland faces in transport emissions; each one stays unsolved without knowing **where** and **for whom**.
+
+Colour key, as on every page:
 
 ```{include} _legend.md
 ```
 
 {.fine}
-Research links: {octicon}`check-circle` addressed by our published work · {octicon}`tools` ongoing · {octicon}`light-bulb` planned
+Research links: {octicon}`check-circle` covered by our published work · {octicon}`tools` ongoing · {octicon}`light-bulb` planned
 
-## 1 · Carbon has a price, but no address
+## 1 · Carbon is priced per tonne, but emissions differ by place and person
 
 ![](_static/icons/co2_bad.svg){.ico-lg}
 

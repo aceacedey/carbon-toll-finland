@@ -91,3 +91,14 @@ a.explain::after { content: "ⓘ"; font-size: 0.75em; margin-left: 0.15em; verti
 .explain-body .table-wrapper, .explain-body table { max-width: 100%; overflow-x: auto; }
 .explain-body table td:first-child { white-space: nowrap; }
 @media (max-width: 600px) { .explain-body table td:first-child { white-space: normal; } .explain-body { padding: .3em .8em .8em; } }
+
+/* Sidebar: short page labels in the colour of their start-page card */
+.sidebar-tree > ul > li.toctree-l1 > a.reference { border-left: 3px solid transparent; padding-left: calc(var(--sidebar-item-spacing-horizontal) - 3px); }
+.sidebar-tree > ul > li.toctree-l1:nth-child(1) > a.reference { color: var(--c-bad); border-left-color: var(--l-bad); }
+.sidebar-tree > ul > li.toctree-l1:nth-child(n+2):nth-child(-n+6) > a.reference { color: var(--c-fact); border-left-color: var(--l-fact); }
+.sidebar-tree > ul > li.toctree-l1:nth-child(7) > a.reference,
+.sidebar-tree > ul > li.toctree-l1:nth-child(9) > a.reference,
+.sidebar-tree > ul > li.toctree-l1:nth-child(10) > a.reference,
+.sidebar-tree > ul > li.toctree-l1:nth-child(11) > a.reference { color: var(--c-res); border-left-color: var(--l-res); }
+.sidebar-tree > ul > li.toctree-l1:nth-child(8) > a.reference { color: var(--c-good); border-left-color: var(--l-good); }
+.sidebar-tree > ul > li.toctree-l1:nth-child(12) { margin-top: .8rem; }

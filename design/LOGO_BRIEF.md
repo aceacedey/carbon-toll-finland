@@ -4,7 +4,7 @@ For a joint brainstorm by Claude and Codex, with Subhrasankha deciding. This fol
 
 ## The site
 
-*Carbon Toll* is an independent personal research website by Subhrasankha Dey (not funded by MAPICO or Aalto University). It tells the story of transport emissions in Finland through three missing dimensions: **places** (where emissions start), **people** (who travels, who fits a carbon budget) and **prices** (who pays for carbon prices, fuel rules and road taxes). Name: *Carbon Toll* — a toll is what a journey costs (Dupuit's 1844 bridge toll started transport economics) and also the damage it does. Subtitle: "Where travel emissions fall, and who pays." Tagline: "Carbon has a price, but no address."
+*Carbon Toll* is an independent personal research website by Subhrasankha Dey (not funded by MAPICO or Aalto University). It tells the story of transport emissions in Finland through three missing dimensions: **places** (where emissions start), **people** (who travels, who fits a carbon budget) and **prices** (who pays for carbon prices, fuel rules and road taxes). Name: *Carbon Toll* — a toll is what a journey costs (Dupuit's 1844 bridge toll started transport economics) and also the damage it does. Subtitle: "Travel-related carbon emissions in Finland: where they arise, who produces them, and who bears their cost."
 
 ## What the logo must say
 
@@ -28,7 +28,7 @@ One idea in one image: **a journey leaves carbon that lands somewhere and costs 
 | Trail to a price | a dotted route ending in a small coin or price tag | a trip has a carbon cost |
 | Hexagon trail | a route crossing two or three hexagons, one filled | emissions mapped by place (H3 grid) |
 | Toll gate | a toll barrier or toll booth over a road, with a CO2 cloud as the coin | travel pays a carbon toll at a place |
-| Address label | a luggage tag or postal label on a puff of CO2 | "carbon has a price, but no address" |
+| Place tag | a luggage tag on a puff of CO2 | emissions located by place and traveller |
 
 ## Process
 

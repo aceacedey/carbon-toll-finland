@@ -50,7 +50,7 @@ Makes the maps possible where phone data are missing
 - unit values for time, health and CO2 per measure
 
 {.fine}
-Fills gaps 1 and 2: the address of carbon costs
+Fills gaps 1 and 2: who bears carbon costs, and where
 :::
 ::::
 
@@ -58,4 +58,4 @@ Fills gaps 1 and 2: the address of carbon costs
 emissions → places → people → costs
 
 {.next}
-Next: [four questions planners should ask](unresolved.md).
+Next: [what is still open for planners](unresolved.md).

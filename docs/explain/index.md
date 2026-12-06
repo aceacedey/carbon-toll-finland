@@ -25,6 +25,11 @@ Every model, dataset and term that the pages open in a window. Each also works a
 - [Road network and timetables](network-data.md){.explain}
 - [Appraisal unit values](unit-values.md){.explain}
 
+## Economics
+
+- [externality](externality.md){.explain} · [cost-benefit analysis](cost-benefit.md){.explain} · [consumer surplus](consumer-surplus.md){.explain}
+- [carbon pricing](carbon-pricing.md){.explain} · [ETS2](ets2.md){.explain} · [social cost of carbon](social-cost-carbon.md){.explain}
+
 ## Terms
 
 - [vehicle-km](vehicle-km.md){.explain} · [passenger-km](passenger-km.md){.explain} · [tonne-km](tonne-km.md){.explain} · [emission factor](emission-factor.md){.explain}
@@ -53,6 +58,12 @@ phone-data
 grid-database
 network-data
 unit-values
+externality
+cost-benefit
+consumer-surplus
+carbon-pricing
+ets2
+social-cost-carbon
 vehicle-km
 passenger-km
 tonne-km

@@ -1,6 +1,6 @@
 # Carbon Toll · Finland
 
-The cost of travel emissions in Finland: where they fall, and who pays.
+Travel-related carbon emissions in Finland: where they arise, who produces them, and who bears their cost.
 
 A short website that tells how Finland counts, prices and models its transport emissions, what the MAPICO project at Aalto University added with trip-level estimates, and which questions remain open for planners. It is written in an icon-based teaching style, with little text, and every number on it comes from a paper or report listed on the References page.
 
@@ -38,7 +38,7 @@ Code (`docs/conf.py`, CSS, build files): MIT, see `LICENSE`. Text, tables and dr
 
 | Page | Question it answers |
 |---|---|
-| `motivation.md` | Why does transport carbon need an address? |
+| `motivation.md` | Why does it matter: five problems in Finland? |
 | `problem.md` | What do planners need, and what does each data source lack? |
 | `finland.md` | What has Finland done, 1990–2028? |
 | `economics.md` | How does economics value and price transport emissions? |

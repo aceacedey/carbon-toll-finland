@@ -1,32 +1,55 @@
 # Carbon Toll · Finland
 
-
 {.msg}
-The cost of travel emissions in **Finland**: **where** they fall, and **who pays**.
+Travel-related carbon emissions in **Finland**: where they arise, who produces them, and **who bears their cost**.
 
-Carbon has a price, but no address. Finland counts its transport emissions nationally, puts a price on fuel and forecasts what policies will do. What planners still cannot see clearly is **where** those emissions start, **who** travels behind them, and **who pays** when fuel, cars and roads get more expensive. My research builds that missing picture, trip by trip, from mobile-phone data, routing and life-cycle emission factors, so that cities and agencies can put measures where they cut the most carbon for the least cost and the fairest burden.
+## Why travel emissions are an economic problem
 
-::::{grid} 1 1 3 3
+Travel-related carbon emissions are an [external cost](explain/externality.md){.explain}, since the traveller pays for the fuel whereas the damage caused by the emitted carbon dioxide falls on others (Pigou 1920). Transport and environmental economics has therefore studied these emissions in two complementary ways. First, [cost-benefit analysis](explain/cost-benefit.md){.explain} values a change in travel against its cost to society, so that a tonne of CO₂ enters a project appraisal through an agreed unit value, next to travel time, safety and noise (Dupuit 1844; Schroten et al. 2019). Second, [carbon pricing](explain/carbon-pricing.md){.explain} makes the emitter pay for the damage, either through a tax or through a capped emissions market such as the EU's [ETS2](explain/ets2.md){.explain}, which will cover road fuels from 2028 (European Commission 2026). Since the Paris Agreement, the question has shifted from the damage caused by one more tonne, the [social cost of carbon](explain/social-cost-carbon.md){.explain} (Stern 2006), to the least costly way of meeting a reduction target, which is assessed in euros per tonne avoided.
+
+## How Finland measures and forecasts them
+
+In Finland, these emissions are counted and forecast with national models. The national inventory multiplies the [vehicle-kilometres](explain/vehicle-km.md){.explain} driven on each road category by [emission factors](explain/emission-factor.md){.explain}. Up to the 2025 submission, this was done with VTT's [LIISA](explain/liisa.md){.explain} and [LIPASTO](explain/lipasto.md){.explain}, and from the 2026 submission with Statistics Finland's [LIIKE](explain/liike.md){.explain} and [COPERT](explain/copert.md){.explain}. Scenario models such as VTT's [ELIISA](explain/eliisa.md){.explain} then project the vehicle fleet, its energy use and its greenhouse gases to 2050 under given policies (Markkanen et al. 2023; Statistics Finland 2026). However, these models work with totals by road category or by vehicle cohort. Hence, they do not show where the trips behind the emissions start, which travellers make them, or how the cost of a measure is shared between households and areas. Moreover, ELIISA contains no price-related variables, and its regional use allocates national measures to a region by its share of vehicle-kilometres (Markkanen et al. 2023, p. 13; Aittoniemi et al. 2023).
+
+This gap matters now because the instruments that Finland relies on act on people and places. Finland aims to halve domestic transport emissions by 2030 from the 2005 level, whereas road transport emissions rose by 2% in 2024 as the biofuel share fell (Statistics Finland 2026). Furthermore, ETS2 will add a carbon price to road fuel from 2028, and the EU has set up a Social Climate Fund because such a price is expected to fall unevenly on households (European Commission 2026).
+
+## Four questions this site follows
+
+::::{grid} 1 1 2 2
 :gutter: 3
 
-:::{grid-item-card} ![](_static/icons/building_fact.svg){.ico} Places
-:class-card: fact
-Which neighbourhoods emit most, and for which trips
-:::
-
-:::{grid-item-card} ![](_static/icons/walker_good.svg){.ico} People
-:class-card: good
-Who can travel within a climate budget, and who cannot
-:::
-
-:::{grid-item-card} ![](_static/icons/euro_research.svg){.ico} Prices
+:::{grid-item-card} ![](_static/icons/pin_research.svg){.ico} 1 · Where do travel emissions arise?
 :class-card: research
-Who bears carbon prices, fuel rules and road taxes
+:link: mapico
+:link-type: doc
+by neighbourhood, transport mode and trip, rather than by road category
+:::
+
+:::{grid-item-card} ![](_static/icons/walker_research.svg){.ico} 2 · Who can travel within a climate target?
+:class-card: research
+:link: carbon_budget
+:link-type: doc
+which travellers can meet their weekly needs within a 2030 carbon budget, and which cannot
+:::
+
+:::{grid-item-card} ![](_static/icons/euro_research.svg){.ico} 3 · Who bears the cost of carbon pricing?
+:class-card: research
+:link: unresolved
+:link-type: doc
+the cost of ETS2 and fuel rules per household and per area
+:::
+
+:::{grid-item-card} ![](_static/icons/bus_research.svg){.ico} 4 · Which measures cut most for their cost, where?
+:class-card: research
+:link: unresolved
+:link-type: doc
+mode shift, electrification and pricing compared place by place, in euros per tonne
 :::
 ::::
 
-```{include} _legend.md
-```
+## Where my research fits
+
+To answer the first two questions, our MAPICO work at Aalto University estimates travel-related CO₂ trip by trip. [GEMMAT](explain/gemmat.md){.explain}, the hybrid bottom-up framework that we published in *Sustainable Cities and Society* (2026), combines origin–destination travel demand from Locomizer app-based mobile phone data, cross-checked with Telia mobile data, with life-cycle emission factors calibrated to Finland's energy mix. The trips are routed by mode, with r5r for public transport and the Digiroad network for cars, and the results are mapped at Uber H3 resolution 9. Building on these estimates, a carbon-budget framework developed with University College London tests whether each traveller can meet minimum weekly mobility needs within a Paris-aligned budget (Marín-Flores et al. 2026). However, neither study yet attaches costs or prices to the emissions it estimates. Thus, my next step is to link trip-level emissions with fuel costs, appraisal unit values and the ETS2 price, so that the cost of a measure can be compared by area and income group.
 
 ## Where we work
 
@@ -58,83 +81,92 @@ Helsinki · Turku · Tampere · Jyväskylä · Oulu, and 13 more cities to come
 ::::{grid} 1 2 2 3
 :gutter: 3
 
-:::{grid-item-card} {octicon}`flame;1.6em` Why it matters
+:::{grid-item-card} {octicon}`flame;1.6em` Why it matters: five problems in Finland
 :class-card: bad
 :link: motivation
 :link-type: doc
-Five problems Finland cannot solve without places and people
+each one needs to know where emissions arise and who bears the cost
 :::
 
-:::{grid-item-card} {octicon}`alert;1.6em` The data problem
+:::{grid-item-card} {octicon}`alert;1.6em` What planners need to know about travel emissions
 :class-card: fact
 :link: problem
 :link-type: doc
-What each data source sees, and misses
+what each data source sees, and what it misses
 :::
 
-:::{grid-item-card} {octicon}`history;1.6em` Finland so far
+:::{grid-item-card} {octicon}`history;1.6em` Finland's transport emissions policy, 1990–2028
 :class-card: fact
 :link: finland
 :link-type: doc
-Targets, measures and results, 1990–2028
+targets, measures and results
 :::
 
-:::{grid-item-card} {octicon}`law;1.6em` The economics
+:::{grid-item-card} {octicon}`law;1.6em` How economics values and prices transport emissions
 :class-card: fact
 :link: economics
 :link-type: doc
-Value a change, price the harm
+cost-benefit analysis and carbon pricing, with two worked examples
 :::
 
-:::{grid-item-card} {octicon}`cpu;1.6em` The models
+:::{grid-item-card} {octicon}`cpu;1.6em` How Finland counts and forecasts transport emissions
 :class-card: fact
 :link: models
 :link-type: doc
-How Finland counts and forecasts emissions
+the national inventory and the scenario models, step by step
 :::
 
 :::{grid-item-card} {octicon}`database;1.6em` Data in a nutshell
 :class-card: fact
 :link: data
 :link-type: doc
-What data exist, who holds them, open or paid
+what data exist, who holds them, open or paid
 :::
 
-:::{grid-item-card} {octicon}`location;1.6em` MAPICO
+:::{grid-item-card} {octicon}`location;1.6em` MAPICO: travel emissions trip by trip
 :class-card: research
 :link: mapico
 :link-type: doc
-What we have published: emissions trip by trip
+what we have published, in five Finnish city regions
 :::
 
-:::{grid-item-card} {octicon}`goal;1.6em` The carbon budget
+:::{grid-item-card} {octicon}`goal;1.6em` Can everyday travel fit a 2030 carbon budget?
 :class-card: good
 :link: carbon_budget
 :link-type: doc
-Can everyday travel fit 7 kg CO2e a week?
+7 kg CO2e per person per week, tested by travel mode
 :::
 
-:::{grid-item-card} {octicon}`tools;1.6em` Ongoing and planned
+:::{grid-item-card} {octicon}`tools;1.6em` What we are building next
 :class-card: research
 :link: ongoing
 :link-type: doc
-What we are building next, and which gap each fills
+ongoing and planned work, and which problem each answers
 :::
 
-:::{grid-item-card} {octicon}`question;1.6em` Still open
+:::{grid-item-card} {octicon}`question;1.6em` What is still open for planners
 :class-card: research
 :link: unresolved
 :link-type: doc
-Four questions planners should ask
+four gaps between questions 3 and 4 and an answer
 :::
 
-:::{grid-item-card} {octicon}`goal;1.6em` Goal
+:::{grid-item-card} {octicon}`goal;1.6em` Goal: emissions, costs and people in one picture
 :class-card: research
 :link: goal
 :link-type: doc
-Emissions, costs and people in one picture
+where this research is heading
 :::
 ::::
+
+## How to read these pages
+
+The cards and icons on every page use one colour key, so that a reader can tell at a glance whether a statement describes a problem, a possible improvement, an established fact or an open research task:
+
+```{include} _legend.md
+```
+
+Words marked with ⓘ, such as [LIISA](explain/liisa.md){.explain}, open a short explanation of a model, a dataset or a term, with its inputs, outputs, units and sources; closing it returns you to the same place.
 
 ::::{grid} 2 2 2 2
 :gutter: 2
@@ -164,25 +196,25 @@ The research shown here was done at Aalto University in the MAPICO project; *Car
 Subhrasankha Dey · postdoctoral researcher, GIST Lab, Department of Built Environment, Aalto University · December 2026 · [References](references.md) · [Credits](credits.md)
 
 {.next}
-Next: [why transport carbon needs an address](motivation.md).
+Next: [five problems that make these questions urgent in Finland](motivation.md).
 
 ```{toctree}
 :hidden:
 :maxdepth: 1
 
-motivation
-problem
-finland
-economics
-models
-data
-mapico
-carbon_budget
-ongoing
-unresolved
-goal
-references
-explain/index
-credits
-licence
+Why it matters <motivation>
+The data problem <problem>
+Finland so far <finland>
+The economics <economics>
+The models <models>
+Data in a nutshell <data>
+MAPICO <mapico>
+The carbon budget <carbon_budget>
+Ongoing and planned <ongoing>
+Still open <unresolved>
+Goal <goal>
+References <references>
+Explanations <explain/index>
+Credits <credits>
+Licence <licence>
 ```

@@ -28,5 +28,5 @@ One row is **people travelling between two small areas**, not a vehicle, a road 
 :::
 
 :::{dropdown} Compared with the national models
-[LIISA](liisa.md){.explain} and [ELIISA](eliisa.md){.explain} count driving by road category or vehicle cohort, without trips. GEMMAT adds origin, destination and mode, so emissions get an address. It does not model prices or behaviour; mode shifts are scenarios.
+[LIISA](liisa.md){.explain} and [ELIISA](eliisa.md){.explain} count driving by road category or vehicle cohort, without trips. GEMMAT adds origin, destination and mode, so that emissions can be located and attributed to travellers' areas. It does not model prices or behaviour; mode shifts are scenarios.
 :::
