@@ -1,7 +1,7 @@
 # Goal: emissions, costs and people in one picture
 
 {.msg}
-From **who travels where** to **what a measure changes**, and **what it costs whom**.
+The goal: link **who travels where** to **what a measure changes** and **what it costs whom**.
 
 ::::{grid} 1 1 3 3
 :gutter: 3

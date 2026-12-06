@@ -1,7 +1,7 @@
 # Finland's transport emissions policy, 1990–2028
 
 {.msg}
-From **counting** emissions, to **pricing** fuel, to **forecasting** measures: each step answered the limit of the one before.
+From **counting** emissions, to **pricing** fuel, to **forecasting** measures: each step answered a question that the step before could not.
 
 | | Year | What happened | What it added |
 |---|---|---|---|
@@ -31,7 +31,7 @@ Finland's emissions were counted by VTT for three decades; since 2026 Statistics
 
 :::{grid-item-card} {octicon}`stack;1.4em` Measures interact
 :class-card: fact
-Obligation, taxes, ETS2 and EU car standards overlap; VTT adds them in 300 random orders to share the effect
+Obligation, taxes, ETS2 and EU car standards overlap; VTT adds them in [300 random orders](explain/random-orders.md){.explain} to share the cut fairly between them
 :::
 
 :::{grid-item-card} {octicon}`clock;1.4em` Delay has a price

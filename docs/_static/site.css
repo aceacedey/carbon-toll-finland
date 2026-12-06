@@ -102,3 +102,35 @@ a.explain::after { content: "ⓘ"; font-size: 0.75em; margin-left: 0.15em; verti
 .sidebar-tree > ul > li.toctree-l1:nth-child(11) > a.reference { color: var(--c-res); border-left-color: var(--l-res); }
 .sidebar-tree > ul > li.toctree-l1:nth-child(8) > a.reference { color: var(--c-good); border-left-color: var(--l-good); }
 .sidebar-tree > ul > li.toctree-l1:nth-child(12) { margin-top: .8rem; }
+
+/* Teaching figures in the explanations (inline SVG). Categories are named in words in
+   each figure; colours follow the site key: red = emissions (harm), green = electric
+   (potential good), blue = models and energy (fact), grey = neutral objects. */
+.fig-wrap { margin: .7em auto 1em; max-width: 540px; }
+.fig-wrap figcaption { font-size: .85em; color: var(--color-foreground-muted); margin-top: .3em; text-align: left; }
+svg.fig { display: block; width: 100%; height: auto; font-family: inherit; }
+svg.fig text { fill: var(--color-foreground-primary); }
+svg.fig .t-mute { fill: var(--color-foreground-secondary); }
+svg.fig .t-fact { fill: var(--c-fact); } svg.fig .t-bad { fill: var(--c-bad); } svg.fig .t-good { fill: var(--c-good); }
+svg.fig .t-on { fill: #fff; }
+svg.fig .p-neutral { fill: var(--color-background-secondary); stroke: var(--color-background-border); }
+svg.fig .p-fact { fill: var(--b-fact); stroke: var(--l-fact); }
+svg.fig .p-bad { fill: var(--b-bad); stroke: var(--l-bad); }
+svg.fig .p-good { fill: var(--b-good); stroke: var(--l-good); }
+svg.fig .car .body { fill: #4A5866; } svg.fig .car .win { fill: #DCE6EE; } svg.fig .wheel { fill: #1F2328; }
+svg.fig .car.old .body { fill: #A3ADB6; }
+svg.fig .ev .body { fill: var(--c-good); } svg.fig .ev .win { fill: #E6F4EC; }
+svg.fig .person { fill: #4A5866; }
+svg.fig .pump rect { fill: #9A5B13; } svg.fig .pump .win { fill: #F6E3C8; } svg.fig .pump .hose { stroke: #9A5B13; }
+svg.fig .cloud { fill: var(--c-bad); } svg.fig .bolt { fill: var(--c-fact); }
+svg.fig .arr line { stroke: var(--color-foreground-secondary); } svg.fig .arr path { fill: var(--color-foreground-secondary); }
+svg.fig .road { fill: #C9CFD4; } svg.fig .lane { stroke: #fff; stroke-width: 2; }
+svg.fig .seg1 { fill: #5B6B79; } svg.fig .seg2 { fill: #7E8D99; } svg.fig .seg3 { fill: #A3AEB8; }
+svg.fig .brace { fill: none; stroke: var(--color-foreground-secondary); stroke-width: 1.5; }
+svg.fig .hex { fill: var(--color-background-secondary); stroke: var(--color-background-border); stroke-width: 1.2; }
+svg.fig .hex-o { fill: var(--b-bad); stroke: var(--c-bad); stroke-width: 2.2; }
+svg.fig .border { stroke: var(--color-foreground-secondary); stroke-width: 1.8; }
+svg.fig .trip-a { stroke: var(--c-bad); stroke-width: 3.5; fill: none; } svg.fig .trip-b { stroke: var(--c-fact); stroke-width: 3.5; fill: none; }
+svg.fig .pt { fill: var(--color-foreground-primary); }
+@media (prefers-color-scheme: dark) { body:not([data-theme="light"]) svg.fig .car .body { fill: #AEBBC8; } body:not([data-theme="light"]) svg.fig .car .win { fill: #33404B; } body:not([data-theme="light"]) svg.fig .wheel { fill: #E8ECEF; } body:not([data-theme="light"]) svg.fig .car.old .body { fill: #6B7782; } body:not([data-theme="light"]) svg.fig .person { fill: #AEBBC8; } body:not([data-theme="light"]) svg.fig .pump rect { fill: #E0A458; } body:not([data-theme="light"]) svg.fig .pump .hose { stroke: #E0A458; } body:not([data-theme="light"]) svg.fig .road { fill: #4A535B; } body:not([data-theme="light"]) svg.fig .lane { stroke: #9AA3AA; } body:not([data-theme="light"]) svg.fig .ev .win { fill: #1E3A2D; } }
+body[data-theme="dark"] svg.fig .car .body { fill: #AEBBC8; } body[data-theme="dark"] svg.fig .car .win { fill: #33404B; } body[data-theme="dark"] svg.fig .wheel { fill: #E8ECEF; } body[data-theme="dark"] svg.fig .car.old .body { fill: #6B7782; } body[data-theme="dark"] svg.fig .person { fill: #AEBBC8; } body[data-theme="dark"] svg.fig .pump rect { fill: #E0A458; } body[data-theme="dark"] svg.fig .pump .hose { stroke: #E0A458; } body[data-theme="dark"] svg.fig .road { fill: #4A535B; } body[data-theme="dark"] svg.fig .lane { stroke: #9AA3AA; } body[data-theme="dark"] svg.fig .ev .win { fill: #1E3A2D; }
