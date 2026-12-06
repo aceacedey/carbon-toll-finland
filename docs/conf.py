@@ -21,7 +21,14 @@ html_theme = "furo"
 html_title = "Carbon Toll · Finland"
 html_static_path = ["_static"]
 html_css_files = ["site.css"]
-html_js_files = ["explain_data.js", "explain.js"]   # explain_data.js is written after the build by _ext/explain_bundle.py
+# The explanation bundle is written after the build by _ext/explain_bundle.py, so Sphinx cannot add its
+# own version tag. Its file name carries a hash of docs/explain/*.md instead: when an explanation changes,
+# the name changes and browsers fetch the new file rather than an old cached copy.
+import glob, hashlib
+_here = os.path.dirname(os.path.abspath(__file__))
+_explain_v = hashlib.md5(b"".join(open(f, "rb").read() for f in sorted(glob.glob(os.path.join(_here, "explain", "*.md"))))).hexdigest()[:8]
+explain_data_file = f"explain_data_{_explain_v}.js"
+html_js_files = [explain_data_file, "explain.js"]
 html_logo = "_static/brand/logo.svg"     # placeholder: replace the file with the final Carbon Toll logo
 html_theme_options = {
     "navigation_with_keys": True,
