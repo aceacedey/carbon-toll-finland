@@ -84,5 +84,15 @@ The Explorer offers a carbon-budget view: from a chosen origin, the destinations
 {.fine}
 Sources: Marín-Flores, Dey, Zhang, Arcaute, Tenkanen (2026), preprint, [doi:10.5281/zenodo.23342365](https://doi.org/10.5281/zenodo.23342365); decent mobility: Arnz et al. (2025), *Energy Research & Social Science* 128, 104306. [References](references.md).
 
+## Credits for this research
+
+| | | |
+|---|---|---|
+| {octicon}`person` | **César Marín-Flores** (Aalto University) | conceived the carbon-budget and decent-mobility framework with Henrikki Tenkanen and built it; first author |
+| {octicon}`person` | **Xiuning Zhang** and **Elsa Arcaute** | University College London, Centre for Advanced Spatial Analysis (CASA); co-authors |
+| {octicon}`person` | **Henrikki Tenkanen** (Aalto University) | co-conceived the framework; leads the MAPICO project; co-author |
+| {octicon}`person` | **Subhrasankha Dey** (Aalto University) | co-author; the trip-level emission data for the Finnish city regions come from our [MAPICO](mapico.md) work |
+| {octicon}`trophy` | **Funding and data** | as acknowledged in the preprint |
+
 {.next}
 Next: [what we are building next](ongoing.md).

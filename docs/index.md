@@ -190,7 +190,7 @@ Words marked with ⓘ, such as [LIISA](explain/liisa.md){.explain}, open a short
 ::::
 
 {.fine}
-The research shown here was done at Aalto University in the MAPICO project; *Carbon Toll · Finland* is an independent personal project.
+*Carbon Toll · Finland* is an independent personal project. The [MAPICO](mapico.md) and [carbon-budget](carbon_budget.md) pages show joint research done at Aalto University, credited on those pages.
 
 {.fine}
 Subhrasankha Dey · postdoctoral researcher, GIST Lab, Department of Built Environment, Aalto University · December 2026 · [References](references.md) · [Credits](credits.md)

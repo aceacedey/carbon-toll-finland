@@ -121,5 +121,37 @@ Explore routed travel time, distance and life-cycle CO2 for **five Finnish city 
 - {octicon}`tag` no **costs** or **prices**: emissions only
 - {octicon}`sync` no **behavioural response**: shifts are scenarios, not predictions
 
+## Credits for this research
+
+| | | |
+|---|---|---|
+| {octicon}`person` | **Henrikki Tenkanen** | leads the GIST Lab and the MAPICO project; conceived the project, secured its funding and data; co-author of all three papers above |
+| {octicon}`person` | **César Marín-Flores** | co-author of the GEMMAT paper (*Sustainable Cities and Society*, 2026); first author of the carbon-budget preprint |
+| {octicon}`person` | **Ngoc Chau** | co-author of the 2024 AGILE paper |
+| {octicon}`person` | **Subhrasankha Dey** | first author of the GEMMAT paper; co-author of the 2024 AGILE paper and the carbon-budget preprint |
+| {octicon}`organization` | **Where** | GIST Lab, Department of Built Environment, School of Engineering, Aalto University |
+| {octicon}`trophy` | **Funding** | Research Council of Finland, MAPICO project (grant 354342) |
+| {octicon}`device-mobile` | **Mobile-phone data** | Locomizer; Telia Crowd Insights |
+| {octicon}`server` | **Computing** | CSC – IT Center for Science; Geoportti research infrastructure |
+
+::::{grid} 2 2 2 2
+:gutter: 2
+:class-container: logos
+
+:::{grid-item}
+```{image} _static/brand/aalto_logo.png
+:alt: Aalto University logo
+:width: 110px
+```
+:::
+
+:::{grid-item}
+```{image} _static/brand/mapico_logo.png
+:alt: MAPICO logo
+:width: 64px
+```
+:::
+::::
+
 {.next}
 Next: [can everyday travel fit a 2030 carbon budget?](carbon_budget.md)
