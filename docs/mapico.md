@@ -1,0 +1,125 @@
+# MAPICO: travel emissions trip by trip
+
+```{image} _static/brand/mapico_banner.jpg
+:alt: MAPICO banner: Mapping Commute Related Carbon Emissions with high spatial resolution
+:width: 100%
+:class: banner
+```
+
+{.msg}
+Combine **phone data**, **routing** and **life-cycle factors** to see emissions by **neighbourhood**, **mode** and **traveller**.
+
+{.fine}
+MAPICO: Mapping Commute Related Carbon Emissions with high spatial resolution · Aalto University, GIST Lab · funded by the Research Council of Finland (grant 354342)
+
+## The method in four steps
+
+{.fine}
+The [GEMMAT](explain/gemmat.md){.explain} method, step by step: what goes in, one record, and what comes out.
+
+::::{grid} 2 2 4 4
+:gutter: 2
+
+:::{grid-item-card} ![](_static/icons/phone_fact.svg){.ico} 1 · Demand
+:class-card: fact
+origin–destination trips from mobile-phone data
+:::
+
+:::{grid-item-card} ![](_static/icons/bus_good.svg){.ico} 2 · Routes
+:class-card: good
+car, public transport and bike routed on the real network
+:::
+
+:::{grid-item-card} ![](_static/icons/exhaust_bad.svg){.ico} 3 · Emissions
+:class-card: bad
+life-cycle factors per passenger-km
+:::
+
+:::{grid-item-card} ![](_static/icons/grid_research.svg){.ico} 4 · Map
+:class-card: research
+H3 hexagons; checked against municipal inventories
+:::
+::::
+
+## What we found
+
+::::{grid} 1 1 3 3
+:gutter: 3
+
+:::{grid-item-card} ![](_static/icons/car_bad.svg){.ico} Where · Helsinki region
+:class-card: bad
+{.bignum}
+over 50 ×
+
+suburban car emissions vs public-transport emissions; highest totals 10–20 km from the centre; hotspots in high-income, low-job-density areas
+
+{.fine}
+Dey, Marín-Flores, Tenkanen 2026, *Sustainable Cities and Society*
+:::
+
+:::{grid-item-card} ![](_static/icons/bike_good.svg){.ico} What a shift does · Otaniemi
+:class-card: good
+{.bignum}
+−9%
+
+commuting CO2 if car trips under 5 km were made by e-bike
+
+{.fine}
+Tenkanen, Chau, Dey 2024, *AGILE GIScience Series*
+:::
+
+:::{grid-item-card} ![](_static/icons/walker_good.svg){.ico} Who fits a 2030 carbon budget · four regions
+:class-card: good
+:link: carbon_budget
+:link-type: doc
+{.bignum}
+38%
+
+of 200,000+ users stay within budget even with a fully electric car; by bike, 98–100%
+
+{.fine}
+Marín-Flores, Dey, Zhang, Arcaute, Tenkanen 2026 · **see the carbon budget →**
+:::
+::::
+
+## The Mobility Explorer
+
+{.msg}
+Explore routed travel time, distance and life-cycle CO2 for **five Finnish city regions**, by **car**, **public transport** and **bike**, hexagon by hexagon.
+
+```{raw} html
+<div class="explorer-frame">
+  <iframe src="https://mapico-site.a3s.fi/index.html" title="MAPICO Mobility Explorer" loading="lazy" referrerpolicy="no-referrer" allow="fullscreen"></iframe>
+</div>
+```
+
+```{button-link} https://mapico-site.a3s.fi/index.html
+:color: primary
+:shadow:
+
+{octicon}`globe` Open the Mobility Explorer in a new window
+```
+
+## Publications
+
+| | Year | Publication | Status |
+|---|---|---|---|
+| [{octicon}`file`]{.research} | 2026 | Marín-Flores, C., **Dey, S.**, Zhang, X., Arcaute, E., Tenkanen, H. *Electrification fails to reconcile urban transport with 2030 climate targets.* [doi:10.5281/zenodo.23342365](https://doi.org/10.5281/zenodo.23342365) · notebook [doi:10.5281/zenodo.22945377](https://doi.org/10.5281/zenodo.22945377) | preprint; under review at *Nature Communications* |
+| [{octicon}`check-circle`]{.good} | 2026 | **Dey, S.**, Marín-Flores, C., Tenkanen, H. *A methodological framework for microscale mapping of carbon emissions from daily multimodal travel: application to the Helsinki Metropolitan Area.* Sustainable Cities and Society 140, 107226. [doi:10.1016/j.scs.2026.107226](https://doi.org/10.1016/j.scs.2026.107226) | published, open access |
+| [{octicon}`check-circle`]{.good} | 2024 | Tenkanen, H., Chau, N., **Dey, S.** *A data-driven approach for estimating travel-related carbon emissions with high spatial and temporal granularity.* AGILE GIScience Series 5, 45. [doi:10.5194/agile-giss-5-45-2024](https://doi.org/10.5194/agile-giss-5-45-2024) | published, open access |
+
+## Open code and data
+
+| | | |
+|---|---|---|
+| [{octicon}`code`]{.research} | **GEMMAT framework** | code of the published method · [github.com/AaltoGIS/GEMMAT-Framework](https://www.github.com/AaltoGIS/GEMMAT-Framework) |
+| [{octicon}`globe`]{.research} | **Mobility Explorer** | [mapico-site.a3s.fi](https://mapico-site.a3s.fi/index.html) · data CC BY 4.0, code MIT |
+| [{octicon}`tools`]{.research} | **In preparation** | the open data paper behind the Explorer; a paper on workplace-level mode-shift scenarios · [Ongoing and planned](ongoing.md) |
+
+## What MAPICO does not yet do
+
+- {octicon}`tag` no **costs** or **prices**: emissions only
+- {octicon}`sync` no **behavioural response**: shifts are scenarios, not predictions
+
+{.next}
+Next: [can everyday travel fit a 2030 carbon budget?](carbon_budget.md)

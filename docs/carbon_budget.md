@@ -1,0 +1,88 @@
+# Can everyday travel fit a 2030 carbon budget?
+
+{.msg}
+A personal **carbon budget** for travel: can each person reach the places they **need** each week without exceeding a **Paris-compatible** limit?
+
+{.fine}
+Concept and framework: César Marín-Flores and Henrikki Tenkanen, Aalto University, with Xiuning Zhang and Elsa Arcaute (UCL CASA) · routing and emission estimation: Subhrasankha Dey
+
+## The idea in four steps
+
+::::{grid} 1 2 2 4
+:gutter: 2
+
+:::{grid-item-card} ![](_static/icons/co2_bad.svg){.ico} 1 · Budget
+:class-card: fact
+1.5 °C pathways for Finland: passenger transport −72% to −85% by 2030
+
+{.bignum}
+7 kg CO2e
+
+per person per week (≈ 1 kg a day), from the milder −72%
+:::
+
+:::{grid-item-card} ![](_static/icons/home_fact.svg){.ico} 2 · Needs
+:class-card: fact
+**decent mobility**: the minimum trips for a full everyday life
+
+{.bignum}
+9 visits
+
+a week: 4 work or study · 2 social · 2 recreation · 1 shopping
+:::
+
+:::{grid-item-card} ![](_static/icons/phone_fact.svg){.ico} 3 · Real trips
+:class-card: fact
+destinations each person **actually** visits, from mobile-phone data, chained into tours from home
+:::
+
+:::{grid-item-card} ![](_static/icons/grid_research.svg){.ico} 4 · Test
+:class-card: research
+week's CO2 for those 9 visits ≤ 7 kg?
+
+answered **per person**, **per mode**, **per place**
+:::
+::::
+
+## What it shows · Helsinki, Tampere, Turku, Oulu · 200,000+ users
+
+| Mode | Typical week for 9 visits | Within 7 kg |
+|---|---|---|
+| ![](_static/icons/car_bad.svg){.ico} petrol or diesel car | about 20 kg (median) | **< 6%** |
+| ![](_static/icons/car_good.svg){.ico} electric car | median still above 7 kg | **38%** · 62% still over |
+| ![](_static/icons/bus_good.svg){.ico} public transport | 5–6 kg | **61%** (Oulu) to **70%** (Turku) |
+| ![](_static/icons/bike_good.svg){.ico} bike | mostly under 2 kg | **98–100%** |
+
+::::{grid} 1 1 3 3
+:gutter: 3
+
+:::{grid-item-card} {octicon}`location;1.4em` Place matters
+:class-card: fact
+public transport fits in the core, fails more often in suburbs
+:::
+
+:::{grid-item-card} {octicon}`graph;1.4em` Income matters
+:class-card: fact
+by public transport, 80–85% within budget in the lowest-income areas of Oulu and Turku; 40–55% in the highest
+:::
+
+:::{grid-item-card} {octicon}`alert;1.4em` Real trips matter
+:class-card: research
+assuming the **nearest** shop or park overstates compliance by **more than 20%** in all four cities
+:::
+::::
+
+## Why planners should care
+
+- {octicon}`arrow-right` turns a national target into a **test for each person and place**
+- {octicon}`arrow-right` shows where **electrification is not enough** and mode shift must carry the cut
+- {octicon}`arrow-right` keeps the **social floor**: cuts that still let people reach work, friends, nature and shops
+
+{.fine}
+The Explorer offers a carbon-budget view: from a chosen origin, the destinations reachable within the budget, by mode → [MAPICO](mapico.md).
+
+{.fine}
+Sources: Marín-Flores, Dey, Zhang, Arcaute, Tenkanen (2026), preprint, [doi:10.5281/zenodo.23342365](https://doi.org/10.5281/zenodo.23342365); decent mobility: Arnz et al. (2025), *Energy Research & Social Science* 128, 104306. [References](references.md).
+
+{.next}
+Next: [what we are building next](ongoing.md).

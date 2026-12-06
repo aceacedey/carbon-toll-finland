@@ -1,0 +1,80 @@
+# References
+
+{.msg}
+Every paper and report used on this site, grouped by **who made it**.
+
+## {octicon}`location` Our work (MAPICO, Aalto GIST Lab)
+
+- Dey, S., Marín-Flores, C., Tenkanen, H. (2026). A methodological framework for microscale mapping of carbon emissions from daily multimodal travel: application to the Helsinki Metropolitan Area. *Sustainable Cities and Society* 140, 107226. [doi:10.1016/j.scs.2026.107226](https://doi.org/10.1016/j.scs.2026.107226)
+- Tenkanen, H., Chau, N., Dey, S. (2024). A data-driven approach for estimating travel-related carbon emissions with high spatial and temporal granularity. *AGILE: GIScience Series* 5, 45. [doi:10.5194/agile-giss-5-45-2024](https://doi.org/10.5194/agile-giss-5-45-2024)
+- Marín-Flores, C., Dey, S., Zhang, X., Arcaute, E., Tenkanen, H. (2026). Electrification fails to reconcile urban transport with 2030 climate targets. Preprint, Zenodo; under review at *Nature Communications*. [doi:10.5281/zenodo.23342365](https://doi.org/10.5281/zenodo.23342365); notebook [doi:10.5281/zenodo.22945377](https://doi.org/10.5281/zenodo.22945377)
+- Arnz, M. et al. (2025). Quantifying minimum mobility and transport needs: the who, the where and the why. *Energy Research & Social Science* 128, 104306. (decent mobility)
+- MAPICO Mobility Explorer (2026). [mapico-site.a3s.fi](https://mapico-site.a3s.fi/index.html)
+
+## {octicon}`cpu` VTT Technical Research Centre of Finland
+
+- Mäkelä, K. et al. (2002). LIPASTO 2001: calculation system for traffic exhaust emissions and energy use in Finland. VTT.
+- Mäkelä, K. et al. (2002). LIISA 2001.1. VTT Research Notes 2177.
+- Mäkelä, K., Auvinen, H. (2009). LIPASTO unit emission database. VTT Symposium 262.
+- Mäkelä, K., Auvinen, H. (2012). Suomen tieliikenteen pakokaasupäästöt: LIISA 2011 laskentajärjestelmä. VTT-R-03246-12.
+- Mäkelä, K. et al. (2013). LIISA 2012. VTT-R-06355-13.
+- VTT (2009). ClimBus and RASTU reporting. VTT-R-04084-09.
+- VTT (2014). TransEco research programme 2009–2013, final report. VTT-R-04966-14.
+- Nylund, N.-O., Sipilä, K., Laurikko, J., Mäkelä, K., Hannula, I. (2015). Tieliikenteen 40 %:n hiilidioksidipäästöjen vähentäminen vuoteen 2030: käyttövoimavaihtoehdot ja niiden kansantaloudelliset vaikutukset. VTT-R-00752-15. [PDF](https://www.doria.fi/bitstream/handle/10024/162111/Tieliikenteen%2040%20hiilidioksidip%C3%A4%C3%A4st%C3%B6jen%20v%C3%A4hent%C3%A4minen%20vuoteen%202030%20K%C3%A4ytt%C3%B6voimavaihtoehdot%20ja%20niiden%20kansantaloudelliset%20vaikutukset%20(VTT%20Oy).pdf)
+- Lehtilä, A. et al. (2021). Carbon-neutral Finland 2035: scenarios with TIMES-VTT. Publications of the Finnish Government 2021:67.
+- Markkanen, J. (2022). Tieliikenteen kasvihuonekaasupäästövähennysten vaikutusarviot (memo and slides for Traficom). [Memo](https://traficom.fi/sites/default/files/media/publication/LIITE%201a.%20Tieliikenteen%20khk-p%C3%A4%C3%A4st%C3%B6v%C3%A4hennysten%20vaikutusarviot%202022-08-30%20Muistio.pdf) · [Slides](https://traficom.fi/sites/default/files/media/publication/LIITE%201b.%20Tieliikenteen%20khk-p%C3%A4%C3%A4st%C3%B6v%C3%A4hennysten%20vaikutusarviot%202022-08-30%20Esitys.pdf)
+- Markkanen, J., Lauhkonen, A., Niemi, J. (2023). Scenarios for greenhouse gas emissions and energy consumption of road transport in Finland. VTT Technology 413. [PDF](https://sarjaweb.vtt.fi/pdf/technology/2023/T413.pdf)
+- Aittoniemi, E., Markkanen, J., Itkonen, T., Lauhkonen, A. (2023). Tieliikenteen toimenpiteiden kasvihuonekaasupäästöjen vähennysten vaikutusarviot Helsingin seudulla. HSL 1/2023. [PDF](https://staticfiles.hsl.fi/globalassets/hsl/mal/mal-julkaisut/2023/tieliikenteen-toimenpiteiden-kasvihuonekaasupaastojen-vahennysten-vaikutusarviot-helsingin-seudulla.pdf)
+- Lauhkonen, A., Markkanen, J. et al. (2023). Tieliikenteen ajoneuvokanta- ja päästöennusteen päivitys 2023. VTT for Traficom. [PDF](https://publications.vtt.fi/julkaisut/muut/2023/Tieliikenne_PaastoPaivitys_2023.pdf)
+- Malin, F., Mesimäki, J., Aittoniemi, E. (2023). Speed limits: impact assessment and cost-benefit analysis. Väylävirasto publications 58/2023.
+- Aittoniemi, E., Itkonen, T., Lehtonen, E., Maasalo, I., Malin, F., Innamaa, S. (2024). Tieliikenteen automaation vaikutuksia. Traficom 10/2024. [PDF](https://traficom.fi/sites/default/files/media/file/Tieliikenteen_automaation_vaikutuksia_10_2024.pdf)
+- Markkanen, J., Aittoniemi, E. (2025). Liikenteen skenaariot (KEITO, ELIISA, TIMES). Slides, Syke Carbon-neutral Finland seminar, 27 May 2025. [PDF](https://hiilineutraalisuomi.syke.fi/wp-content/uploads/sites/8/2025/06/Markkanen_Liikenne_27052025.pdf)
+- Koljonen, T. et al. (eds) (2025). KEITO scenarios for the national energy and climate strategy. VTT Technology 442.
+- MODALES consortium (2023). Deliverable D6.4: impact assessment (with VTT tests modelled in COPERT). EU Horizon 2020.
+- VTT (30 November 2026). MACBETH: electric trucks and megawatt charging, news release.
+
+## {octicon}`organization` Finnish agencies and the Climate Panel
+
+- Ministry of Transport and Communications (2021). Roadmap to fossil-free transport.
+- Ministry of Transport and Communications (2021). [Forecast: road transport emissions to decrease slightly faster than anticipated](https://valtioneuvosto.fi/en/-/forecast-road-transport-emissions-to-decrease-slightly-faster-than-anticipated-the-reason-for-this-is-a-boost-in-the-popularity-of-electric-cars).
+- Ministry of Transport and Communications (2022). [Transport emissions can be halved by 2030 through national and EU measures](https://valtioneuvosto.fi/en/-/transport-emissions-can-be-halved-by-2030-through-national-and-eu-measures).
+- Ramboll for Traficom (2020). Tieliikenteen eri käyttövoimien ja polttoaineiden lähipäästöt, vaihe 1. Traficom 12/2020. [PDF](https://www.traficom.fi/sites/default/files/media/publication/2020-06-02_Tieliikenteen%20eri%20k%C3%A4ytt%C3%B6voimien%20ja%20polttoaineiden%20l%C3%A4hip%C3%A4%C3%A4st%C3%B6t_Vaihe%201_final_uusi.pdf)
+- Finnish Climate Change Panel (2024). Tieliikenteen päästövähennystoimet ja niiden vaikutukset. Report 1/2024. [PDF](https://ilmastopaneeli.fi/hallinta/wp-content/uploads/2024/08/ilmastopaneelin-raportti-1-2024-tieliikenteen-paastovahennystoimet-ja-niiden-vaikutukset.pdf)
+- Statistics Finland (2026). Greenhouse gas emissions in Finland 1990–2024: National Inventory Document to the UNFCCC.
+
+## {octicon}`database` Data sources
+
+- Traficom. [Ajoneuvojen avoin data (open data for vehicles)](https://avoindata.fi/data/en/dataset/ajoneuvojen-avoin-data), CC BY 4.0; FAQ of 24 January 2023.
+- Traficom. National Travel Survey (HLT) data request form Y129 (10/2021).
+- Statistics Finland. [Grid Database](https://stat.fi/en/services/statistical-data-services/geographic-data/grid-database) and its price list (checked 6 December 2026).
+- Mäkelä, K., Auvinen, H. (2009). [LIPASTO unit emission database](https://publications.vtt.fi/pdf/symposiums/2009/S262.pdf#page=136), VTT Symposium 262, pp. 134–142.
+- European Commission JRC. [COPERT model description](https://web.jrc.ec.europa.eu/policy-model-inventory/explore/models/model-copert/); Emisia, [COPERT licence agreement](https://www.copert.emisia.com/mediawiki/License_Agreement).
+- Natural Earth. Admin-0 countries, lakes and populated places (public domain), used for the map of Finland.
+
+## {octicon}`globe` EU and international
+
+- European Commission (2026). [About the ETS2: buildings, road transport and additional sectors](https://climate.ec.europa.eu/eu-action/carbon-markets/ets2-buildings-road-transport-and-additional-sectors_en).
+- European Commission (11 June 2026). [Commission welcomes agreement on key safeguards for the new emissions trading system for buildings and road transport](https://climate.ec.europa.eu/news-other-reads/news/commission-welcomes-agreement-key-safeguards-new-emissions-trading-system-buildings-and-road-2026-06-11_en).
+- Regulation (EU) 2023/955 establishing a Social Climate Fund. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2023/955/oj)
+- Schroten, A., de Bruyn, S. et al. (2019). Handbook on the External Costs of Transport, Version 2019. European Commission, DG MOVE. [CE Delft](https://cedelft.eu/publications/handbook-on-the-external-costs-of-transport-version-2019)
+- International Transport Forum (2020). Good to Go? Assessing the Environmental Performance of New Mobility. OECD/ITF.
+
+## {octicon}`flame` Motivation: carbon prices, budgets and taxes
+
+- World Bank (19 May 2026). [Direct carbon pricing covers nearly one third of global emissions](https://www.worldbank.org/en/news/press-release/2026/05/19/direct-carbon-pricing-covers-nearly-one-third-of-global-emissions). Press release, State and Trends of Carbon Pricing 2026.
+- US Environmental Protection Agency (2023). Report on the Social Cost of Greenhouse Gases: Estimates Incorporating Recent Scientific Advances. [Summary](https://www.globalelr.com/2024/01/epa-releases-updated-elevated-estimates-for-the-social-cost-of-greenhouse-gases/)
+- Eunews (20 January 2026). [Finland placed under the excessive deficit procedure](https://www.eunews.it/en/2026/01/20/finland-placed-under-the-excessive-deficit-procedure/).
+- Verkkouutiset (2026). [New road tax proposal would raise costs for EV drivers](https://www.verkkouutiset.fi/a/en/new-road-tax-proposal-would-raise-costs-for-ev-drivers/) (Palta proposal).
+- Ministry of Finance, Finland. [Voisiko liikenteen verotus perustua litrojen sijasta liikenteeseen?](https://vm.fi/-/voisiko-liikenteen-verotus-perustua-litrojen-sijasta-liikenteeseen-) Bulletin.
+- Statistics Finland (22 May 2026). [Greenhouse gases 2025](https://stat.fi/en/publication/cmg0dqrnn5sz007t73i2bqrnl) (instant preliminary estimate).
+- Regulation (EU) 2023/857 amending the Effort Sharing Regulation (EU) 2018/842. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2023/857/oj)
+- Regulation (EU) 2024/1257 on type-approval of motor vehicles with respect to their emissions (Euro 7). [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1257/oj)
+
+## {octicon}`book` Economics
+
+- Dupuit, J. (1844). De la mesure de l'utilité des travaux publics. *Annales des ponts et chaussées*.
+- Pigou, A. C. (1920). *The Economics of Welfare*. Macmillan.
+- Coase, R. H. (1960). The problem of social cost. *Journal of Law and Economics* 3, 1–44.
+- Dales, J. H. (1968). *Pollution, Property and Prices*. University of Toronto Press.
+- Goodwin, P., Dargay, J., Hanly, M. (2004). Elasticities of road traffic and fuel consumption with respect to price and income: a review. *Transport Reviews* 24(3), 275–292. [doi:10.1080/0144164042000181725](https://doi.org/10.1080/0144164042000181725)
+- Stern, N. (2006). *The Economics of Climate Change: The Stern Review*. HM Treasury.

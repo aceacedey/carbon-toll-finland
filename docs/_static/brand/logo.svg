@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Logo placeholder">
+  <!-- PLACEHOLDER for the Carbon Toll logo. Replace this file with the final logo (same name). -->
+  <rect x="4" y="4" width="112" height="112" rx="18" fill="none" stroke="#9AA7A2" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="60" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#6B7A75">logo</text>
+  <text x="60" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#9AA7A2">coming soon</text>
+</svg>
