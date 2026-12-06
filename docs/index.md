@@ -88,11 +88,11 @@ Helsinki · Turku · Tampere · Jyväskylä · Oulu, and 13 more cities to come
 ::::{grid} 1 2 2 3
 :gutter: 3
 
-:::{grid-item-card} {octicon}`flame;1.6em` Why it matters: five problems in Finland
+:::{grid-item-card} {octicon}`flame;1.6em` If petrol costs more, who pays, and who can change how they travel?
 :class-card: bad
 :link: motivation
 :link-type: doc
-each one needs to know where emissions arise and who bears the cost
+two households, the same price per litre, and the data that the answer needs
 :::
 
 :::{grid-item-card} {octicon}`alert;1.6em` What planners need to know about travel emissions
@@ -203,7 +203,7 @@ Words marked with ⓘ, such as [LIISA](explain/liisa.md){.explain}, open a short
 Subhrasankha Dey · postdoctoral researcher, GIST Lab, Department of Built Environment, Aalto University · December 2026 · [References](references.md) · [Credits](credits.md)
 
 {.next}
-Next: [five problems that make these questions urgent in Finland](motivation.md).
+Next: [if petrol costs more, who pays, and who can change how they travel?](motivation.md)
 
 ```{toctree}
 :hidden:
