@@ -1,9 +1,20 @@
 # How economics values and prices transport emissions
 
 {.msg}
-Economics handles transport emissions with two established tools, **cost-benefit analysis** and **carbon pricing**; Finland uses both.
+Economics has asked a new question about transport and its costs roughly once a generation; the latest, **who bears the cost of carbon, and where**, is the question this site follows.
 
-## One litre of petrol: who pays for its CO₂?
+The Finnish policy steps on the [previous page](finland.md), a carbon tax in 1990, a biofuel obligation from 2008, scenario models of the fleet and, from 2028, a carbon price on road fuel, rest on ideas that economics developed over almost two centuries. Each idea answered a question that the earlier ones could not, and each stopped at a limit that raised the next question. The figure shows the six questions in order; the sections below follow them, each with a Finnish example where one exists.
+
+```{raw} html
+<figure class="fig-wrap">
+<svg class="fig" viewBox="0 0 360 388" role="img" aria-labelledby="feras-t feras-d" xmlns="http://www.w3.org/2000/svg"><title id="feras-t">Six questions economics has asked about transport and its emissions, 1844 to 2028</title><desc id="feras-d">Six boxes in time order. 1844 to 1936: is a road or bridge worth its cost, answered with consumer surplus, the externality and cost-benefit analysis. 1950s to 1970s: how can many road projects be compared, with the value of travel time, unit values and discounting; in Finland, Väylävirasto's unit values. 1960s to 1990s: how can the polluter be made to pay, with a tax or tradable permits; Finland's first carbon tax in 1990. 1990s to 2015: what is a tonne of CO2 worth, with the social cost of carbon and the cost per tonne avoided; Finland's target-based value from the 2022 unit values. 2009 to 2020: why do measures fall short, with fleet standards, interactions and system models; Finland's fleet model linked to the economy in 2015. 2021 to 2028, open: who pays, and where, with ETS2 and the Social Climate Fund; costs by household and place are open.</desc><rect x="4" y="4" width="352" height="60" rx="10" class="p-fact"/><text x="14" y="22" font-size="11.5" text-anchor="start" font-weight="700" class="t-fact">1844–1936</text><text x="14" y="39" font-size="12.5" text-anchor="start" font-weight="700">Is a road or bridge worth its cost?</text><text x="14" y="55" font-size="11.5" text-anchor="start" class="t-mute">consumer surplus, externality, cost-benefit analysis</text><rect x="4" y="68" width="352" height="60" rx="10" class="p-fact"/><text x="14" y="86" font-size="11.5" text-anchor="start" font-weight="700" class="t-fact">1950s–70s</text><text x="14" y="103" font-size="12.5" text-anchor="start" font-weight="700">How can many road projects be compared?</text><text x="14" y="119" font-size="11.5" text-anchor="start" class="t-mute">value of travel time, unit values, discounting</text><text x="346" y="86" font-size="11" text-anchor="end" font-weight="700" class="t-fact">Finland: Väylävirasto's unit values</text><rect x="4" y="132" width="352" height="60" rx="10" class="p-fact"/><text x="14" y="150" font-size="11.5" text-anchor="start" font-weight="700" class="t-fact">1960s–90s</text><text x="14" y="167" font-size="12.5" text-anchor="start" font-weight="700">How can the polluter be made to pay?</text><text x="14" y="183" font-size="11.5" text-anchor="start" class="t-mute">a tax on the harm, or tradable permits</text><text x="346" y="150" font-size="11" text-anchor="end" font-weight="700" class="t-fact">Finland: the first carbon tax, 1990</text><rect x="4" y="196" width="352" height="60" rx="10" class="p-fact"/><text x="14" y="214" font-size="11.5" text-anchor="start" font-weight="700" class="t-fact">1990s–2015</text><text x="14" y="231" font-size="12.5" text-anchor="start" font-weight="700">What is a tonne of CO₂ worth?</text><text x="14" y="247" font-size="11.5" text-anchor="start" class="t-mute">social cost of carbon; cost per tonne avoided</text><text x="346" y="214" font-size="11" text-anchor="end" font-weight="700" class="t-fact">Finland: target-based CO₂ value, 2022 values</text><rect x="4" y="260" width="352" height="60" rx="10" class="p-fact"/><text x="14" y="278" font-size="11.5" text-anchor="start" font-weight="700" class="t-fact">2009–2020</text><text x="14" y="295" font-size="12.5" text-anchor="start" font-weight="700">Why do measures fall short?</text><text x="14" y="311" font-size="11.5" text-anchor="start" class="t-mute">fleet standards, interactions, system models</text><text x="346" y="278" font-size="11" text-anchor="end" font-weight="700" class="t-fact">Finland: fleet model linked to economy, 2015</text><rect x="4" y="324" width="352" height="60" rx="10" class="p-res"/><text x="14" y="342" font-size="11.5" text-anchor="start" font-weight="700" class="t-res">2021–2028</text><text x="14" y="359" font-size="12.5" text-anchor="start" font-weight="700">Who pays, and where?</text><text x="14" y="375" font-size="11.5" text-anchor="start" class="t-mute">ETS2 on road fuel, Social Climate Fund</text><text x="346" y="342" font-size="11" text-anchor="end" font-weight="700" class="t-res">open: costs by household and place</text></svg>
+<figcaption>Years are approximate and overlap; each box names the main tools of its period and, in blue, a Finnish example. The purple box is the question this site follows.</figcaption>
+</figure>
+```
+
+## 1844–1936 · Is a road or bridge worth its cost?
+
+Governments built roads, bridges and canals without a way to compare what they gave with what they cost. Dupuit (1844) therefore valued a bridge by what its users would be willing to pay, which is more than the toll they actually pay; the difference, the [consumer surplus](explain/consumer-surplus.md){.explain}, is still the basis on which transport benefits are measured, and comparing all such benefits with all costs became [cost-benefit analysis](explain/cost-benefit.md){.explain}. Pigou (1920) then showed that some costs fall on people outside the transaction, the [externalities](explain/externality.md){.explain}, and that a tax equal to such a cost would correct the choice. A litre of petrol shows the externality that matters here:
 
 ::::{grid} 1 1 3 3
 :gutter: 3
@@ -24,44 +35,12 @@ for the climate damage: an [externality](explain/externality.md){.explain}
 :::
 ::::
 
-## Cost-benefit analysis and carbon pricing
 
-::::{grid} 1 1 2 2
-:gutter: 3
+## 1950s–1970s · Comparing many road projects: travel time and unit values
 
-:::{grid-item-card} {octicon}`checklist;1.6em` [Cost-benefit analysis](explain/cost-benefit.md){.explain}
-:class-card: fact
-**Is a change worth what it costs society?**
+As car ownership grew, road programmes became too large to judge project by project, and appraisal was standardised so that projects could be ranked on one scale. Time saved by travellers was valued in euros per hour, future effects were discounted, and agreed [unit values](explain/unit-values.md){.explain} gave each effect a price per hour, per accident and later per tonne of pollutant; a handbook for the European Commission gives such values for EU countries (Schroten et al. 2019). In Finland, the Finnish Transport Infrastructure Agency (Väylävirasto) publishes the unit values used in national appraisals, and VTT's appraisal of a lower summer speed limit shows how carbon enters them.
 
-- 1844, Dupuit: users' gain above the toll, the [consumer surplus](explain/consumer-surplus.md){.explain}
-- all benefits − all costs, in €, discounted
-- [unit values](explain/unit-values.md){.explain}: € per hour, accident, tonne CO2
-:::
-
-:::{grid-item-card} {octicon}`tag;1.6em` [Carbon pricing](explain/carbon-pricing.md){.explain}
-:class-card: fact
-**How can the emitter be made to pay for the damage?**
-
-- 1920, Pigou: a **carbon tax** equal to the external cost; fixes the price
-- 1968, Dales: **cap-and-trade**, a fixed total of traded permits; fixes the quantity
-- from 2028: [ETS2](explain/ets2.md){.explain} for road fuels in the EU
-:::
-::::
-
-## One tonne of CO₂, four values in euros
-
-A tonne of CO₂ can be given four different euro values, and each answers a different question. The value used in a Finnish appraisal is the [unit value](explain/unit-values.md){.explain}; its basis changed from the energy-tax CO₂ price in the 2018 values to the European Investment Bank's shadow cost in the 2022 values ([Metsäranta et al. 2024, printed p. 13](https://www.doria.fi/bitstream/handle/10024/190638/vj_2024-81_978-952-405-232-0.pdf?sequence=5#page=13)).
-
-```{raw} html
-<figure class="fig-wrap">
-<svg class="fig" viewBox="0 0 360 362" role="img" aria-labelledby="f4ve-t f4ve-d" xmlns="http://www.w3.org/2000/svg"><title id="f4ve-t">One tonne of CO2 and four values in euros</title><desc id="f4ve-d">Three boxes ask different questions about one tonne of CO2: the social cost of carbon (how much damage it will do), the carbon price (what the emitter pays; Finland's 2018 unit values used the energy-tax CO2 price) and the cost per tonne avoided (what it costs to cut it to meet a target; Finland's 2022 unit values use the European Investment Bank's shadow cost). An arrow leads to the unit value used in an appraisal: 128 euros per tonne in 2022, 280 in 2030 and 900 in 2050, in 2022 prices.</desc><g transform="translate(8 2) scale(1.0)" class="cloud"><circle cx="7" cy="11" r="6"/><circle cx="14" cy="7" r="7"/><circle cx="21" cy="11" r="6"/><rect x="7" y="10" width="14" height="7"/></g><text x="44" y="20" font-size="13" text-anchor="start" font-weight="700">One tonne of CO₂: four values in euros</text><rect x="4" y="36" width="352" height="50" rx="10" class="p-fact"/><text x="14" y="54" font-size="12.5" text-anchor="start" font-weight="700" class="t-fact">Social cost of carbon</text><text x="14" y="70" font-size="12" text-anchor="start">How much damage will the tonne do?</text><text x="14" y="84" font-size="11.5" text-anchor="start" class="t-mute">estimated with climate–economy models</text><rect x="4" y="92" width="352" height="64" rx="10" class="p-fact"/><text x="14" y="110" font-size="12.5" text-anchor="start" font-weight="700" class="t-fact">Carbon price</text><text x="14" y="126" font-size="12" text-anchor="start">What does the emitter pay for it?</text><text x="14" y="140" font-size="11.5" text-anchor="start" class="t-mute">a tax, or a permit price (ETS2 from 2028)</text><text x="14" y="153" font-size="11.5" text-anchor="start" font-weight="700" class="t-fact">Finland's 2018 values: the energy-tax CO₂ price</text><rect x="4" y="162" width="352" height="64" rx="10" class="p-fact"/><text x="14" y="180" font-size="12.5" text-anchor="start" font-weight="700" class="t-fact">Cost per tonne avoided</text><text x="14" y="196" font-size="12" text-anchor="start">What does it cost to cut it, to meet a target?</text><text x="14" y="210" font-size="11.5" text-anchor="start" class="t-mute">computed for each measure</text><text x="14" y="223" font-size="11.5" text-anchor="start" font-weight="700" class="t-fact">Finland's 2022 values: the EIB's shadow cost</text><g class="arr"><line x1="180" y1="232" x2="180.0" y2="246.0" stroke-width="2"/><path d="M180 252L184.5 244.0L175.5 244.0Z"/></g><rect x="4" y="258" width="352" height="82" rx="10" class="p-neutral"/><rect x="4" y="258" width="352" height="82" rx="10" fill="none" class="border"/><text x="14" y="277" font-size="13" text-anchor="start" font-weight="700">Unit value in an appraisal</text><text x="14" y="294" font-size="12" text-anchor="start">What is the tonne worth in a cost-benefit analysis?</text><text x="14" y="313" font-size="12.5" text-anchor="start" font-weight="700" class="t-fact">Finland, 2022 values: €128 in 2022,</text><text x="14" y="330" font-size="12.5" text-anchor="start" font-weight="700" class="t-fact">€280 in 2030, €900 in 2050 (2022 prices)</text><text x="180" y="356" font-size="11.5" text-anchor="middle" class="t-mute">Guidance chooses which value a unit value is based on.</text></svg>
-<figcaption>€128, €280 and €900 per tonne are the 2022 unit values in 2022 prices (table 1). The other three values are not compared in numbers here, because they differ in year, currency and definition.</figcaption>
-</figure>
-```
-
-## Worked example 1 · carbon inside a Finnish CBA
-
-VTT assessed lowering the summer speed limit from 100 to 90 km/h on 304 km of selected road sections ([Malin, Mesimäki and Aittoniemi 2023, printed pp. 8–9](https://www.doria.fi/bitstream/handle/10024/187828/vj_2023-58_978-952-405-101-9.pdf?isAllowed=y&sequence=1#page=10)), using the transport agency's [unit values](explain/unit-values.md){.explain} of 2018 in their April 2022 update. The CO₂ bar is worth €0.06 million a year for 817 tonnes of CO₂ avoided a year, the central estimate in table 5 ([printed p. 14](https://www.doria.fi/bitstream/handle/10024/187828/vj_2023-58_978-952-405-101-9.pdf?isAllowed=y&sequence=1#page=16)).
+**Example: carbon inside a Finnish cost-benefit analysis.** VTT assessed lowering the summer speed limit from 100 to 90 km/h on 304 km of selected road sections ([Malin, Mesimäki and Aittoniemi 2023, printed pp. 8–9](https://www.doria.fi/bitstream/handle/10024/187828/vj_2023-58_978-952-405-101-9.pdf?isAllowed=y&sequence=1#page=10)), using the transport agency's [unit values](explain/unit-values.md){.explain} of 2018 in their April 2022 update. The CO₂ bar is worth €0.06 million a year for 817 tonnes of CO₂ avoided a year, the central estimate in table 5 ([printed p. 14](https://www.doria.fi/bitstream/handle/10024/187828/vj_2023-58_978-952-405-101-9.pdf?isAllowed=y&sequence=1#page=16)).
 
 ```{raw} html
 <figure class="fig-wrap">
@@ -88,7 +67,33 @@ Here + is a gain to society. The report counts **changes in costs**, so the same
 {.bignum}
 CO₂ ≈ 2.4% of the yearly benefits (0.06 of 2.49)
 
-## Worked example 2 · from a litre to a household's ETS2 cost
+
+The example also shows where this approach stops. Carbon is a small item next to safety and travel time, and a unit value is an average per hour, accident or tonne, so the appraisal says how large a cost is but not where or for whom it falls.
+
+## 1960s–1990s · Making the polluter pay: carbon taxes and tradable permits
+
+Smog, acid rain and lead in petrol made pollution a policy problem, and economists argued that uniform rules cut pollution at a higher cost than necessary. Two market tools followed from the externality idea, which together make up [carbon pricing](explain/carbon-pricing.md){.explain}: a tax equal to the damage fixes the price of emitting (Pigou 1920), whereas a cap on the total with tradable permits fixes the quantity and lets the price adjust (Coase 1960; Dales 1968). Finland introduced the world's first carbon tax on fossil fuels in 1990 ([IEA](https://www.iea.org/policies/3934-co2-tax-on-fossil-fuels)). However, the right price for a tonne of CO₂ remained unknown, because its damage is global and lasts for centuries.
+
+## 1990s–2015 · What is a tonne of CO₂ worth?
+
+Climate–economy models such as Nordhaus's DICE (1992) estimated the [social cost of carbon](explain/social-cost-carbon.md){.explain}, the damage of one more tonne. The Stern Review (2006) argued for early action, and its low discount rate started a lasting debate on how much future damage should count today. The Paris Agreement of 2015 then fixed a temperature target, so the question for policy shifted from the damage of a tonne to the cheapest way of meeting the target, which is measured by the cost per tonne avoided. A tonne of CO₂ therefore carries several euro values, each answering a different question:
+
+```{raw} html
+<figure class="fig-wrap">
+<svg class="fig" viewBox="0 0 360 362" role="img" aria-labelledby="f4ve-t f4ve-d" xmlns="http://www.w3.org/2000/svg"><title id="f4ve-t">One tonne of CO2 and four values in euros</title><desc id="f4ve-d">Three boxes ask different questions about one tonne of CO2: the social cost of carbon (how much damage it will do), the carbon price (what the emitter pays; Finland's 2018 unit values used the energy-tax CO2 price) and the cost per tonne avoided (what it costs to cut it to meet a target; Finland's 2022 unit values use the European Investment Bank's shadow cost). An arrow leads to the unit value used in an appraisal: 128 euros per tonne in 2022, 280 in 2030 and 900 in 2050, in 2022 prices.</desc><g transform="translate(8 2) scale(1.0)" class="cloud"><circle cx="7" cy="11" r="6"/><circle cx="14" cy="7" r="7"/><circle cx="21" cy="11" r="6"/><rect x="7" y="10" width="14" height="7"/></g><text x="44" y="20" font-size="13" text-anchor="start" font-weight="700">One tonne of CO₂: four values in euros</text><rect x="4" y="36" width="352" height="50" rx="10" class="p-fact"/><text x="14" y="54" font-size="12.5" text-anchor="start" font-weight="700" class="t-fact">Social cost of carbon</text><text x="14" y="70" font-size="12" text-anchor="start">How much damage will the tonne do?</text><text x="14" y="84" font-size="11.5" text-anchor="start" class="t-mute">estimated with climate–economy models</text><rect x="4" y="92" width="352" height="64" rx="10" class="p-fact"/><text x="14" y="110" font-size="12.5" text-anchor="start" font-weight="700" class="t-fact">Carbon price</text><text x="14" y="126" font-size="12" text-anchor="start">What does the emitter pay for it?</text><text x="14" y="140" font-size="11.5" text-anchor="start" class="t-mute">a tax, or a permit price (ETS2 from 2028)</text><text x="14" y="153" font-size="11.5" text-anchor="start" font-weight="700" class="t-fact">Finland's 2018 values: the energy-tax CO₂ price</text><rect x="4" y="162" width="352" height="64" rx="10" class="p-fact"/><text x="14" y="180" font-size="12.5" text-anchor="start" font-weight="700" class="t-fact">Cost per tonne avoided</text><text x="14" y="196" font-size="12" text-anchor="start">What does it cost to cut it, to meet a target?</text><text x="14" y="210" font-size="11.5" text-anchor="start" class="t-mute">computed for each measure</text><text x="14" y="223" font-size="11.5" text-anchor="start" font-weight="700" class="t-fact">Finland's 2022 values: the EIB's shadow cost</text><g class="arr"><line x1="180" y1="232" x2="180.0" y2="246.0" stroke-width="2"/><path d="M180 252L184.5 244.0L175.5 244.0Z"/></g><rect x="4" y="258" width="352" height="82" rx="10" class="p-neutral"/><rect x="4" y="258" width="352" height="82" rx="10" fill="none" class="border"/><text x="14" y="277" font-size="13" text-anchor="start" font-weight="700">Unit value in an appraisal</text><text x="14" y="294" font-size="12" text-anchor="start">What is the tonne worth in a cost-benefit analysis?</text><text x="14" y="313" font-size="12.5" text-anchor="start" font-weight="700" class="t-fact">Finland, 2022 values: €128 in 2022,</text><text x="14" y="330" font-size="12.5" text-anchor="start" font-weight="700" class="t-fact">€280 in 2030, €900 in 2050 (2022 prices)</text><text x="180" y="356" font-size="11.5" text-anchor="middle" class="t-mute">Guidance chooses which value a unit value is based on.</text></svg>
+<figcaption>€128, €280 and €900 per tonne are the 2022 unit values in 2022 prices (table 1). The other three values are not compared in numbers here, because they differ in year, currency and definition.</figcaption>
+</figure>
+```
+
+Finland followed this turn in its appraisal values. The 2018 unit values took the CO₂ price used for the energy tax, whereas the 2022 values follow the European Investment Bank's shadow cost of carbon, which reflects the cost of the cuts needed to meet the Paris targets ([Metsäranta et al. 2024, printed p. 13](https://www.doria.fi/bitstream/handle/10024/190638/vj_2024-81_978-952-405-232-0.pdf?sequence=5#page=13)).
+
+## 2009–2020 · Why measures fall short: fleet standards, interactions and system models
+
+Prices alone change travel slowly: the per cent change in fuel use or traffic for a 1% change in price, the price elasticity, is smaller in the short run than in the long run (Goodwin et al. 2004). Hence, the EU also set CO₂ standards for new cars, on average 130 g/km by 2015 ([Regulation 443/2009](https://eur-lex.europa.eu/eli/reg/2009/443/oj)), which act on the fleet rather than on the driver. Because such measures overlap, their effects cannot simply be added, and VTT has therefore added measures in [300 random orders](explain/random-orders.md){.explain} and averaged the results (Markkanen 2022). System models also linked the fleet with the economy: in 2015, VTT's fleet model [ALIISA](explain/aliisa.md){.explain} was linked with VATT's economic model [VATTAGE](explain/vattage.md){.explain} to estimate the economy-wide cost of a 40% cut in road CO₂ (Nylund et al. 2015). However, VTT's current scenario model [ELIISA](explain/eliisa.md){.explain} contains no price-related variables (Markkanen et al. 2023, p. 13), so a price instrument enters it only through assumed kilometres.
+
+## 2021–2028 · A carbon price on road fuel: who pays, and where?
+
+Finland aims to halve domestic transport emissions by 2030 from 2005, yet they rose in 2024 when less biofuel was blended into fuel (see the [start page](index.md)). The EU's main new instrument is [ETS2](explain/ets2.md){.explain}, a carbon price on road and building fuels from 2028, introduced together with a Social Climate Fund because the price is expected to fall unevenly on households ([European Commission](https://climate.ec.europa.eu/eu-action/carbon-markets/ets2-buildings-road-transport-and-additional-sectors_en)). How unevenly depends on how many litres a household buys, and that depends on where it lives and how it travels:
 
 ```{raw} html
 <figure class="fig-wrap">
@@ -109,53 +114,15 @@ CO₂ ≈ 2.4% of the yearly benefits (0.06 of 2.49)
 {.fine}
 €45 per tonne (in 2020 prices, adjusted for inflation) is the level above which extra ETS2 permits are released: a trigger, not a cap and not a forecast of the market price.
 
-## How the question changed, 1844–2028
 
-```{figure} _static/figs/economics_chain.png
-:alt: Six boxes: cost-benefit analysis from 1844, carbon pricing from 1920, standard unit values, a value per tonne (damage or cost per tonne avoided), the Finnish speed-limit appraisal of 2023, and the open question of who pays ETS2 costs, and where, from 2028.
-:width: 100%
+Neither the appraisal values nor the national models answer the question this raises: which households, in which places, will bear the cost.
 
-Economics first appraised changes with cost-benefit analysis, then priced the damage and set values per tonne; from 2028 the question is who pays, and where.
-```
+## The thread from 1844 to 2028
 
-::::{grid} 1 1 3 3
-:gutter: 3
-
-:::{grid-item-card} {octicon}`globe;1.4em` [Social cost of carbon](explain/social-cost-carbon.md){.explain}
-:class-card: fact
-damage of one more tonne; depends on the **discount rate** (Stern 2006)
-:::
-
-:::{grid-item-card} {octicon}`goal;1.4em` Cost-effectiveness
-:class-card: good
-€ per tonne avoided: the cheapest way to reach an agreed target
-:::
-
-:::{grid-item-card} {octicon}`people;1.4em` Fairness
-:class-card: research
-[ETS2](explain/ets2.md){.explain} and the Social Climate Fund: who bears the price?
-:::
-::::
-
-## Terms, with their Finnish names
-
-[externality](explain/externality.md){.explain} · *ulkoisvaikutus*
-: a cost one person's choice puts on others, unpaid
-
-[cost-benefit analysis](explain/cost-benefit.md){.explain} · *hankearviointi*
-: all benefits and costs to society in money, discounted
-
-[unit value](explain/unit-values.md){.explain} · *yksikköarvo*
-: agreed € value per hour, accident or tonne
-
-elasticity · *jousto*
-: the per cent change in demand for a 1% change in price; smaller in the short run (Goodwin et al. 2004)
-
-distribution obligation · *jakeluvelvoite*
-: minimum biofuel share that fuel sellers must blend
+Each step added a dimension that the one before lacked: the value of time, then the environment, then the climate, then the interaction of measures, and now the distribution of costs. The dimension still missing is **space and people**: where emissions and costs fall, and for whom. Answering that needs emissions estimated for trips and places, which the national models were not built to give; the next page shows what they count, and the [MAPICO](mapico.md) page shows how our work estimates emissions trip by trip.
 
 {.fine}
-Sources: Dupuit 1844; Pigou 1920; Dales 1968; Stern 2006; Goodwin et al. 2004; Schroten et al. 2019; Malin et al. 2023; Metsäranta et al. 2020 and 2024; European Commission 2026. 2.3 kg CO2 per litre of petrol is a general figure from fuel chemistry. [References](references.md).
+Sources: Dupuit 1844; Pigou 1920; Coase 1960; Dales 1968; Nordhaus 1992; Goodwin et al. 2004; Stern 2006; Schroten et al. 2019; Nylund et al. 2015; Markkanen 2022; Markkanen et al. 2023; Malin et al. 2023; Metsäranta et al. 2024; European Commission 2026. 2.3 kg CO₂ per litre of petrol is a general figure from fuel chemistry. [References](references.md).
 
 {.next}
 Next: [how Finland's models count and forecast](models.md).

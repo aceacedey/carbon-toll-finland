@@ -141,3 +141,4 @@ body[data-theme="dark"] svg.fig .car .body { fill: #AEBBC8; } body[data-theme="d
 .bottom-of-page .left-details .copyright, .bottom-of-page .left-details .last-updated { font-size: var(--font-size--small--2, .75rem); }
 svg.fig .bar-good { fill: var(--c-good); } svg.fig .bar-bad { fill: var(--c-bad); }
 svg.fig .sign-ring { fill: #C8102E; } svg.fig .sign-face { fill: #fff; } svg.fig text.sign-num { fill: #111; }
+svg.fig .p-res { fill: var(--b-res); stroke: var(--l-res); } svg.fig .t-res { fill: var(--c-res); }

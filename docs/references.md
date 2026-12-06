@@ -61,6 +61,8 @@ Every paper and report used on this site, grouped by **who made it**. Each has a
 - European Commission (11 June 2026). [Commission welcomes agreement on key safeguards for the new emissions trading system for buildings and road transport](https://climate.ec.europa.eu/news-other-reads/news/commission-welcomes-agreement-key-safeguards-new-emissions-trading-system-buildings-and-road-2026-06-11_en).
 - Regulation (EU) 2023/955 establishing a Social Climate Fund. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2023/955/oj)
 - Schroten, A., de Bruyn, S. et al. (2019). Handbook on the External Costs of Transport, Version 2019. European Commission, DG MOVE. [CE Delft](https://cedelft.eu/publications/handbook-on-the-external-costs-of-transport-version-2019)
+- Regulation (EC) No 443/2009 setting emission performance standards for new passenger cars. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2009/443/oj)
+- United Nations (2015). [The Paris Agreement](https://unfccc.int/process-and-meetings/the-paris-agreement). UNFCCC.
 - International Transport Forum (2020). Good to Go? Assessing the Environmental Performance of New Mobility. OECD/ITF. [Report page](https://www.itf-oecd.org/good-go-assessing-environmental-performance-new-mobility)
 
 ## {octicon}`flame` Motivation: carbon prices, budgets and taxes
@@ -87,4 +89,5 @@ Every paper and report used on this site, grouped by **who made it**. Each has a
 - Coase, R. H. (1960). The problem of social cost. *Journal of Law and Economics* 3, 1–44. [doi:10.1086/466560](https://doi.org/10.1086/466560)
 - Dales, J. H. (1968). *Pollution, Property and Prices*. University of Toronto Press. [2002 reprint, Edward Elgar](https://www.e-elgar.com/shop/pollution-property-and-prices)
 - Goodwin, P., Dargay, J., Hanly, M. (2004). Elasticities of road traffic and fuel consumption with respect to price and income: a review. *Transport Reviews* 24(3), 275–292. [doi:10.1080/0144164042000181725](https://doi.org/10.1080/0144164042000181725)
+- Nordhaus, W. D. (1992). An optimal transition path for controlling greenhouse gases. *Science* 258(5086), 1315–1319. [doi:10.1126/science.258.5086.1315](https://doi.org/10.1126/science.258.5086.1315)
 - Stern, N. (2006). *The Economics of Climate Change: The Stern Review*. HM Treasury. [Book edition, Cambridge University Press](https://www.cambridge.org/core/books/economics-of-climate-change/A1E0BBF2F0ED8E2E4142A9C878052204)
