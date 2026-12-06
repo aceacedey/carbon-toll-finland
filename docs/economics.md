@@ -3,7 +3,7 @@
 {.msg}
 Economics handles transport emissions with two established tools, **cost-benefit analysis** and **carbon pricing**; Finland uses both.
 
-## The starting point: one litre of petrol
+## One litre of petrol: who pays for its CO₂?
 
 ::::{grid} 1 1 3 3
 :gutter: 3
@@ -24,7 +24,7 @@ for the climate damage: an [externality](explain/externality.md){.explain}
 :::
 ::::
 
-## Two established tools
+## Cost-benefit analysis and carbon pricing
 
 ::::{grid} 1 1 2 2
 :gutter: 3
@@ -79,7 +79,7 @@ CO2 ≈ 2% of the benefits (0.06 of 2.49)
 {.fine}
 €45 per tonne (in 2020 prices, adjusted for inflation) is the level above which extra ETS2 permits are released: a trigger, not a cap and not a forecast of the market price.
 
-## From damage to target
+## How the question changed, 1844–2028
 
 ```{figure} _static/figs/economics_chain.png
 :alt: Six boxes: cost-benefit analysis from 1844, carbon pricing from 1920, standard unit values, the social cost of carbon, the Finnish speed-limit appraisal of 2023, and the open question of who pays ETS2 costs, and where, from 2028.

@@ -62,13 +62,19 @@ Every paper and report used on this site, grouped by **who made it**.
 ## {octicon}`flame` Motivation: carbon prices, budgets and taxes
 
 - World Bank (19 May 2026). [Direct carbon pricing covers nearly one third of global emissions](https://www.worldbank.org/en/news/press-release/2026/05/19/direct-carbon-pricing-covers-nearly-one-third-of-global-emissions). Press release, State and Trends of Carbon Pricing 2026.
-- US Environmental Protection Agency (2023). Report on the Social Cost of Greenhouse Gases: Estimates Incorporating Recent Scientific Advances. [Summary](https://www.globalelr.com/2024/01/epa-releases-updated-elevated-estimates-for-the-social-cost-of-greenhouse-gases/)
+- US Environmental Protection Agency (2023). Report on the Social Cost of Greenhouse Gases: Estimates Incorporating Recent Scientific Advances, table ES.1. [PDF](https://www.epa.gov/system/files/documents/2023-12/epa_scghg_2023_report_final.pdf)
 - Eunews (20 January 2026). [Finland placed under the excessive deficit procedure](https://www.eunews.it/en/2026/01/20/finland-placed-under-the-excessive-deficit-procedure/).
 - Verkkouutiset (2026). [New road tax proposal would raise costs for EV drivers](https://www.verkkouutiset.fi/a/en/new-road-tax-proposal-would-raise-costs-for-ev-drivers/) (Palta proposal).
-- Ministry of Finance, Finland. [Voisiko liikenteen verotus perustua litrojen sijasta liikenteeseen?](https://vm.fi/-/voisiko-liikenteen-verotus-perustua-litrojen-sijasta-liikenteeseen-) Bulletin.
+- Vanhanen, M. (13 October 2020). [Voisiko liikenteen verotus perustua litrojen sijasta liikenteeseen?](https://vm.fi/-/voisiko-liikenteen-verotus-perustua-litrojen-sijasta-liikenteeseen-) Column, Ministry of Finance, Finland (in Finnish).
+- Statistics Finland (22 May 2025). [Emissions in the energy sector fell by nearly 7 per cent in 2024](https://stat.fi/en/publication/cm193ucyn9cjn08w9tbxx6jdn) (instant preliminary estimate for 2024).
+- Statistics Finland (10 June 2025). [Share of biofuels in energy consumption in road transport in 2024](https://stat.fi/en/publication/cm1kpu6z8d86907w7zm7ln9m6).
 - Statistics Finland (22 May 2026). [Greenhouse gases 2025](https://stat.fi/en/publication/cmg0dqrnn5sz007t73i2bqrnl) (instant preliminary estimate).
 - Regulation (EU) 2023/857 amending the Effort Sharing Regulation (EU) 2018/842. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2023/857/oj)
 - Regulation (EU) 2024/1257 on type-approval of motor vehicles with respect to their emissions (Euro 7). [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1257/oj)
+- Pew Charitable Trusts (14 March 2024). [Pew applauds EU's first-of-its-kind legislation to tackle microplastics emissions from tyres](https://www.pewtrusts.org/en/about/news-room/press-releases-and-statements/2024/03/14/pew-applauds-eus-first-of-its-kind-legislation-to-tackle-microplastics-emissions-from-tyres).
+- European Commission. [Effort sharing 2021–2030: targets and flexibilities](https://climate.ec.europa.eu/eu-action/effort-sharing-member-states-emission-targets/effort-sharing-2021-2030-targets-and-flexibilities_en).
+- International Energy Agency. [CO2 tax on fossil fuels (Finland, 1990)](https://www.iea.org/policies/3934-co2-tax-on-fossil-fuels). Policies database.
+- Ministry of Economic Affairs and Employment (29 April 2022). [Jakeluvelvoitetta vuosina 2022 ja 2023 alentava lakiesitys lausunnolle](https://valtioneuvosto.fi/-/1410877/jakeluvelvoitetta-vuosina-2022-ja-2023-alentava-lakiesitys-lausunnolle) (in Finnish).
 
 ## {octicon}`book` Economics
 

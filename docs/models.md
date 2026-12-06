@@ -77,7 +77,7 @@ Helsinki region in 2040 vs 2005: −59% (WEM), −82% (WAM)
 {.fine}
 VTT for HSL (2023), printed p. 22; results of [scenarios, not predictions](explain/scenario.md){.explain}.
 
-## Where the models stop
+## Limits of the national models
 
 ::::{grid} 1 1 2 2
 :gutter: 3

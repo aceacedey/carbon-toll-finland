@@ -114,7 +114,7 @@ fuel and travel spending by household; incomes by person
 {.res}
 In this table, only MAPICO has a **people** column: the documented fleet and inventory models do not themselves give trip origins and destinations or who pays. Linking trip-level emissions to income is a prospective application, with the data needs listed below.
 
-## Data that would show the carbon toll better
+## Data still needed
 
 ::::{grid} 1 1 2 2
 :gutter: 3

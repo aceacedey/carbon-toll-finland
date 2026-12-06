@@ -6,7 +6,7 @@ A personal **carbon budget** for travel: can each person reach the places they *
 {.fine}
 Concept and framework: César Marín-Flores and Henrikki Tenkanen, Aalto University, with Xiuning Zhang and Elsa Arcaute (UCL CASA) · routing and emission estimation: Subhrasankha Dey
 
-## The idea in four steps
+## How the budget test works
 
 ::::{grid} 1 2 2 4
 :gutter: 2
@@ -44,7 +44,7 @@ answered **per person**, **per mode**, **per place**
 :::
 ::::
 
-## What it shows · Helsinki, Tampere, Turku, Oulu · 200,000+ users
+## Results for Helsinki, Tampere, Turku and Oulu
 
 | Mode | Typical week for 9 visits | Within 7 kg |
 |---|---|---|
@@ -72,7 +72,7 @@ assuming the **nearest** shop or park overstates compliance by **more than 20%**
 :::
 ::::
 
-## Why planners should care
+## Uses in planning
 
 - {octicon}`arrow-right` turns a national target into a **test for each person and place**
 - {octicon}`arrow-right` shows where **electrification is not enough** and mode shift must carry the cut

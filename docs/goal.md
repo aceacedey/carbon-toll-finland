@@ -22,7 +22,7 @@ open data and maps for cities, agencies and companies
 :::
 ::::
 
-## What I bring
+## My skills for this work
 
 | | | |
 |---|---|---|
@@ -31,7 +31,7 @@ open data and maps for cities, agencies and companies
 | [{octicon}`people`]{.fact} | **Partners** | Aalto GIST Lab; UCL Centre for Advanced Spatial Analysis (CASA); mobile-phone data from Locomizer and Telia |
 | [{octicon}`mortar-board`]{.fact} | **Teaching** | GeoAI lectures at Aalto; this site follows the same icon-based style |
 
-## Find me
+## Contact
 
 | | |
 |---|---|

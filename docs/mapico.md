@@ -12,7 +12,7 @@ Combine **phone data**, **routing** and **life-cycle factors** to see emissions 
 {.fine}
 MAPICO: Mapping Commute Related Carbon Emissions with high spatial resolution · Aalto University, GIST Lab · funded by the Research Council of Finland (grant 354342)
 
-## The method in four steps
+## The GEMMAT method
 
 {.fine}
 The [GEMMAT](explain/gemmat.md){.explain} method, step by step: what goes in, one record, and what comes out.
@@ -41,7 +41,7 @@ H3 hexagons; checked against municipal inventories
 :::
 ::::
 
-## What we found
+## Results in the published papers
 
 ::::{grid} 1 1 3 3
 :gutter: 3
@@ -116,7 +116,7 @@ Explore routed travel time, distance and life-cycle CO2 for **five Finnish city 
 | [{octicon}`globe`]{.research} | **Mobility Explorer** | [mapico-site.a3s.fi](https://mapico-site.a3s.fi/index.html) · data CC BY 4.0, code MIT |
 | [{octicon}`tools`]{.research} | **In preparation** | the open data paper behind the Explorer; a paper on workplace-level mode-shift scenarios · [Ongoing and planned](ongoing.md) |
 
-## What MAPICO does not yet do
+## Limits of the MAPICO estimates
 
 - {octicon}`tag` no **costs** or **prices**: emissions only
 - {octicon}`sync` no **behavioural response**: shifts are scenarios, not predictions

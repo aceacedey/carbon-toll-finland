@@ -11,9 +11,9 @@ Travel-related carbon emissions are an [external cost](explain/externality.md){.
 
 In Finland, these emissions are counted and forecast with national models. The national emissions inventory, Finland's official yearly count, estimates the [vehicle-kilometres](explain/vehicle-km.md){.explain} that each type of vehicle drove on each type of road and the fuel sold, and converts them into emissions with [emission factors](explain/emission-factor.md){.explain}, the emissions per kilometre or per litre. Up to the 2025 submission, this was done with VTT's [LIISA](explain/liisa.md){.explain} and [LIPASTO](explain/lipasto.md){.explain}, and from the 2026 submission with Statistics Finland's [LIIKE](explain/liike.md){.explain} and [COPERT](explain/copert.md){.explain}. Scenario models such as VTT's [ELIISA](explain/eliisa.md){.explain} then project the vehicle fleet, its energy use and its greenhouse gases to 2050 under given policies (Markkanen et al. 2023; Statistics Finland 2026). However, these models work with totals, for example all passenger-car kilometres on main roads in one municipality, or all petrol cars built in one year. Hence, they do not show where the trips behind the emissions start, which travellers make them, or how the cost of a measure is shared between households and areas. Moreover, ELIISA contains no price-related variables, and its regional use allocates national measures to a region by its share of vehicle-kilometres (Markkanen et al. 2023, p. 13; Aittoniemi et al. 2023).
 
-This gap matters now because Finland's main instruments for cutting transport emissions, such as fuel prices, the biofuel obligation and public transport, affect particular people in particular places. Finland aims to halve domestic transport emissions by 2030 from the 2005 level, whereas road transport emissions rose by 2% in 2024 as the biofuel share fell (Statistics Finland 2026). Furthermore, ETS2 will add a carbon price to road fuel from 2028, and the EU has set up a Social Climate Fund because such a price is expected to fall unevenly on households (European Commission 2026).
+This gap matters now because Finland's main instruments for cutting transport emissions, such as fuel prices, the biofuel obligation and public transport, affect particular people in particular places. Finland aims to halve domestic transport emissions by 2030 from the 2005 level ([Ministry of Transport and Communications 2022](https://valtioneuvosto.fi/en/-/transport-emissions-can-be-halved-by-2030-through-national-and-eu-measures)), whereas transport emissions rose by about 0.4 million tonnes of CO₂-equivalent in 2024, mainly because less biofuel was blended into fuel ([Statistics Finland 2025](https://stat.fi/en/publication/cm193ucyn9cjn08w9tbxx6jdn)). Furthermore, ETS2 will add a carbon price to road fuel from 2028, and the EU has set up a Social Climate Fund because such a price is expected to fall unevenly on households ([European Commission, ETS2](https://climate.ec.europa.eu/eu-action/carbon-markets/ets2-buildings-road-transport-and-additional-sectors_en)).
 
-## Four questions this site follows
+## Four research questions
 
 ::::{grid} 1 1 2 2
 :gutter: 3
@@ -47,11 +47,11 @@ mode shift, electrification and pricing compared place by place, in euros per to
 :::
 ::::
 
-## Where my research fits
+## My research on these questions
 
 To answer the first two questions, our MAPICO work at Aalto University estimates travel-related CO₂ trip by trip. [GEMMAT](explain/gemmat.md){.explain}, the hybrid bottom-up framework that we published in *Sustainable Cities and Society* (2026), combines origin–destination travel demand from Locomizer app-based mobile phone data, cross-checked with Telia mobile data, with life-cycle emission factors calibrated to Finland's energy mix. The trips are routed by mode, with r5r for public transport and the Digiroad network for cars, and the results are mapped at Uber H3 resolution 9. Building on these estimates, a carbon-budget framework developed with University College London tests whether each traveller can meet minimum weekly mobility needs within a Paris-aligned budget (Marín-Flores et al. 2026). However, neither study yet attaches costs or prices to the emissions it estimates. Thus, my next step is to link trip-level emissions with fuel costs, appraisal unit values and the ETS2 price, so that the cost of a measure can be compared by area and income group.
 
-## Where we work
+## Five Finnish city regions
 
 ::::{grid} 1 1 2 2
 :gutter: 3
@@ -76,7 +76,7 @@ Helsinki · Turku · Tampere · Jyväskylä · Oulu, and 13 more cities to come
 :::
 ::::
 
-## Start here
+## Pages of this site
 
 ::::{grid} 1 2 2 3
 :gutter: 3
@@ -159,7 +159,7 @@ where this research is heading
 :::
 ::::
 
-## How to read these pages
+## Colours and pop-up explanations
 
 The cards and icons on every page use one colour key, so that a reader can tell at a glance whether a statement describes a problem, a possible improvement, an established fact or an open research task:
 
