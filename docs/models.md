@@ -48,7 +48,7 @@ Statistics Finland · inventory from the **2026 submission** (LIPASTO models use
 :::
 ::::
 
-## Forecasting: what a policy would do
+## Test a policy scenario
 
 ::::{grid} 1 1 2 2
 :gutter: 3
@@ -58,7 +58,7 @@ Statistics Finland · inventory from the **2026 submission** (LIPASTO models use
 VTT, 2022 · vehicle cohorts → km → energy → fuel blend → GHG, to 2050 · open-source input data
 :::
 
-:::{grid-item-card} {octicon}`graph;1.6em` Before ELIISA
+:::{grid-item-card} {octicon}`graph;1.6em` Related models and studies
 :class-card: fact
 2015: fleet model [ALIISA](explain/aliisa.md){.explain} + economy model [VATTAGE](explain/vattage.md){.explain} · 2021: road inputs to [TIMES-VTT](explain/times-vtt.md){.explain} · 2025: the [KEITO](explain/keito.md){.explain} strategy scenarios
 :::
@@ -87,9 +87,9 @@ VTT for HSL (2023), printed p. 22; results of [scenarios, not predictions](expla
 ELIISA "does not contain any price-related variables"; fuel taxation left out
 :::
 
-:::{grid-item-card} {octicon}`location;1.4em` Place by mileage shares
+:::{grid-item-card} {octicon}`location;1.4em` Place by mileage shares (one study)
 :class-card: research
-national measures reach the region by its share of [vehicle-km](explain/vehicle-km.md){.explain}
+in the 2023 Helsinki-region study, some national measures were allocated by the region's share of [vehicle-km](explain/vehicle-km.md){.explain} (Aittoniemi et al. 2023)
 :::
 ::::
 

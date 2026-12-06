@@ -17,7 +17,7 @@ Each row says what happened, what it added to Finland's policy, and where to che
 | [{octicon}`alert`]{.bad} | 2024 | The government lowers the obligation for 2025–2027. The Climate Change Panel estimates that this path costs about €480 million less in 2023–2030, but more once the later costs of delayed climate action are counted: **a price on delay** | [Finnish Climate Change Panel 1/2024](https://ilmastopaneeli.fi/hallinta/wp-content/uploads/2024/08/ilmastopaneelin-raportti-1-2024-tieliikenteen-paastovahennystoimet-ja-niiden-vaikutukset.pdf), summary |
 | [{octicon}`arrow-up`]{.bad} | 2024 | Transport emissions rise by about 0.4 million tonnes CO₂-eq, mainly because less biofuel is blended: **the cut shows in the inventory** | [Statistics Finland, May 2025](https://stat.fi/en/publication/cm193ucyn9cjn08w9tbxx6jdn) |
 | [{octicon}`sync`]{.fact} | 2026 | Statistics Finland's [LIIKE](explain/liike.md){.explain} produces the inventory, with [COPERT](explain/copert.md){.explain} 5.8.1 for road years 2017–2024 and [LIISA](explain/liisa.md){.explain} kept for 1990–2016: **a European-standard count** | [Statistics Finland 2026, section 3.2.5](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=120) |
-| [{octicon}`flame`]{.good} | 2028 | ETS2 puts a carbon price on road fuel; its cap brings these emissions 42% below 2005 by 2030: **a common EU price** | [European Commission, ETS2](https://climate.ec.europa.eu/eu-action/carbon-markets/ets2-buildings-road-transport-and-additional-sectors_en) |
+| [{octicon}`flame`]{.good} | 2028 | ETS2 puts a carbon price on fuel for buildings, road transport and smaller industry; its cap brings emissions from all these sectors 42% below 2005 by 2030: **a common EU price** | [European Commission, ETS2](https://climate.ec.europa.eu/eu-action/carbon-markets/ets2-buildings-road-transport-and-additional-sectors_en) |
 
 ```{figure} _static/figs/inventory_chain.png
 :alt: Six boxes from LIISA in the early 1990s to LIIKE and COPERT in 2026, ending in the open question of VTT's role in scenarios and impact assessment.
@@ -43,7 +43,7 @@ Cutting the obligation saves now and costs later
 
 :::{grid-item-card} {octicon}`location;1.4em` Place is missing
 :class-card: research
-National measures reach regions by **mileage shares**, not by trips
+In the Helsinki-region study, some national measures were allocated by the region's **mileage share**, not by trips
 :::
 ::::
 

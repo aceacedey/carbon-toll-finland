@@ -45,7 +45,7 @@ Makes the maps possible where phone data are missing
 :class-card: research
 {octicon}`light-bulb` **planned**
 
-- trip-level emissions × fuel cost × carbon price (ETS2)
+- covered fossil CO₂ × ETS2 permit price × assumed pass-through, per household
 - by neighbourhood and income group
 - unit values for time, health and CO2 per measure
 

@@ -12,13 +12,13 @@
 
 LIISA was the **road part** of the wider [LIPASTO](lipasto.md){.explain} system.
 
-**Example, one input record:**
-
+:::{dropdown} Input fields of this row
 | Municipality | Road category | Setting | Speed limit | Vehicle class | Driving |
 |---|---|---|---|---|---|
 | Alajärvi | main roads | built-up area | 80 km/h | passenger cars | **8,390 vehicle-km/day** |
 
 Source: Mäkelä and Auvinen 2012, printed pp. 10–12.
+:::
 
 :::{dropdown} Worked example: kilometres → litres → energy → CO₂ (synthetic)
 Teaching values, not a LIISA run: **1,000,000 vehicle-km/year**, **5 litres/100 km**, petrol **32 MJ/litre**, **2.3 kg CO₂/litre**.

@@ -15,7 +15,7 @@ Research links: {octicon}`check-circle` covered by our published work · {octico
 
 ![](_static/icons/co2_bad.svg){.ico-lg}
 
-Just over 29% of the world's greenhouse gas emissions are now covered by a direct carbon price, at an average of nearly $21 per tonne of CO₂-equivalent ([World Bank, May 2026](https://www.worldbank.org/en/news/press-release/2026/05/19/direct-carbon-pricing-covers-nearly-one-third-of-global-emissions)). The damage of one more tonne is estimated to be far higher: about $190 per tonne of CO₂ emitted in 2020, in 2020 dollars at a 2% discount rate ([US EPA 2023, table ES.1](https://www.epa.gov/system/files/documents/2023-12/epa_scghg_2023_report_final.pdf)). As a rough comparison in different years' dollars, the average price covers about a ninth of the estimated damage ($190 ÷ $21 ≈ 9).
+Just over 29% of the world's greenhouse gas emissions are now covered by a direct carbon price, at an average of nearly $21 per tonne of CO₂-equivalent ([World Bank, May 2026](https://www.worldbank.org/en/news/press-release/2026/05/19/direct-carbon-pricing-covers-nearly-one-third-of-global-emissions)). A price and a damage estimate answer different questions. A price changes what emitters pay; a damage estimate values an effect in appraisal, for example about $190 per tonne of CO₂ emitted in 2020, in 2020 dollars at a 2% discount rate ([US EPA 2023, table ES.1](https://www.epa.gov/system/files/documents/2023-12/epa_scghg_2023_report_final.pdf)). The two figures differ in units, price years and definitions, so they are not compared directly here.
 
 {.gap}
 **Unresolved:** a price per tonne is the same everywhere; the trips behind the tonnes are not.

@@ -13,7 +13,7 @@
 | {octicon}`image` | **Picture icons** | drawn for this site after the icons of Figure 1 in Dey, Marín-Flores & Tenkanen (2026), *Sustainable Cities and Society* 140, 107226 |
 | {octicon}`globe` | **Map of Finland** | drawn for this site from Natural Earth data (public domain) |
 | {octicon}`mortar-board` | **Explanations of LIISA, LIPASTO and COPERT** | built on study rounds prepared with Codex, checked against Mäkelä and Auvinen 2009 and 2012 and Statistics Finland 2026 |
-| {octicon}`tools` | **Built with** | Sphinx, MyST, Furo, sphinx-design, Octicons |
+| {octicon}`tools` | **Built with** | [Sphinx](https://www.sphinx-doc.org/), MyST, the [Furo](https://github.com/pradyunsg/furo) theme by Pradyun Gedam, sphinx-design, Octicons |
 | {octicon}`law` | **Licence** | code MIT; text and figures CC BY 4.0; logos and banners excluded (see [Licence](licence.md)) |
 
 ## Joint research shown on this site

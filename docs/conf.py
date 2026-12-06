@@ -9,7 +9,8 @@ sys.path.insert(0, os.path.abspath("_ext"))
 
 project = "Carbon Toll · Finland"
 author = "Subhrasankha Dey"
-copyright = "2026, Subhrasankha Dey · code MIT · text and figures CC BY 4.0 · logos excluded"
+copyright = "2026, Subhrasankha Dey · code MIT, text CC BY 4.0"
+html_show_sphinx = False   # Sphinx and Furo are credited on the Credits page instead of every footer
 release = "2026.12"
 
 extensions = ["myst_parser", "sphinx_design", "explain_bundle"]

@@ -15,7 +15,7 @@
   <rect x="216" y="90" width="170" height="24" rx="6" fill="#DCE7F5"/><text x="301" y="107" font-size="13" text-anchor="middle" fill="#12302A">RAILI · rail</text>
   <rect x="216" y="118" width="170" height="24" rx="6" fill="#DCE7F5"/><text x="301" y="135" font-size="13" text-anchor="middle" fill="#12302A">MEERI · waterborne</text>
   <rect x="216" y="146" width="170" height="24" rx="6" fill="#DCE7F5"/><text x="301" y="163" font-size="13" text-anchor="middle" fill="#12302A">TYKO · working machines</text>
-  <rect x="216" y="174" width="170" height="24" rx="6" fill="#DCE7F5"/><text x="301" y="191" font-size="13" text-anchor="middle" fill="#12302A">ILMI · air (early versions)</text>
+  <rect x="216" y="174" width="170" height="24" rx="6" fill="#DCE7F5"/><text x="301" y="191" font-size="13" text-anchor="middle" fill="#12302A">ILMI · air (historical)</text>
   <text x="34" y="226" font-size="13" fill="#12302A">out: litres, energy, tonnes of CO₂ and other</text>
   <text x="34" y="244" font-size="13" fill="#12302A">emissions, per year, Finland and areas</text>
   <rect x="416" y="50" width="204" height="230" rx="10" fill="#fff" stroke="#9DB9DE"/>

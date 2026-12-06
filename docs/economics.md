@@ -52,6 +52,14 @@ for the climate damage: an [externality](explain/externality.md){.explain}
 
 VTT assessed a 90 km/h summer limit on 304 km of road, with the transport agency's 2022 unit values.
 
+```{raw} html
+<figure class="fig-wrap">
+<svg class="fig" viewBox="0 0 360 226" role="img" aria-labelledby="fcba-t fcba-d" xmlns="http://www.w3.org/2000/svg"><title id="fcba-t">Speed-limit appraisal: yearly benefits and costs in million euros</title><desc id="fcba-d">Bars on one scale, in million euros per year: safety +2.40, travel time −1.80, CO2 +0.06, noise +0.03. Every year the sum is +0.69; implementation costs −0.30 once.</desc><text x="180" y="16" font-size="12.5" text-anchor="middle" font-weight="700">Summer limit lowered to 90 km/h on 304 km of road</text><line x1="180" y1="28" x2="180" y2="154" class="border"/><rect x="180.0" y="34" width="120.0" height="20" rx="3" class="bar-good"/><text x="8" y="49" font-size="12.5" text-anchor="start">safety</text><text x="354" y="49" font-size="12.5" text-anchor="end" font-weight="700" class="t-good">+2.40</text><rect x="90.0" y="64" width="90.0" height="20" rx="3" class="bar-bad"/><text x="8" y="79" font-size="12.5" text-anchor="start">travel time</text><text x="354" y="79" font-size="12.5" text-anchor="end" font-weight="700" class="t-bad">−1.80</text><rect x="180.0" y="94" width="3.0" height="20" rx="3" class="bar-good"/><text x="8" y="109" font-size="12.5" text-anchor="start">CO₂</text><text x="354" y="109" font-size="12.5" text-anchor="end" font-weight="700" class="t-good">+0.06</text><rect x="180.0" y="124" width="1.5" height="20" rx="3" class="bar-good"/><text x="8" y="139" font-size="12.5" text-anchor="start">noise</text><text x="354" y="139" font-size="12.5" text-anchor="end" font-weight="700" class="t-good">+0.03</text><text x="176" y="164" font-size="11.5" text-anchor="end" class="t-bad">← costs</text><text x="184" y="164" font-size="11.5" text-anchor="start" class="t-good">benefits →</text><rect x="4" y="174" width="352" height="46" rx="10" class="p-neutral"/><text x="14" y="192" font-size="12.5" text-anchor="start" font-weight="700">every year: 2.40 − 1.80 + 0.06 + 0.03 = +0.69</text><text x="14" y="211" font-size="12.5" text-anchor="start">once: implementation −0.30</text></svg>
+<figcaption>Values from the report's table 7, shown as gains (+) and costs (−) in € million; 2022 unit values.</figcaption>
+</figure>
+```
+
+:::{dropdown} The table, its sign convention and source
 | Effect | € million | Kind |
 |---|---|---|
 | {octicon}`shield-check` Safety | +2.4 | each year |
@@ -59,22 +67,33 @@ VTT assessed a 90 km/h summer limit on 304 km of road, with the transport agency
 | {octicon}`cloud` CO2 | +0.06 | each year |
 | {octicon}`unmute` Noise | +0.03 | each year |
 | {octicon}`tools` Implementation | −0.3 | once |
-| **Sum, first year** | 2.4 − 1.8 + 0.06 + 0.03 − 0.3 = **+0.39** | |
+| **Every year** | 2.4 − 1.8 + 0.06 + 0.03 = **+0.69** | each year |
+| **Arithmetic sum incl. the one-off cost** | 0.69 − 0.3 = **+0.39** | as reported, sign reversed |
 
 {.fine}
 Here + is a gain to society. The report counts **changes in costs**, so the same total appears there as −€0.39 M (a saving). Implementation is paid once, the other effects recur each year; the sum is not a discounted lifetime value. Source: Malin, Mesimäki and Aittoniemi 2023, Väylävirasto 58/2023, part 2, printed p. 15, table 7; [unit values](explain/unit-values.md){.explain} of 2022.
+:::
 
 {.bignum}
-CO2 ≈ 2% of the benefits (0.06 of 2.49)
+CO₂ ≈ 2.4% of the yearly benefits (0.06 of 2.49)
 
-## Worked example 2 · a €45 carbon price on a litre
+## Worked example 2 · from a litre to a household's ETS2 cost
 
+```{raw} html
+<figure class="fig-wrap">
+<svg class="fig" viewBox="0 0 360 226" role="img" aria-labelledby="flitre-t flitre-d" xmlns="http://www.w3.org/2000/svg"><title id="flitre-t">From one litre of petrol to a household's yearly ETS2 cost</title><desc id="flitre-d">One litre of fossil petrol emits 2.3 kg CO2; at an assumed 45 euros per tonne with full pass-through that adds about 10 cents. A household using 500 litres a year pays about 52 euros more; one using 1,500 litres pays about 155 euros more.</desc><rect x="4" y="4" width="352" height="74" rx="10" class="p-neutral"/><g transform="translate(14 18) scale(1.1)" class="pump"><rect x="0" y="0" width="13" height="20" rx="2"/><rect class="win" x="2.5" y="3" width="8" height="5" rx="1"/><path d="M13 6h2.5q1.5 0 1.5 1.5V15q0 1.5 1.5 1.5T20 15V5" fill="none" stroke-width="1.8" class="hose"/></g><text x="44" y="26" font-size="12.5" text-anchor="start" font-weight="700">1 L fossil petrol</text><g class="arr"><line x1="152" y1="22" x2="164.0" y2="22.0" stroke-width="2"/><path d="M170 22L162.0 17.5L162.0 26.5Z"/></g><g transform="translate(176 10) scale(0.75)" class="cloud"><circle cx="7" cy="11" r="6"/><circle cx="14" cy="7" r="7"/><circle cx="21" cy="11" r="6"/><rect x="7" y="10" width="14" height="7"/></g><text x="200" y="26" font-size="12.5" text-anchor="start" font-weight="700" class="t-bad">2.3 kg CO₂</text><g class="arr"><line x1="276" y1="22" x2="286.0" y2="22.0" stroke-width="2"/><path d="M292 22L284.0 17.5L284.0 26.5Z"/></g><text x="352" y="26" font-size="12.5" text-anchor="end" font-weight="700">≈ €0.10</text><text x="14" y="50" font-size="12" text-anchor="start" class="t-mute">at €45 per tonne, with full pass-through:</text><text x="14" y="67" font-size="12" text-anchor="start" class="t-mute">45 × 0.0023 t ≈ €0.10 per litre</text><rect x="4" y="92" width="352" height="52" rx="10" class="p-neutral"/><text x="14" y="112" font-size="12.5" text-anchor="start" font-weight="700">Household A: 500 L a year</text><text x="14" y="132" font-size="12.5" text-anchor="start" class="t-bad">1.15 t CO₂ × €45 ≈ €52 a year</text><rect x="305.4" y="100" width="46.6" height="12" rx="3" class="bar-bad"/><rect x="4" y="152" width="352" height="52" rx="10" class="p-neutral"/><text x="14" y="172" font-size="12.5" text-anchor="start" font-weight="700">Household B: 1,500 L a year</text><text x="14" y="192" font-size="12.5" text-anchor="start" class="t-bad">3.45 t CO₂ × €45 ≈ €155 a year</text><rect x="212.3" y="160" width="139.7" height="12" rx="3" class="bar-bad"/><text x="180" y="220" font-size="11.5" text-anchor="middle" class="t-mute">Same fuel, price and pass-through; only the litres differ.</text></svg>
+<figcaption>Illustrative: €45 per tonne is the ETS2 trigger level in 2020 prices, not a price forecast; full pass-through and fossil petrol with no bio share are assumed.</figcaption>
+</figure>
+```
+
+:::{dropdown} The arithmetic as a table
 | Step | Value |
 |---|---|
 | Assumed carbon price | €45 per tonne, illustrative |
 | Assumed pass-through | full: the whole carbon cost reaches the pump price |
 | CO2 per litre | 2.3 kg = 0.0023 t (fossil petrol, no bio share) |
 | Added cost | 45 × 0.0023 ≈ **€0.10 per litre** |
+:::
 
 {.fine}
 €45 per tonne (in 2020 prices, adjusted for inflation) is the level above which extra ETS2 permits are released: a trigger, not a cap and not a forecast of the market price.
@@ -82,10 +101,10 @@ CO2 ≈ 2% of the benefits (0.06 of 2.49)
 ## How the question changed, 1844–2028
 
 ```{figure} _static/figs/economics_chain.png
-:alt: Six boxes: cost-benefit analysis from 1844, carbon pricing from 1920, standard unit values, the social cost of carbon, the Finnish speed-limit appraisal of 2023, and the open question of who pays ETS2 costs, and where, from 2028.
+:alt: Six boxes: cost-benefit analysis from 1844, carbon pricing from 1920, standard unit values, a value per tonne (damage or cost per tonne avoided), the Finnish speed-limit appraisal of 2023, and the open question of who pays ETS2 costs, and where, from 2028.
 :width: 100%
 
-Economics first appraised changes with cost-benefit analysis, then priced the damage; from 2028 the question is who pays, and where.
+Economics first appraised changes with cost-benefit analysis, then priced the damage and set values per tonne; from 2028 the question is who pays, and where.
 ```
 
 ::::{grid} 1 1 3 3
@@ -98,7 +117,7 @@ damage of one more tonne; depends on the **discount rate** (Stern 2006)
 
 :::{grid-item-card} {octicon}`goal;1.4em` Cost-effectiveness
 :class-card: good
-after Paris 2015: € per tonne avoided, the cheapest way to reach the target
+€ per tonne avoided: the cheapest way to reach an agreed target
 :::
 
 :::{grid-item-card} {octicon}`people;1.4em` Fairness

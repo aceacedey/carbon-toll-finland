@@ -27,7 +27,7 @@ open data and maps for cities, agencies and companies
 | | | |
 |---|---|---|
 | [{octicon}`git-branch`]{.fact} | **Transport modelling** | PhD, University of Melbourne: traffic state and origin–destination estimation from sparse trajectories |
-| [{octicon}`location`]{.fact} | **Spatial emission estimation** | MAPICO at Aalto: trip-level CO2 from mobile-phone data, published and open |
+| [{octicon}`location`]{.fact} | **Spatial emission estimation** | MAPICO at Aalto: trip-level CO2 from mobile-phone data; published method and open code |
 | [{octicon}`people`]{.fact} | **Partners** | Aalto GIST Lab; UCL Centre for Advanced Spatial Analysis (CASA); mobile-phone data from Locomizer and Telia |
 | [{octicon}`mortar-board`]{.fact} | **Teaching** | GeoAI lectures at Aalto; this site follows the same icon-based style |
 

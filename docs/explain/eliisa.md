@@ -10,11 +10,11 @@
 </figure>
 ```
 
-**Example, one record (the 2018 petrol cohort above):**
-
+:::{dropdown} Input fields of one record (the 2018 petrol cohort above)
 | Vehicle type | Powertrain | Year built | Vehicles in 2030 | km per vehicle | Energy per km |
 |---|---|---|---|---|---|
 | passenger car (M1) | petrol | 2018 | 70 *(synthetic)* | 10,000 *(synthetic)* | 1.6 MJ/km *(synthetic)* |
+:::
 
 One row is **all vehicles of one type, powertrain and manufacture year** in Finland in one scenario year. It is national: not a trip, not a road and not a place. The model works through every combination and sums them (VTT Technology 413, printed p. 11).
 

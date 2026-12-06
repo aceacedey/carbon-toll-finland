@@ -8,7 +8,7 @@
 | RAILI | rail |
 | MEERI | waterborne transport |
 | TYKO | working machines |
-| ILMI | air (in early LIPASTO versions) |
+| ILMI | aviation, historical; the aviation model was developed by Finavia (Mäkelä and Auvinen 2009, printed p. 136) |
 
 Finland's inventory used the LIPASTO models (LIISA, RAILI, MEERI, TYKO) for all modes except aviation up to the 2025 submission; from the 2026 submission [LIIKE](liike.md){.explain} took over (Statistics Finland 2026, section 3.2.5). Their inputs and outputs are not detailed on this site yet.
 

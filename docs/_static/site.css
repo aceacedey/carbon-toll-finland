@@ -134,3 +134,9 @@ svg.fig .trip-a { stroke: var(--c-bad); stroke-width: 3.5; fill: none; } svg.fig
 svg.fig .pt { fill: var(--color-foreground-primary); }
 @media (prefers-color-scheme: dark) { body:not([data-theme="light"]) svg.fig .car .body { fill: #AEBBC8; } body:not([data-theme="light"]) svg.fig .car .win { fill: #33404B; } body:not([data-theme="light"]) svg.fig .wheel { fill: #E8ECEF; } body:not([data-theme="light"]) svg.fig .car.old .body { fill: #6B7782; } body:not([data-theme="light"]) svg.fig .person { fill: #AEBBC8; } body:not([data-theme="light"]) svg.fig .pump rect { fill: #E0A458; } body:not([data-theme="light"]) svg.fig .pump .hose { stroke: #E0A458; } body:not([data-theme="light"]) svg.fig .road { fill: #4A535B; } body:not([data-theme="light"]) svg.fig .lane { stroke: #9AA3AA; } body:not([data-theme="light"]) svg.fig .ev .win { fill: #1E3A2D; } }
 body[data-theme="dark"] svg.fig .car .body { fill: #AEBBC8; } body[data-theme="dark"] svg.fig .car .win { fill: #33404B; } body[data-theme="dark"] svg.fig .wheel { fill: #E8ECEF; } body[data-theme="dark"] svg.fig .car.old .body { fill: #6B7782; } body[data-theme="dark"] svg.fig .person { fill: #AEBBC8; } body[data-theme="dark"] svg.fig .pump rect { fill: #E0A458; } body[data-theme="dark"] svg.fig .pump .hose { stroke: #E0A458; } body[data-theme="dark"] svg.fig .road { fill: #4A535B; } body[data-theme="dark"] svg.fig .lane { stroke: #9AA3AA; } body[data-theme="dark"] svg.fig .ev .win { fill: #1E3A2D; }
+
+/* Footer: keep the copyright line only; Sphinx and Furo are credited on the Credits page. */
+.bottom-of-page .left-details { font-size: 0; }
+.bottom-of-page .left-details > a { display: none; }
+.bottom-of-page .left-details .copyright, .bottom-of-page .left-details .last-updated { font-size: var(--font-size--small--2, .75rem); }
+svg.fig .bar-good { fill: var(--c-good); } svg.fig .bar-bad { fill: var(--c-bad); }

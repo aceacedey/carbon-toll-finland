@@ -13,8 +13,29 @@
     try {
       var u = new URL(href, location.href);
       var m = u.pathname.match(/explain\/([^\/]+)\.html$/);
-      return m && data[m[1]] ? m[1] : null;
+      return m ? m[1] : null;
     } catch (e) { return null; }
+  }
+
+  /* If the bundle lacks an entry (for example a page cached by the browser before an
+     explanation was added), fetch the explanation page itself and show it. */
+  function load(key, href) {
+    if (data[key]) { return Promise.resolve(true); }
+    if (!/^https?:$/.test(location.protocol)) { return Promise.resolve(false); }
+    return fetch(new URL(href, location.href).href, { cache: "no-store" })
+      .then(function (r) { if (!r.ok) { throw new Error(r.status); } return r.text(); })
+      .then(function (html) {
+        var doc = new DOMParser().parseFromString(html, "text/html");
+        var art = doc.querySelector('article[role="main"]');
+        var h1 = art && art.querySelector("h1");
+        if (!art || !h1) { return false; }
+        h1.querySelectorAll(".headerlink").forEach(function (el) { el.remove(); });
+        var title = h1.textContent.trim();
+        h1.remove();
+        data[key] = { title: title, html: art.innerHTML };
+        return true;
+      })
+      .catch(function () { return false; });
   }
 
   function build() {
@@ -95,16 +116,20 @@
     if (inside && /explain-page/.test(a.getAttribute("class") || "")) { return; }
     var cls = a.getAttribute("class") || "";
     if (!inside && !/(^|\s)explain(\s|$)/.test(cls)) { return; }
-    var key = keyOf(a.getAttribute("href"));
+    var href = a.getAttribute("href");
+    var key = keyOf(href);
     if (!key) { return; }
     ev.preventDefault();
-    if (!dlg) { build(); }
-    if (!inside) {
-      opener = a; stack = []; current = null;
-      show(key, false);
-      if (!dlg.open) { dlg.showModal(); }
-    } else {
-      show(key, true, a);
-    }
+    load(key, href).then(function (ok) {
+      if (!ok) { location.href = new URL(href, location.href).href; return; }
+      if (!dlg) { build(); }
+      if (!inside) {
+        opener = a; stack = []; current = null;
+        show(key, false);
+        if (!dlg.open) { dlg.showModal(); }
+      } else {
+        show(key, true, a);
+      }
+    });
   });
 })();
