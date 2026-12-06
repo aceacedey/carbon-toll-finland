@@ -18,8 +18,8 @@ Every paper and report used on this site, grouped by **who made it**. Each has a
 - Mäkelä, K., Auvinen, H. (2009). LIPASTO unit emission database. VTT Symposium 262, pp. 134–142. [PDF](https://publications.vtt.fi/pdf/symposiums/2009/S262.pdf#page=136)
 - Mäkelä, K., Auvinen, H. (2012). Suomen tieliikenteen pakokaasupäästöt: LIISA 2011 laskentajärjestelmä. VTT-R-03246-12. [PDF](https://publications.vtt.fi/julkaisut/muut/2012/VTT-R-03246-12.pdf)
 - Mäkelä, K. et al. (2013). LIISA 2012. VTT-R-06355-13. [PDF](https://sarjaweb.vtt.fi/julkaisut/muut/2013/VTT-R-06355-13.pdf)
-- VTT (2009). ClimBus and RASTU reporting. VTT-R-04084-09.
-- VTT (2014). TransEco research programme 2009–2013, final report. VTT-R-04966-14.
+- VTT (2009). Heavy-duty vehicles: safety, environmental impacts and new technology "RASTU". VTT-R-04084-09. [PDF, English](https://sarjaweb.vtt.fi/julkaisut/muut/2009/VTT-R-04084-09-EN.pdf)
+- VTT (2014). TransEco research programme 2009–2013, final report. VTT-R-04966-14. [VTT record](https://cris.vtt.fi/en/publications/transeco-research-programme-in-finland-energy-efficiency-and-rene/)
 - Nylund, N.-O., Sipilä, K., Laurikko, J., Mäkelä, K., Hannula, I. (2015). Tieliikenteen 40 %:n hiilidioksidipäästöjen vähentäminen vuoteen 2030: käyttövoimavaihtoehdot ja niiden kansantaloudelliset vaikutukset. VTT-R-00752-15. [PDF](https://www.doria.fi/bitstream/handle/10024/162111/Tieliikenteen%2040%20hiilidioksidip%C3%A4%C3%A4st%C3%B6jen%20v%C3%A4hent%C3%A4minen%20vuoteen%202030%20K%C3%A4ytt%C3%B6voimavaihtoehdot%20ja%20niiden%20kansantaloudelliset%20vaikutukset%20(VTT%20Oy).pdf)
 - Lehtilä, A. et al. (2021). Carbon-neutral Finland 2035: scenarios with TIMES-VTT. Publications of the Finnish Government 2021:67.
 - Markkanen, J. (2022). Tieliikenteen kasvihuonekaasupäästövähennysten vaikutusarviot (memo and slides for Traficom). [Memo](https://traficom.fi/sites/default/files/media/publication/LIITE%201a.%20Tieliikenteen%20khk-p%C3%A4%C3%A4st%C3%B6v%C3%A4hennysten%20vaikutusarviot%202022-08-30%20Muistio.pdf) · [Slides](https://traficom.fi/sites/default/files/media/publication/LIITE%201b.%20Tieliikenteen%20khk-p%C3%A4%C3%A4st%C3%B6v%C3%A4hennysten%20vaikutusarviot%202022-08-30%20Esitys.pdf)
@@ -36,7 +36,7 @@ Every paper and report used on this site, grouped by **who made it**. Each has a
 ## {octicon}`organization` Finnish agencies and the Climate Panel
 
 - Ministry of Transport and Communications (2021). Roadmap to fossil-free transport. [Government decision, May 2021](https://valtioneuvosto.fi/en/-/government-decided-on-means-of-reducing-emissions-from-road-transport-emissions-to-be-halved-by-2030)
-- Act 446/2007 on promoting the use of renewable fuels for transport (originally on biofuels in transport). [Finlex](https://finlex.fi/en/legislation/2007/446)
+- Act 446/2007 on promoting the use of renewable fuels for transport (originally on biofuels in transport; first minimum share 2% by energy content in 2008). [Updated text, Finlex](https://finlex.fi/en/legislation/2007/446)
 - Ministry of Transport and Communications (2021). [Forecast: road transport emissions to decrease slightly faster than anticipated](https://valtioneuvosto.fi/en/-/forecast-road-transport-emissions-to-decrease-slightly-faster-than-anticipated-the-reason-for-this-is-a-boost-in-the-popularity-of-electric-cars).
 - Ministry of Transport and Communications (2022). [Transport emissions can be halved by 2030 through national and EU measures](https://valtioneuvosto.fi/en/-/transport-emissions-can-be-halved-by-2030-through-national-and-eu-measures).
 - Ramboll for Traficom (2020). Tieliikenteen eri käyttövoimien ja polttoaineiden lähipäästöt, vaihe 1. Traficom 12/2020. [PDF](https://www.traficom.fi/sites/default/files/media/publication/2020-06-02_Tieliikenteen%20eri%20k%C3%A4ytt%C3%B6voimien%20ja%20polttoaineiden%20l%C3%A4hip%C3%A4%C3%A4st%C3%B6t_Vaihe%201_final_uusi.pdf)
@@ -46,7 +46,7 @@ Every paper and report used on this site, grouped by **who made it**. Each has a
 ## {octicon}`database` Data sources
 
 - Traficom. [Ajoneuvojen avoin data (open data for vehicles)](https://avoindata.fi/data/en/dataset/ajoneuvojen-avoin-data), CC BY 4.0; FAQ of 24 January 2023.
-- Traficom. National Travel Survey (HLT) data request form Y129 (10/2021).
+- Traficom. National Travel Survey (HLT) data request form Y129 (January 2025 revision). [PDF](https://www.traficom.fi/sites/default/files/media/file/Tiedonluovutuspyynt%C3%B6lomake%20HLT.pdf)
 - Statistics Finland. [Grid Database](https://stat.fi/en/services/statistical-data-services/geographic-data/grid-database) and its price list (checked 6 December 2026).
 - Mäkelä, K., Auvinen, H. (2009). [LIPASTO unit emission database](https://publications.vtt.fi/pdf/symposiums/2009/S262.pdf#page=136), VTT Symposium 262, pp. 134–142.
 - European Commission JRC. [COPERT model description](https://web.jrc.ec.europa.eu/policy-model-inventory/explore/models/model-copert/); Emisia, [COPERT licence agreement](https://www.copert.emisia.com/mediawiki/License_Agreement).
@@ -79,9 +79,9 @@ Every paper and report used on this site, grouped by **who made it**. Each has a
 
 ## {octicon}`book` Economics
 
-- Dupuit, J. (1844). De la mesure de l'utilité des travaux publics. *Annales des ponts et chaussées*.
-- Pigou, A. C. (1920). *The Economics of Welfare*. Macmillan.
+- Dupuit, J. (1844). De la mesure de l'utilité des travaux publics. *Annales des ponts et chaussées*. [English translation, PDF](https://competitionandappropriation.econ.ucla.edu/wp-content/uploads/sites/95/2016/08/On-the-Measurement-of-the-Utility-of-Public-Works-p.-255-283.pdf)
+- Pigou, A. C. (1920). *The Economics of Welfare*. Macmillan. [Online text of a later edition, Econlib](https://www.econlib.org/library/NPDBooks/Pigou/pgEW.html)
 - Coase, R. H. (1960). The problem of social cost. *Journal of Law and Economics* 3, 1–44. [doi:10.1086/466560](https://doi.org/10.1086/466560)
-- Dales, J. H. (1968). *Pollution, Property and Prices*. University of Toronto Press.
+- Dales, J. H. (1968). *Pollution, Property and Prices*. University of Toronto Press. [2002 reprint, Edward Elgar](https://www.e-elgar.com/shop/pollution-property-and-prices)
 - Goodwin, P., Dargay, J., Hanly, M. (2004). Elasticities of road traffic and fuel consumption with respect to price and income: a review. *Transport Reviews* 24(3), 275–292. [doi:10.1080/0144164042000181725](https://doi.org/10.1080/0144164042000181725)
-- Stern, N. (2006). *The Economics of Climate Change: The Stern Review*. HM Treasury.
+- Stern, N. (2006). *The Economics of Climate Change: The Stern Review*. HM Treasury. [Book edition, Cambridge University Press](https://www.cambridge.org/core/books/economics-of-climate-change/A1E0BBF2F0ED8E2E4142A9C878052204)
