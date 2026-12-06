@@ -1,15 +1,9 @@
 # National fuel sales
 
 {.quick}
-**How much petrol, diesel and other fuel was delivered in Finland in a year?** <span class="access open">published totals</span>
+**How much petrol, diesel and other fuel was delivered in Finland in a year?** One measured national total per fuel and year, from Statistics Finland's energy statistics since 2018 and from the Petroleum and Biofuels Association before that. <span class="access open">published totals</span>
 
-| | |
-|---|---|
-| **One row is** | one fuel, one year, all of Finland |
-| **Example** | diesel delivered, litres or tonnes per year |
-| **Use** | an independent total that road models must match |
-| **Producer** | Statistics Finland's energy statistics since 2018; before that the Petroleum and Biofuels Association (Statistics Finland 2026, section 3.2.5) |
+**Use:** road models must add up to this total ([fuel reconciliation](fuel-reconciliation.md){.explain}). The total says nothing about **where** or **by whom** the fuel was burned.
 
-:::{dropdown} Why it matters
-Sales are measured; kilometres and consumption are partly estimated. Matching the two is [fuel reconciliation](fuel-reconciliation.md){.explain}. Sales say nothing about **where** or **by whom** the fuel was burned.
-:::
+{.fine}
+Read more: [Statistics Finland 2026, National Inventory Document, section 3.2.5](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=120)

@@ -31,23 +31,19 @@
 </figure>
 ```
 
-:::{dropdown} What goes in and what comes out
+**Example (synthetic):** the same cars give two kinds of result: an **annual total** of 115 t CO₂ a year, and a **unit factor** of 57.5 g CO₂ per passenger-km with two people on board. See the worked example in [LIISA](liisa.md){.explain}.
+
+:::{dropdown} More detail: inputs, outputs, boundary and vintage
 - **In:** for each mode, the amount of travel and transport (vehicle-km, and for unit factors passenger-km or tonne-km), vehicles and their consumption, and emission factors. For road, these came through [LIISA](liisa.md){.explain}.
 - **Out (inventory):** annual energy use and emissions by mode, for Finland and areas.
 - **Out (unit database):** energy and emissions per [vehicle-km](vehicle-km.md){.explain}, [passenger-km](passenger-km.md){.explain} or [tonne-km](tonne-km.md){.explain}, freely published.
 
 Source: Mäkelä and Auvinen 2009, printed pp. 134–137.
+
+**Boundary:** The 2009 figures cover **vehicle operation**; for electric rail, electricity production is included. A full life-cycle comparison also needs fuel production, vehicle manufacture and infrastructure (Mäkelä and Auvinen 2009, pp. 135, 137–139).
+
+**Vintage:** first version LIPASTO 96 (1997). From Finland's **2026 submission**, the national inventory uses [LIIKE](liike.md){.explain} instead of VTT's LIPASTO models.
 :::
 
-:::{dropdown} Annual total versus unit factor (synthetic)
-The same cars give two kinds of result. An **annual total**: 115 t CO₂/year. A **unit factor**: 57.5 g CO₂/passenger-km with two people on board. More occupants spread the same total over more passenger-km. See the worked example in [LIISA](liisa.md){.explain}.
-:::
-
-:::{dropdown} Boundary and assumptions
-The 2009 figures cover **vehicle operation**; for electric rail, electricity production is included. A full life-cycle comparison also needs fuel production, vehicle manufacture and infrastructure (Mäkelä and Auvinen 2009, pp. 135, 137–139).
-:::
-
-:::{dropdown} Check it: sources and vintage
-- Mäkelä, K., Auvinen, H. (2009). LIPASTO unit emission database. VTT Symposium 262, [pp. 134–142](https://publications.vtt.fi/pdf/symposiums/2009/S262.pdf#page=136).
-- First version LIPASTO 96 (1997). From Finland's **2026 submission**, the national inventory uses [LIIKE](liike.md){.explain} instead of VTT's LIPASTO models.
-:::
+{.fine}
+Read more: [Mäkelä and Auvinen 2009, LIPASTO unit emission database, VTT Symposium 262](https://publications.vtt.fi/pdf/symposiums/2009/S262.pdf#page=136)

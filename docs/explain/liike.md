@@ -1,7 +1,7 @@
 # LIIKE
 
 {.quick}
-**What did Finland's transport emit, for the official inventory?** LIIKE is Statistics Finland's transport energy and emission calculation system. It replaced VTT's [LIPASTO](lipasto.md){.explain} models, used up to the 2025 submission, from the **2026 submission**. The 2017 start of the COPERT road series reflects the recalculated series, not when Finland first used COPERT.
+**What did Finland's transport emit, for the official inventory?** LIIKE is Statistics Finland's transport energy and emission calculation system. From the **2026 submission** it replaced VTT's [LIPASTO](lipasto.md){.explain} models.
 
 | Mode | Model inside LIIKE | Years |
 |---|---|---|
@@ -9,10 +9,7 @@
 | Rail | LIIKE railway model | from 2020 |
 | Domestic navigation | LIIKE navigation model | 2024 |
 
-:::{dropdown} Road inputs
-Road driving by Euro class, vehicle type, segment and powertrain comes from Statistics Finland's transport statistics (LIIVI). They rest on **vehicle inspection data** (Traficom) and **automatic traffic measurement stations** (Finnish Transport Infrastructure Agency). → [Traficom open vehicle data](vehicle-data.md){.explain} · [traffic counts](traffic-counts.md){.explain}
-:::
+**Road inputs:** driving by vehicle group from Statistics Finland's transport statistics, which rest on vehicle inspection mileage ([Traficom data](vehicle-data.md){.explain}) and [traffic counts](traffic-counts.md){.explain}. The 2017 start marks the recalculated series, not Finland's first use of COPERT.
 
-:::{dropdown} Check it
-Statistics Finland (2026). National Inventory Document 1990–2024, section 3.2.5. [Report](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=120).
-:::
+{.fine}
+Read more: [Statistics Finland 2026, National Inventory Document, section 3.2.5](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=120)

@@ -13,23 +13,15 @@
 </div>
 ```
 
-:::{dropdown} One record: a vehicle cohort
-:open:
+**Example, one record (a vehicle cohort):**
 
 | Vehicle type | Powertrain | Year of manufacture | Vehicles in 2030 | km per vehicle | Energy per km |
 |---|---|---|---|---|---|
 | passenger car (M1) | petrol | 2015 | 1,000 *(synthetic)* | 10,000 *(synthetic)* | 2.0 MJ/km *(synthetic)* |
 
 One row is **all vehicles of one type, powertrain and manufacture year** in Finland in one scenario year. It is national: not a trip, not a road and not a place. The model works through every combination and sums them (VTT Technology 413, printed p. 11).
-:::
 
-:::{dropdown} The yearly sequence (as documented)
-1. **Fleet:** last year's fleet + new registrations + imports − removals. Removals follow an end-of-life age per vehicle type; sales by powertrain are expert estimates (p. 12).
-2. **Kilometres:** km per vehicle depend on age; for cars also on powertrain group. Calibrated so that 2021 matches official statistics and the national kilometre forecast (p. 13).
-3. **Energy:** energy per km depends on manufacture year (newer engines more efficient); calibrated to official 2021 road energy use. Electricity for battery-electric and plug-in kilometres (p. 13–14).
-4. **Fuel blend:** biofuel set to the legal minimum of the [distribution obligation](../economics.md); litres of each fuel follow from energy ÷ the blend's heat value (p. 14).
-5. **Greenhouse gases:** CO₂ from fossil fuel use; CH₄ and N₂O from km by Euro class and street type; GWP100 of 28 and 265; biogenic CO₂ excluded, as in the national inventory (pp. 14–15).
-:::
+**Note:** ELIISA "does not contain any price-related variables", so a fuel price rise has no direct effect; price effects can only enter through kilometre paths taken from economic models (VTT Technology 413, printed p. 13).
 
 :::{dropdown} Worked example for the cohort (synthetic)
 Teaching values, not an ELIISA run:
@@ -44,16 +36,20 @@ Teaching values, not an ELIISA run:
 Note the order: ELIISA computes **energy first, then litres**, because petrol, ethanol and HVO hold different energy per litre. The simple [LIISA](liisa.md){.explain} teaching example went the other way, from litres to energy.
 :::
 
-:::{dropdown} What changes if an input changes
+:::{dropdown} More detail: the yearly sequence, sensitivity and boundary
+1. **Fleet:** last year's fleet + new registrations + imports − removals. Removals follow an end-of-life age per vehicle type; sales by powertrain are expert estimates (p. 12).
+2. **Kilometres:** km per vehicle depend on age; for cars also on powertrain group. Calibrated so that 2021 matches official statistics and the national kilometre forecast (p. 13).
+3. **Energy:** energy per km depends on manufacture year (newer engines more efficient); calibrated to official 2021 road energy use. Electricity for battery-electric and plug-in kilometres (p. 13–14).
+4. **Fuel blend:** biofuel set to the legal minimum of the [distribution obligation](../economics.md); litres of each fuel follow from energy ÷ the blend's heat value (p. 14).
+5. **Greenhouse gases:** CO₂ from fossil fuel use; CH₄ and N₂O from km by Euro class and street type; GWP100 of 28 and 265; biogenic CO₂ excluded, as in the national inventory (pp. 14–15).
+
+**If an input changes**
+
 - 10% fewer km per car, everything else fixed: 10% less energy, fuel and CO₂ for that cohort.
 - More battery-electric sales: fewer combustion cohorts in later years; electricity rises, litres fall.
-- A fuel price rise: **no direct effect**. ELIISA "does not contain any price-related variables"; price effects can only enter through km paths taken from economic models (printed p. 13; fuel tax left out of the study, p. 18).
+
+**Boundary:** Direct energy use and exhaust greenhouse gases of vehicles in Finland, national level (regional use needs an allocation, as in the Helsinki study). Not life-cycle: fuel production, vehicle manufacture and electricity generation are outside, unlike the life-cycle factors used in GEMMAT ([emission factor](emission-factor.md){.explain}). Input data are open-source; release of the model code is not established.
 :::
 
-:::{dropdown} Boundary and assumptions
-Direct energy use and exhaust greenhouse gases of vehicles in Finland, national level (regional use needs an allocation, as in the Helsinki study). Not life-cycle: fuel production, vehicle manufacture and electricity generation are outside, unlike the life-cycle factors used in GEMMAT ([emission factor](emission-factor.md){.explain}). Input data are open-source; release of the model code is not established.
-:::
-
-:::{dropdown} Check it
-Markkanen, J., Lauhkonen, A., Niemi, J. (2023). VTT Technology 413, [printed pp. 11–15](https://sarjaweb.vtt.fi/pdf/technology/2023/T413.pdf#page=12).
-:::
+{.fine}
+Read more: [Markkanen, Lauhkonen and Niemi 2023, VTT Technology 413, printed pp. 11–15](https://sarjaweb.vtt.fi/pdf/technology/2023/T413.pdf#page=12)

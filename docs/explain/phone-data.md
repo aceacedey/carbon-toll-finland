@@ -1,15 +1,11 @@
 # Mobile-phone travel data
 
 {.quick}
-**How many people travel between places, every day?** Operators and data companies estimate it from phones. <span class="access paid">commercial licence</span>
+**How many people travel between places, every day?** Mobile operators and data companies estimate it from phones; MAPICO used Locomizer and Telia Crowd Insights. <span class="access paid">commercial licence</span>
 
-| | |
-|---|---|
-| **Producers used in MAPICO** | Locomizer; Telia Crowd Insights |
-| **One row is** | an origin area, a destination area and a time window |
-| **Example columns** | origin · destination · period · estimated people or trips (extrapolated) |
-| **Coverage** | city regions, daily to monthly |
+**Example:** one row gives an origin area, a destination area, a time window and the estimated number of travellers, extrapolated from a sample of devices.
 
-:::{dropdown} What it lacks, and how MAPICO fills it
-No mode, route or CO₂. MAPICO routes every origin–destination pair by car, public transport and bike and applies life-cycle [emission factors](emission-factor.md){.explain}. Counts are extrapolated from a sample of devices.
-:::
+**Limit:** no mode, route or CO₂. [GEMMAT](gemmat.md){.explain} adds these by routing every origin–destination pair and applying life-cycle [emission factors](emission-factor.md){.explain}.
+
+{.fine}
+Read more: [Dey, Marín-Flores and Tenkanen (2026), Sustainable Cities and Society](https://doi.org/10.1016/j.scs.2026.107226)

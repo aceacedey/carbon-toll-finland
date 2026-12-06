@@ -13,32 +13,27 @@
 </div>
 ```
 
-:::{dropdown} One input group (synthetic)
-:open:
+**Example, one input group (synthetic):**
 
 | Vehicle group | Cars | km per car per year | Driving | Urban / rural / motorway |
 |---|---|---|---|---|
 | petrol cars, one Euro standard | 100 | 10,000 | **1,000,000 vehicle-km/year** | e.g. 40% / 40% / 20% |
 
 Here COPERT **estimates** litres per 100 km from the conditions. In the [LIISA](liisa.md){.explain} example, 5 litres/100 km was a teaching assumption instead.
-:::
 
-:::{dropdown} Where the inputs come from
+:::{dropdown} More detail: inputs, access and use in Finland
 - Fleet by group and age: vehicle registers. <span class="access open">public in parts</span> → [Traficom open vehicle data](vehicle-data.md){.explain}
 - Kilometres: Finland's official inputs include inspection-based mileage and traffic counts. → [traffic counts](traffic-counts.md){.explain}
 - The software is distributed under a licence agreement with restrictions; JRC lists it as free software. Fees and rights depend on the version and use: <span class="access unknown">check current terms</span>. EMISIA's data products and services are separate.
 - The exact assembled official input files: <span class="access unknown">access not established</span>
 
 Source: Statistics Finland 2026, pp. 119–120; COPERT licence agreement.
-:::
 
-:::{dropdown} How Finland uses it
 - In the **2026 inventory submission**, Statistics Finland ran COPERT **5.8.1** inside [LIIKE](liike.md){.explain} for road years **2017–2024**.
 - Earlier, VTT used COPERT III results among the sources for LIISA's factors. These are two different uses.
 
 Sources: Statistics Finland 2026, section 3.2.5; Mäkelä and Auvinen 2012, p. 43.
 :::
 
-:::{dropdown} Check it
-[JRC model description](https://web.jrc.ec.europa.eu/policy-model-inventory/explore/models/model-copert/) · [software licence](https://www.copert.emisia.com/mediawiki/License_Agreement) · [Finland inventory 2026, p. 120](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=120)
-:::
+{.fine}
+Read more: [JRC model description](https://web.jrc.ec.europa.eu/policy-model-inventory/explore/models/model-copert/) · [Wikipedia: COPERT](https://en.wikipedia.org/wiki/COPERT) · [Finland's inventory 2026, p. 120](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=120)

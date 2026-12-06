@@ -11,3 +11,6 @@
 | ILMI | air (in early LIPASTO versions) |
 
 Finland's inventory used the LIPASTO models (LIISA, RAILI, MEERI, TYKO) for all modes except aviation up to the 2025 submission; from the 2026 submission [LIIKE](liike.md){.explain} took over (Statistics Finland 2026, section 3.2.5). Their inputs and outputs are not detailed on this site yet.
+
+{.fine}
+Read more: [Mäkelä and Auvinen 2009, VTT Symposium 262](https://publications.vtt.fi/pdf/symposiums/2009/S262.pdf#page=136)

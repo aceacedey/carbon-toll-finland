@@ -1,15 +1,9 @@
 # ETS2: the EU carbon market for road fuels
 
 {.quick}
-**What changes at the petrol pump from 2028?** Fuel suppliers will have to hold an EU permit for each tonne of CO₂ in the fuel they sell. The cost of the permits is expected to pass on to the pump price. This is the second EU Emissions Trading System, **ETS2** (European Commission 2026).
+**What changes at the petrol pump from 2028?** Fuel suppliers will have to hold an EU permit for each tonne of CO₂ in the fuel they sell, and the cost is expected to pass on to pump prices. This second EU Emissions Trading System covers fuels for road transport and buildings; its cap cuts these emissions to 42% below 2005 by 2030 (European Commission 2026).
 
-| | |
-|---|---|
-| **Covers** | fuels for road transport and buildings, and some small industry |
-| **Starts** | 2028 |
-| **Cap** | emissions from these fuels 42% below 2005 by 2030 |
-| **Price safeguard** | above €45 per tonne (2020 prices), extra permits are released |
-| **For households** | the Social Climate Fund supports vulnerable households and transport users (Regulation (EU) 2023/955) |
-| **Worked example** | €45 per tonne adds about €0.10 to a litre of petrol, if fully passed on |
+**Example:** at €45 per tonne, a litre of petrol costs about €0.10 more if the cost is fully passed on. Above €45 per tonne (2020 prices) extra permits are released to limit the price. The Social Climate Fund supports vulnerable households and transport users (Regulation (EU) 2023/955).
 
-ETS2 is a form of [carbon pricing](carbon-pricing.md){.explain} by cap-and-trade: the total is fixed, and the market sets the price.
+{.fine}
+Read more: [European Commission: About the ETS2](https://climate.ec.europa.eu/eu-action/carbon-markets/ets2-buildings-road-transport-and-additional-sectors_en) · [Wikipedia: EU Emissions Trading System](https://en.wikipedia.org/wiki/European_Union_Emissions_Trading_System)

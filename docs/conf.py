@@ -29,7 +29,8 @@ _here = os.path.dirname(os.path.abspath(__file__))
 _explain_v = hashlib.md5(b"".join(open(f, "rb").read() for f in sorted(glob.glob(os.path.join(_here, "explain", "*.md"))))).hexdigest()[:8]
 explain_data_file = f"explain_data_{_explain_v}.js"
 html_js_files = [explain_data_file, "explain.js"]
-html_logo = "_static/brand/logo.svg"     # placeholder: replace the file with the final Carbon Toll logo
+html_logo = "_static/brand/logo.svg"
+html_favicon = "_static/brand/logo.svg"
 html_theme_options = {
     "navigation_with_keys": True,
     "light_css_variables": {"color-brand-primary": "#1E6B4F", "color-brand-content": "#1E6B4F"},

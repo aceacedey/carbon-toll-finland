@@ -1,12 +1,13 @@
 # emission factor
 
 {.quick}
-**Emissions per unit of activity or fuel**, for example g CO₂ per vehicle-km, kg CO₂ per litre, or g CO₂ per passenger-km.
+**How much does one unit of activity or fuel emit?** For example g CO₂ per vehicle-km, kg CO₂ per litre, or g CO₂ per passenger-km. Always check the **boundary**: exhaust only (tank-to-wheel), or life-cycle, which also counts fuel production, vehicle manufacture and infrastructure.
 
-| Source | Kind | Access |
-|---|---|---|
-| [LIPASTO](lipasto.md){.explain} unit database | per vehicle-, passenger-, tonne-km, operation | <span class="access open">published (historical)</span> |
-| [COPERT](copert.md){.explain} factor functions | depend on speed, technology, conditions | <span class="access unknown">licensed software, check terms</span> |
-| ITF *Good to Go?* (2020) | life-cycle, per passenger-km; used by GEMMAT | <span class="access open">open report</span> |
+**Where factors come from:**
 
-Always check the **boundary**: exhaust only (tank-to-wheel) or life-cycle (fuel, vehicle, infrastructure too).
+- [LIPASTO](lipasto.md){.explain} unit database: per vehicle-, passenger- or tonne-km <span class="access open">published (historical)</span>
+- [COPERT](copert.md){.explain}: functions of speed, technology and conditions <span class="access unknown">licensed software, check terms</span>
+- [ITF *Good to Go?* (2020)](https://www.itf-oecd.org/good-go-assessing-environmental-performance-new-mobility): life-cycle, per passenger-km; used by [GEMMAT](gemmat.md){.explain} <span class="access open">open report</span>
+
+{.fine}
+Read more: [ITF: Good to Go? Assessing the environmental performance of new mobility](https://www.itf-oecd.org/good-go-assessing-environmental-performance-new-mobility) · [Wikipedia: Emission intensity](https://en.wikipedia.org/wiki/Emission_intensity) · [Life-cycle assessment](https://en.wikipedia.org/wiki/Life-cycle_assessment)

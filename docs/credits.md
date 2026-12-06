@@ -9,6 +9,7 @@
 |---|---|---|
 | {octicon}`light-bulb` | **Idea, story, text, figures, design** | Subhrasankha Dey |
 | {octicon}`unlock` | **Status** | an independent personal project; not funded by MAPICO, Aalto University or any other body |
+| {octicon}`paintbrush` | **Logo** | concept by Subhrasankha Dey; drawn with Codex, framed with Claude |
 | {octicon}`image` | **Picture icons** | drawn for this site after the icons of Figure 1 in Dey, Marín-Flores & Tenkanen (2026), *Sustainable Cities and Society* 140, 107226 |
 | {octicon}`globe` | **Map of Finland** | drawn for this site from Natural Earth data (public domain) |
 | {octicon}`mortar-board` | **Explanations of LIISA, LIPASTO and COPERT** | built on study rounds prepared with Codex, checked against Mäkelä and Auvinen 2009 and 2012 and Statistics Finland 2026 |
