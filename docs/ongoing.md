@@ -1,7 +1,7 @@
 # What we are building next
 
 {.msg}
-Each piece of ongoing work answers one gap from [Why it matters](motivation.md); none of the results below are published yet.
+Each piece of work below would help answer one of the open questions on the [previous page](unresolved.md); none of its results are published yet.
 
 ::::{grid} 1 1 2 2
 :gutter: 3
@@ -15,7 +15,7 @@ Each piece of ongoing work answers one gap from [Why it matters](motivation.md);
 - the data behind the public [Mobility Explorer](https://mapico-site.a3s.fi/index.html)
 
 {.fine}
-Fills gap 3: who travels how far, where
+Would help answer question 1, where travel emissions arise, for five city regions
 :::
 
 :::{grid-item-card} ![](_static/icons/bus_good.svg){.ico} Where commuters could switch
@@ -27,18 +27,18 @@ Fills gap 3: who travels how far, where
 - five city regions
 
 {.fine}
-Fills gap 4: which measures, in which places
+Would help estimate question 4: which measures cut most, and where
 :::
 
 :::{grid-item-card} {octicon}`cpu;1.6em` Emissions without origin–destination data
 :class-card: research
 {octicon}`beaker` **exploratory** · method trials
 
-- predict hexagon emissions from place embeddings
-- detect travel mode from phone traces; graph neural networks
+- test whether features of places (place embeddings) can predict hexagon emissions
+- test whether travel mode can be detected from phone traces
 
 {.fine}
-Makes the maps possible where phone data are missing
+Tests whether emissions can be estimated where phone-based travel estimates are unavailable
 :::
 
 :::{grid-item-card} {octicon}`light-bulb;1.6em` Who pays, where
@@ -50,12 +50,9 @@ Makes the maps possible where phone data are missing
 - unit values for time, health and CO2 per measure
 
 {.fine}
-Fills gaps 1 and 2: who bears carbon costs, and where
+Would help estimate questions 3 and 4: who bears carbon costs, and what measures are worth, by place
 :::
 ::::
 
-{.bignum}
-emissions → places → people → costs
-
 {.next}
-Next: [what is still open for planners](unresolved.md).
+Next: [what I want to do about it](goal.md).

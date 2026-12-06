@@ -17,58 +17,63 @@ MAPICO: Mapping Commute Related Carbon Emissions with high spatial resolution ·
 {.fine}
 The [GEMMAT](explain/gemmat.md){.explain} method, step by step: what goes in, one record, and what comes out.
 
-::::{grid} 2 2 4 4
+::::{grid} 1 2 3 3
 :gutter: 2
 
 :::{grid-item-card} ![](_static/icons/phone_fact.svg){.ico} 1 · Demand
 :class-card: fact
-origin–destination trips from mobile-phone data
+trips between small areas, estimated from mobile-phone data
 :::
 
-:::{grid-item-card} ![](_static/icons/bus_good.svg){.ico} 2 · Routes
+:::{grid-item-card} ![](_static/icons/walker_fact.svg){.ico} 2 · Modes
+:class-card: fact
+car and public-transport shares from travel-survey data
+:::
+
+:::{grid-item-card} ![](_static/icons/bus_good.svg){.ico} 3 · Routes
 :class-card: good
-car, public transport and bike routed on the real network
+route distance by car and by public transport on the real network
 :::
 
-:::{grid-item-card} ![](_static/icons/exhaust_bad.svg){.ico} 3 · Emissions
+:::{grid-item-card} ![](_static/icons/exhaust_bad.svg){.ico} 4 · Emissions
 :class-card: bad
 life-cycle factors per passenger-km
 :::
 
-:::{grid-item-card} ![](_static/icons/grid_research.svg){.ico} 4 · Map
+:::{grid-item-card} ![](_static/icons/grid_research.svg){.ico} 5 · Map
 :class-card: research
-H3 hexagons; checked against municipal inventories
+by origin, on H3 hexagons; annual totals compared with municipal inventories (different boundaries)
 :::
 ::::
 
-## Results in the published papers
+## Results: two published papers and a preprint
 
 ::::{grid} 1 1 3 3
 :gutter: 3
 
-:::{grid-item-card} ![](_static/icons/car_bad.svg){.ico} Where · Helsinki region
+:::{grid-item-card} ![](_static/icons/car_bad.svg){.ico} Where · Helsinki Metropolitan Area
 :class-card: bad
 {.bignum}
 over 50 ×
 
-suburban car emissions vs public-transport emissions; highest totals 10–20 km from the centre; hotspots in high-income, low-job-density areas
+car and public transport only, published GEMMAT analysis: suburban car emissions vs public-transport emissions; highest totals 10–20 km from the centre; hotspots in high-income, low-job-density areas
 
 {.fine}
 Dey, Marín-Flores, Tenkanen 2026, *Sustainable Cities and Society*
 :::
 
-:::{grid-item-card} ![](_static/icons/bike_good.svg){.ico} What a shift does · Otaniemi
+:::{grid-item-card} ![](_static/icons/bike_good.svg){.ico} What a shift does · Otaniemi scenario
 :class-card: good
 {.bignum}
 −9%
 
-commuting CO2 if car trips under 5 km were made by e-bike
+modelled cut in commuting CO2 when car commutes under 5 km are made by e-bike in non-winter months, relative to the non-winter reference
 
 {.fine}
 Tenkanen, Chau, Dey 2024, *AGILE GIScience Series*
 :::
 
-:::{grid-item-card} ![](_static/icons/walker_good.svg){.ico} Who fits a 2030 carbon budget · four regions
+:::{grid-item-card} ![](_static/icons/walker_good.svg){.ico} Who fits a 2030 carbon budget · four regions, preprint
 :class-card: good
 :link: carbon_budget
 :link-type: doc

@@ -1,31 +1,14 @@
 # How Finland counts and forecasts transport emissions
 
 {.msg}
-Two lines of models: one **counts** what happened, one **forecasts** what a policy would do. Click any name for what goes in, what happens inside and what comes out.
+Two lines of models: one **counts** what happened, one **estimates what could happen under stated policy assumptions**. Click any name for what goes in, what happens inside and what comes out.
 
 ## Counting: from kilometres to tonnes
 
 ```{raw} html
-<figure class="flow">
-<svg viewBox="0 0 860 150" role="img" aria-labelledby="flow-t" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:inherit">
-  <title id="flow-t">Worked example: 1,000,000 vehicle-km at 5 litres per 100 km gives 50,000 litres, 0.444 GWh of fuel energy and 115 tonnes of CO2, or 57.5 g per passenger-km with two on board</title>
-  <g font-size="13" text-anchor="middle">
-    <rect x="4" y="34" width="130" height="70" rx="10" fill="#EBF2FB" stroke="#B2CCEA"/>
-    <text x="69" y="62" font-weight="700" fill="#2F6FB2">1,000,000</text><text x="69" y="82" fill="#12302A">vehicle-km/year</text>
-    <text x="172" y="64" font-size="12" fill="#6B7A75">× 5 L</text><text x="172" y="80" font-size="12" fill="#6B7A75">/100 km</text>
-    <rect x="210" y="34" width="120" height="70" rx="10" fill="#EBF2FB" stroke="#B2CCEA"/>
-    <text x="270" y="62" font-weight="700" fill="#2F6FB2">50,000</text><text x="270" y="82" fill="#12302A">litres/year</text>
-    <text x="368" y="36" font-size="12" fill="#6B7A75">× 32 MJ/L</text><text x="368" y="112" font-size="12" fill="#6B7A75">× 2.3 kg/L</text>
-    <rect x="406" y="4" width="150" height="56" rx="10" fill="#EBF2FB" stroke="#B2CCEA"/>
-    <text x="481" y="28" font-weight="700" fill="#2F6FB2">0.444 GWh</text><text x="481" y="47" fill="#12302A">fuel energy</text>
-    <rect x="406" y="74" width="150" height="56" rx="10" fill="#FDEFEF" stroke="#F0B4B4"/>
-    <text x="481" y="98" font-weight="700" fill="#D64545">115 t CO₂</text><text x="481" y="117" fill="#12302A">per year</text>
-    <text x="623" y="98" font-size="12" fill="#6B7A75">÷ 2,000,000</text><text x="623" y="114" font-size="12" fill="#6B7A75">passenger-km</text>
-    <rect x="690" y="74" width="160" height="56" rx="10" fill="#FDEFEF" stroke="#F0B4B4"/>
-    <text x="770" y="98" font-weight="700" fill="#D64545">57.5 g</text><text x="770" y="117" fill="#12302A">CO₂/passenger-km</text>
-  </g>
-  <text x="4" y="146" font-size="11" fill="#6B7A75">Synthetic teaching values; two people on board. Units only, not a model run.</text>
-</svg>
+<figure class="fig-wrap">
+<svg class="fig" viewBox="0 0 360 222" role="img" aria-labelledby="funitsmm-t funitsm-d" xmlns="http://www.w3.org/2000/svg"><title id="funitsmm-t">One quantity of fuel gives both an energy and a mass of CO2</title><desc id="funitsmm-d">50,000 litres from 1,000,000 vehicle-km at 5 litres per 100 km branch into fuel energy, 1,600,000 MJ or about 0.444 GWh, and exhaust CO2, 115 tonnes; with two people on board that is 57.5 g CO2 per passenger-km.</desc><rect x="40" y="4" width="280" height="52" rx="10" class="p-neutral"/><g transform="translate(52 16) scale(1.1)" class="pump"><rect x="0" y="0" width="13" height="20" rx="2"/><rect class="win" x="2.5" y="3" width="8" height="5" rx="1"/><path d="M13 6h2.5q1.5 0 1.5 1.5V15q0 1.5 1.5 1.5T20 15V5" fill="none" stroke-width="1.8" class="hose"/></g><text x="196" y="24" font-size="12.5" text-anchor="middle">1,000,000 vehicle-km × 5 L/100 km</text><text x="196" y="46" font-size="14" text-anchor="middle" font-weight="700">= 50,000 litres</text><g class="arr"><line x1="140" y1="58" x2="101.2" y2="80.9" stroke-width="2"/><path d="M96 84L105.2 83.8L100.6 76.1Z"/></g><g class="arr"><line x1="240" y1="58" x2="261.8" y2="79.8" stroke-width="2"/><path d="M266 84L263.5 75.2L257.2 81.5Z"/></g><rect x="4" y="86" width="172" height="92" rx="10" class="p-fact"/><g transform="translate(14 96) scale(1.0)" class="bolt"><path d="M9 0 1 12H7L5 22 14 8H8Z"/></g><text x="98" y="106" font-size="13.5" text-anchor="middle" font-weight="700" class="t-fact">Fuel energy</text><text x="90" y="128" font-size="12.5" text-anchor="middle">50,000 L × 32 MJ/L</text><text x="90" y="148" font-size="12.5" text-anchor="middle" font-weight="700">= 1,600,000 MJ</text><text x="90" y="168" font-size="12.5" text-anchor="middle" font-weight="700">≈ 0.444 GWh</text><rect x="184" y="86" width="172" height="92" rx="10" class="p-bad"/><g transform="translate(190 94) scale(0.9)" class="cloud"><circle cx="7" cy="11" r="6"/><circle cx="14" cy="7" r="7"/><circle cx="21" cy="11" r="6"/><rect x="7" y="10" width="14" height="7"/></g><text x="280" y="106" font-size="13.5" text-anchor="middle" font-weight="700" class="t-bad">Exhaust CO₂</text><text x="270" y="128" font-size="12.5" text-anchor="middle">50,000 L × 2.3 kg/L</text><text x="270" y="148" font-size="12.5" text-anchor="middle" font-weight="700">= 115 tonnes</text><text x="354" y="198" font-size="12" text-anchor="end" class="t-mute">÷ 2,000,000 passenger-km (2 on board)</text><text x="354" y="216" font-size="12.5" text-anchor="end" font-weight="700" class="t-mute">= 57.5 g CO₂ per passenger-km</text></svg>
+<figcaption>Synthetic teaching values, not a model run: 1,000,000 vehicle-km at 5 litres per 100 km, with two people on board.</figcaption>
 </figure>
 ```
 
@@ -68,11 +51,11 @@ VTT, 2022 · vehicle cohorts → km → energy → fuel blend → GHG, to 2050 �
 |---|---|---|
 | [{octicon}`list-unordered`]{.fact} | List measures | obligation, purchase subsidy, remote work |
 | [{octicon}`gear`]{.fact} | Change model inputs | fleet, vehicle-km or fuel use |
-| [{octicon}`sync`]{.fact} | Add them in [300 random orders](explain/random-orders.md){.explain} | each measure's share of an overlapping cut |
-| [{octicon}`graph`]{.fact} | Compare [WEM and WAM](explain/wem-wam.md){.explain} | existing vs additional measures |
+| [{octicon}`sync`]{.fact} | Add them in [300 random orders](explain/random-orders.md){.explain} (VTT's 2022 study for Traficom) | average each measure's contribution across the orders |
+| [{octicon}`graph`]{.fact} | Compare [WEM and WAM](explain/wem-wam.md){.explain} | with existing measures (WEM) vs with additional measures (WAM) |
 
 {.bignum}
-Helsinki region in 2040 vs 2005: −59% (WEM), −82% (WAM)
+Helsinki region, 2040 vs 2005: −59% with existing measures (WEM), −82% with additional measures (WAM)
 
 {.fine}
 VTT for HSL (2023), printed p. 22; results of [scenarios, not predictions](explain/scenario.md){.explain}.
@@ -82,9 +65,9 @@ VTT for HSL (2023), printed p. 22; results of [scenarios, not predictions](expla
 ::::{grid} 1 1 2 2
 :gutter: 3
 
-:::{grid-item-card} {octicon}`tag;1.4em` No price response
+:::{grid-item-card} {octicon}`tag;1.4em` Prices enter as assumed mileage
 :class-card: research
-ELIISA "does not contain any price-related variables"; fuel taxation left out
+ELIISA takes mileage assumptions as input, which can reflect an externally estimated response to prices; in the 2023 method it "does not contain any price-related variables" (printed pp. 13 and 18)
 :::
 
 :::{grid-item-card} {octicon}`location;1.4em` Place by mileage shares (one study)

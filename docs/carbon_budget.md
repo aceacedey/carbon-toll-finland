@@ -1,7 +1,7 @@
 # Can everyday travel fit a 2030 carbon budget?
 
 {.msg}
-A personal **carbon budget** for travel: can each person reach the places they **need** each week without exceeding a **Paris-compatible** limit?
+A personal **carbon budget** for travel: can each person reach the places they **need** each week without exceeding a **Paris-compatible** limit? Results from a **preprint**, for a **modelled weekly itinerary** of each phone user in four Finnish city regions.
 
 {.fine}
 Concept and framework: César Marín-Flores and Henrikki Tenkanen, Aalto University, with Xiuning Zhang and Elsa Arcaute (UCL CASA) · routing and emission estimation: Subhrasankha Dey
@@ -18,7 +18,7 @@ Concept and framework: César Marín-Flores and Henrikki Tenkanen, Aalto Univers
 {.bignum}
 7 kg CO2e
 
-per person per week (≈ 1 kg a day), from the milder −72%
+per person per week (≈ 1 kg a day): the study's weekly benchmark, from the 72% reduction pathway. CO₂e (CO₂-equivalent) counts all greenhouse gases as CO₂
 :::
 
 :::{grid-item-card} ![](_static/icons/home_fact.svg){.ico} 2 · Needs
@@ -33,7 +33,7 @@ a week: 4 work or study · 2 social · 2 recreation · 1 shopping
 
 :::{grid-item-card} ![](_static/icons/phone_fact.svg){.ico} 3 · Real trips
 :class-card: fact
-destinations each person **actually** visits, from mobile-phone data, chained into tours from home
+destinations **inferred from each user's phone records**, chained into tours from home
 :::
 
 :::{grid-item-card} ![](_static/icons/grid_research.svg){.ico} 4 · Test
@@ -58,7 +58,7 @@ answered **per person**, **per mode**, **per place**
 
 :::{grid-item-card} {octicon}`location;1.4em` Place matters
 :class-card: fact
-public transport fits in the core, fails more often in suburbs
+by public transport, more users stayed within the budget in central areas than in the suburbs
 :::
 
 :::{grid-item-card} {octicon}`graph;1.4em` Income matters
@@ -76,7 +76,7 @@ assuming the **nearest** shop or park overstates compliance by **more than 20%**
 
 - {octicon}`arrow-right` turns a national target into a **test for each person and place**
 - {octicon}`arrow-right` shows where **electrification is not enough** and mode shift must carry the cut
-- {octicon}`arrow-right` keeps the **social floor**: cuts that still let people reach work, friends, nature and shops
+- {octicon}`arrow-right` keeps **decent mobility**: cuts that still let people make the weekly trips tested here, to work, friends, recreation and shops
 
 {.fine}
 The Explorer offers a carbon-budget view: from a chosen origin, the destinations reachable within the budget, by mode → [MAPICO](mapico.md).
@@ -95,4 +95,4 @@ Sources: Marín-Flores, Dey, Zhang, Arcaute, Tenkanen (2026), preprint, [doi:10.
 | {octicon}`trophy` | **Funding and data** | as acknowledged in the preprint |
 
 {.next}
-Next: [what we are building next](ongoing.md).
+Next: [what our results answer, and what is still open](unresolved.md).

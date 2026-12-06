@@ -9,7 +9,7 @@
   <div class="arrow">→</div>
   <div class="box"><strong>GEMMAT</strong><br>route every OD pair by car and public transport, split trips by mode, multiply km by g CO₂/passenger-km</div>
   <div class="arrow">→</div>
-  <div class="out"><strong>Out</strong><br>CO₂ per hexagon, mode and time window; checked against municipal inventories</div>
+  <div class="out"><strong>Out</strong><br>CO₂ per hexagon, mode and time window, by origin; annual totals compared with municipal inventories, which use different boundaries</div>
 </div>
 ```
 

@@ -1,51 +1,83 @@
-# What is still open for planners
+# What our results answer, and what is still open
 
 {.msg}
-Questions 1 and 2 on [the start page](index.md) have first answers from MAPICO; questions 3 and 4, **who bears the cost** and **which measures cut most for their cost**, remain open. Four gaps stand between them and an answer.
+The four questions on the [start page](index.md), after the results: the first two have **first answers under stated conditions**; for the last two, this page lists **what still has to be estimated**.
+
+## The four questions, after the results
 
 ::::{grid} 1 1 2 2
 :gutter: 3
 
-:::{grid-item-card} {octicon}`people;1.6em` A · Who pays, and where?
-:class-card: research
-**Gap:** ETS2 raises fuel prices from 2028; costs per household and neighbourhood are not measured
+:::{grid-item-card} ![](_static/icons/pin_fact.svg){.ico} 1 · Where do travel emissions arise?
+:class-card: fact
+**First answer.** The published GEMMAT analysis maps car and public-transport CO₂ by origin on H3 hexagons in the Helsinki Metropolitan Area, from phone-based travel demand (Dey, Marín-Flores and Tenkanen 2026).
 
-**Why planners care:** the Social Climate Fund and local compensation need targets
-
-**What would answer it:** fossil fuel use behind each trip → covered CO₂ × permit price × pass-through, allocated to areas and income groups by a stated rule
+**Conditions:** car and public transport only; one region in the published paper; the [Mobility Explorer](mapico.md) extends the estimates to five city regions, and their data paper is in preparation.
 :::
 
-:::{grid-item-card} {octicon}`tag;1.6em` B · Will people respond to price?
+:::{grid-item-card} ![](_static/icons/walker_fact.svg){.ico} 2 · Who can travel within a climate target?
+:class-card: fact
+**First answer.** In four city regions, fewer than 6% of users meet their weekly needs within 7 kg CO₂e by petrol or diesel car, 38% by electric car and 61–70% by public transport ([carbon budget](carbon_budget.md)).
+
+**Conditions:** a preprint; modelled weekly itineraries inferred from phone records; one weekly benchmark.
+:::
+
+:::{grid-item-card} ![](_static/icons/euro_research.svg){.ico} 3 · Who bears the cost of carbon pricing?
 :class-card: research
-**Gap:** the national road model has no price variables
+**Still to estimate:** the fossil fuel used for each area's trips, the ETS2 allowance price, how far suppliers pass it on to pump prices, and the income of the areas where the trips start.
+:::
+
+:::{grid-item-card} ![](_static/icons/bus_research.svg){.ico} 4 · Which measures cut most for their cost, where?
+:class-card: research
+**Still to estimate:** what named measures change in the trips made from particular places, what the measures cost, and their effects on time, safety and CO₂ valued with appraisal [unit values](explain/unit-values.md){.explain}.
+:::
+::::
+
+## What each open question needs
+
+::::{grid} 1 1 2 2
+:gutter: 3
+
+:::{grid-item-card} {octicon}`people;1.6em` For question 3 · Who pays, and where?
+:class-card: research
+**What is missing:** ETS2 raises fuel prices from 2028; costs per household and neighbourhood are not measured in the sources used on this site
+
+**Why planners care:** the Social Climate Fund and local compensation need to know who is affected
+
+**What would answer it:** fossil fuel use behind each trip → covered CO₂ × allowance price × pass-through, allocated to areas and income groups by a stated rule
+:::
+
+:::{grid-item-card} {octicon}`tag;1.6em` For questions 3 and 4 · How do people respond to price?
+:class-card: research
+**What is missing:** in the 2023 method, ELIISA takes mileage as an input and contains no price-related variables, so a response to prices has to be estimated elsewhere (Markkanen et al. 2023, printed pp. 13 and 18)
 
 **Why planners care:** ETS2 is a price instrument
 
-**What would answer it:** elasticities by trip type and area, linked to scenario models
+**What would answer it:** elasticities by trip type and area, entered into scenario models as mileage paths
 :::
 
-:::{grid-item-card} {octicon}`location;1.6em` C · What does a measure do here?
+:::{grid-item-card} {octicon}`location;1.6em` For question 4 · What does a measure do here?
 :class-card: research
-**Gap:** in the 2023 Helsinki-region study, some national measures were allocated to the region by its share of vehicle-km
+**What is missing:** in the 2023 Helsinki-region study, some national measures were allocated to the region by its share of vehicle-km (Aittoniemi et al. 2023)
 
 **Why planners care:** cycle lanes, transit and charging are placed street by street
 
 **What would answer it:** trip-level demand as a model input where a measure acts on particular places
 :::
 
-:::{grid-item-card} {octicon}`law;1.6em` D · Is it worth it?
+:::{grid-item-card} {octicon}`law;1.6em` For question 4 · Is it worth it, here?
 :class-card: research
-**Gap:** costs and benefits are assessed case by case, apart from emission scenarios
+**What is missing:** the emission scenarios and the appraisals cited on this site come from separate studies; could policy scenarios be linked to appraisal values and local costs?
 
 **Why planners care:** budgets need € per tonne and co-benefits (health, time, safety)
 
-**What would answer it:** unit values attached to scenario results, measure by measure
+**What would answer it:** unit values attached to scenario results, measure by measure and place by place
 :::
 ::::
 
 ## How a household's ETS2 cost could be estimated
 
-Gap A needs the fossil fuel behind each household's trips. The arithmetic itself is simple; the missing part is knowing who uses how many litres, and where.
+Question 3 needs the fossil fuel behind each household's trips. The arithmetic itself is simple; the missing part is knowing who uses how many litres, and where.
 
 ```{raw} html
 <figure class="fig-wrap">
@@ -54,11 +86,8 @@ Gap A needs the fossil fuel behind each household's trips. The arithmetic itself
 </figure>
 ```
 
-{.bignum}
-Totals → places → people → costs
-
 {.fine}
-Gaps B and C are stated by VTT's own reports (Markkanen et al. 2023, printed p. 13; Aittoniemi et al. 2023). Gaps A and D are my reading of the documents listed in [References](references.md); I have not found a Finnish study that answers them at neighbourhood scale.
+The limits on price response and place are stated in VTT's own reports (Markkanen et al. 2023, printed pp. 13 and 18; Aittoniemi et al. 2023). The items on costs and appraisal are my reading of the documents listed in [References](references.md); I have not found a Finnish study that answers them at neighbourhood scale.
 
 {.next}
-Next: [what I want to do about it](goal.md).
+Next: [what we are building next, and which question each piece serves](ongoing.md).

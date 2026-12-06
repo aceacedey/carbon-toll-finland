@@ -1,7 +1,7 @@
 # Data in a nutshell
 
 {.msg}
-Every number on this site is built from **four kinds of data**: how much people travel, in what vehicles, what each km emits, and who the people are. Some are **open**, some need **permission**, some must be **bought**.
+The transport estimates on this site draw on **four kinds of data**: how much people travel, in what vehicles, what each km emits, and who the people are. Some are **open**, some need **permission**, some must be **bought**.
 
 {.legend}
 [open]{.access .open} free to download and reuse · [permission]{.access .permit} released on request, with conditions · [paid]{.access .paid} commercial or chargeable licence · [not established]{.access .unknown} access unclear

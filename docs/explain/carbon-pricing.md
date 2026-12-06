@@ -1,7 +1,7 @@
 # Carbon pricing
 
 {.quick}
-**How can the person who emits be made to pay for the damage?** By putting a price on each tonne of CO₂, so that the [external cost](externality.md){.explain} becomes part of the fuel price. There are two forms:
+**How can the climate cost of fuel be brought into its price?** By putting a charge on each tonne of CO₂, so that part of the [external cost](externality.md){.explain} enters the fuel price; how much reaches the pump depends on how far fuel suppliers pass the charge on. A carbon price and an estimate of the damage answer different questions. There are two forms:
 
 | | Carbon tax | Cap-and-trade |
 |---|---|---|
