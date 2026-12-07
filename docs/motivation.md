@@ -19,14 +19,11 @@ At the same increase per litre, a household that buys more petrol pays more, bef
 
 ## Who can change how they travel
 
-Whether a household can then buy less petrol depends in part on the alternatives for its usual journeys. Imagine two people who both drive to work, as a hypothetical example. One person has a frequent bus along the same route, so if petrol costs more, they can take the bus on some days and buy fewer litres. The other starts work before the first bus runs, so in this example they still need to drive for that shift. In this example, the litres a household buys today set its immediate extra cost, whereas the routes, services and timetables near its home decide which trips it could change. For planners, the practical question is therefore where a better bus service or a safer cycling connection would let people change a trip, and where households would still face the higher cost.
+Whether a household can then buy less petrol depends in part on the alternatives for its usual journeys. Imagine two people who both drive to work. One person has a frequent bus along the same route, so if petrol costs more, they can take the bus on some days and buy fewer litres. The other starts work before the first bus runs, so they still need to drive for that shift. In this example, the litres a household buys today set its immediate extra cost, whereas the routes, services and timetables near its home decide which trips it could change. For planners, the practical question is therefore where a better bus service or a safer cycling connection would let people change a trip, and where households would still face the higher cost.
 
 ## What this asks of the data
 
 A national emissions total tells us how much CO₂ road transport emits each year, but not who would pay more or who could change a trip. Planning an alternative requires knowing where journeys start and end, how people travel today and which alternatives could serve those journeys. Estimating what a household pays requires a different kind of data: its fuel purchases, or a defensible estimate of its fuel use. The next page shows what Finland's main data sources record, and which of these questions each can help answer.
-
-{.fine}
-Each source is linked where it is used; the full list is under [References](references.md).
 
 {.next}
 Next: [what each data source records, and what it misses](problem.md).

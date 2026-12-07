@@ -4,7 +4,7 @@
 {.msg}
 Three examples from Finland answer the two questions of the [previous page](finland.md). A speed-limit appraisal shows **what planners compare**, a household's fuel bill shows **what a price on emissions changes**, and a comparison of two measures shows **how a target is met at the lowest cost**.
 
-Burning fuel causes climate damage beyond the fuel bill, which economists call an [externality](explain/externality.md){.explain} (Pigou 1920). [Carbon pricing](explain/carbon-pricing.md){.explain} puts a price on greenhouse gas emissions, typically through a carbon tax or an emissions trading system ([World Bank, Carbon Pricing Dashboard](https://carbonpricingdashboard.worldbank.org/)), and so gives those covered by the policy a financial reason to reduce emissions. Finland's existing fuel tax includes a CO₂ component, which began as the carbon tax of 1990 ([IEA](https://www.iea.org/policies/3934-co2-tax-on-fossil-fuels)); the window on carbon pricing gives its rates by year.
+Burning fuel causes climate damage beyond the fuel bill, which economists call an [externality](explain/externality.md){.explain} (Pigou 1920). [Carbon pricing](explain/carbon-pricing.md){.explain} puts a price on greenhouse gas emissions, typically through a carbon tax or an emissions trading system ([World Bank, Carbon Pricing Dashboard](https://carbonpricingdashboard.worldbank.org/)), and so gives those covered by the policy a financial reason to reduce emissions. Finland's existing fuel tax includes a CO₂ component, which began as the carbon tax of 1990 ([IEA](https://www.iea.org/policies/3934-co2-tax-on-fossil-fuels)).
 
 ::::{grid} 1 1 3 3
 :gutter: 3
@@ -61,7 +61,7 @@ Here + is a gain to society. The report's table 7 states changes in costs, so be
 In this study, the CO₂ benefit is about 2.4% of the estimated yearly benefits
 
 {.fine}
-0.06 of 2.49 million euros; my calculation from table 7.
+0.06 of 2.49 million euros a year, calculated from table 7.
 
 The report concludes that lowering the summer limit to 90 km/h on these sections would be socio-economically beneficial overall (printed p. 15). The appraisal estimates effects on the selected roads; how its costs and benefits fall on households in different places lies outside its scope.
 

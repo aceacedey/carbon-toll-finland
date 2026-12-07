@@ -32,7 +32,7 @@ open data and maps for cities, agencies and companies
 | [{octicon}`zap`]{.fact} | **Transport energy** | TCS Research: electric-vehicle charging and discharging schedules with building HVAC loads, using PyBaMM battery models |
 | [{octicon}`git-merge`]{.fact} | **Multimodal data** | with CSIRO: origin–destination datasets for Sydney's train and metro services and Queensland's bus, rail, tram and ferry services |
 | [{octicon}`pencil`]{.fact} | **Proposals and supervision** | TRACE (Academy Research Fellowship proposal, lead applicant, submitted 2026); contribution to the funded CHIST-ERA Geo-R2LLM proposal; six completed Master's theses and one doctoral co-supervision |
-| [{octicon}`mortar-board`]{.fact} | **Teaching** | GeoAI lectures at Aalto; this site follows the same icon-based style |
+| [{octicon}`mortar-board`]{.fact} | **Teaching** | GeoAI lectures at Aalto |
 
 ## Contact
 
@@ -43,9 +43,6 @@ open data and maps for cities, agencies and companies
 | {octicon}`mark-github` | [GitHub](https://github.com/aceacedey) |
 | {octicon}`id-badge` | [ORCID 0000-0001-5494-1111](https://orcid.org/0000-0001-5494-1111) |
 | {octicon}`organization` | [Aalto research portal](https://research.aalto.fi/en/persons/subhrasankha-dey) |
-
-{.fine}
-Publications: see [References](references.md), section "Our work".
 
 {.next}
 Next: [every paper and report used on this site](references.md).

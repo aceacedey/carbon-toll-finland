@@ -35,6 +35,8 @@ The four questions on the [start page](index.md), after the results: the first t
 
 ## What each open question needs
 
+The items on costs and appraisal are my reading of the documents listed in [References](references.md); I have not found a Finnish study that answers them at neighbourhood scale.
+
 ::::{grid} 1 1 2 2
 :gutter: 3
 
@@ -93,9 +95,6 @@ A household's added cost is the annual litres it buys × the estimated increase 
 <figcaption>Illustrative: €45 per tonne (2020 prices) is the ETS2 trigger level, not a forecast; full pass-through assumed, before VAT. See <a href="economics.html">Costs and carbon pricing</a> for the steps.</figcaption>
 </figure>
 ```
-
-{.fine}
-How prices and place enter the scenarios is described in VTT's own reports (Markkanen et al. 2023, printed pp. 9, 13 and 18; Aittoniemi et al. 2023, printed pp. 17 and 23). The items on costs and appraisal are my reading of the documents listed in [References](references.md); I have not found a Finnish study that answers them at neighbourhood scale.
 
 {.next}
 Next: [what we are building next, and which question each piece serves](ongoing.md).

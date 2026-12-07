@@ -14,8 +14,7 @@ MAPICO: Mapping Commute Related Carbon Emissions with high spatial resolution ·
 
 ## The GEMMAT method
 
-{.fine}
-The [GEMMAT](explain/gemmat.md){.explain} method, step by step: what goes in, one record, and what comes out.
+[GEMMAT](explain/gemmat.md){.explain} estimates the CO₂ of car and public-transport trips in five steps:
 
 ::::{grid} 1 2 3 3
 :gutter: 2

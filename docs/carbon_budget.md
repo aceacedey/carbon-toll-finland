@@ -68,7 +68,7 @@ by public transport, 80–85% within budget in the lowest-income areas of Oulu a
 
 :::{grid-item-card} {octicon}`alert;1.4em` Real trips matter
 :class-card: research
-assigning each user the **nearest** destination of each category, instead of the destinations observed in the phone data, overstated compliance by **more than 20%** in all four cities (the preprint's wording, p. 14; the detail is in its Supplementary Material D)
+assigning each user the **nearest** destination of each category, instead of the destinations observed in the phone data, overstated compliance by **more than 20%** in all four cities (preprint, p. 14)
 :::
 ::::
 

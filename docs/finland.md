@@ -3,8 +3,6 @@
 {.msg}
 Finland has **priced** carbon since 1990, **counted** transport emissions with national models since the 1990s and, since 2015, **assessed** packages of measures with scenario models; the timeline shows these lines side by side.
 
-Each row says what happened, what it added to Finland's policy, and where to check it.
-
 ::::{div} timeline
 | | Year | What happened, and what it added | Source |
 |---|---|---|---|
@@ -35,7 +33,7 @@ Each row says what happened, what it added to Finland's policy, and where to che
 
 :::{grid-item-card} {octicon}`stack;1.4em` Measures interact
 :class-card: fact
-The obligation, subsidies, EU CO₂ limits and emissions trading overlap; in its 2022 study for Traficom, VTT added the measures in [300 random orders](explain/random-orders.md){.explain} and reported each measure's mean effect
+The obligation, subsidies, EU CO₂ limits and emissions trading overlap; in its 2022 study for Traficom, VTT added the measures in [300 random orders](explain/random-orders.md){.explain} and reported each measure's mean effect (Markkanen 2022)
 :::
 
 :::{grid-item-card} {octicon}`clock;1.4em` Lower now, costlier later
@@ -48,9 +46,6 @@ A lower short-term obligation postpones some cuts; the Climate Change Panel esti
 In the Helsinki-region study the starting fleet was regional, and several national measures were allocated by the region's **share of mileage or vehicles** (Aittoniemi et al. 2023, printed pp. 17 and 23)
 :::
 ::::
-
-{.fine}
-Sources are linked in the table; the full list is under [References](references.md). The 300 random orders: Markkanen 2022.
 
 ## From policy to costs
 

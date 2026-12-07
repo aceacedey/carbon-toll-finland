@@ -4,7 +4,7 @@
 The transport estimates on this site draw on **four kinds of data**: how much people travel, in what vehicles, what each km emits, and who the people are. Some are **open**, some need **permission**, some must be **bought**.
 
 {.legend}
-[open]{.access .open} free to download and reuse · [permission]{.access .permit} released on request, with conditions · [paid]{.access .paid} commercial or chargeable licence · [not established]{.access .unknown} access unclear
+[open]{.access .open} free to download and reuse · [permission]{.access .permit} released on request, with conditions · [paid]{.access .paid} commercial or chargeable licence · [not established]{.access .unknown} access unclear · as checked on 6 December 2026
 
 Click any dataset for what one row means, its columns and units, and which model uses it.
 
@@ -147,9 +147,6 @@ household spending linked to home grid square and income
 **Who:** Statistics Finland research access; the basis for a Social Climate Fund map
 :::
 ::::
-
-{.fine}
-Access shown as checked on 6 December 2026 from the producers' pages and the documents on this site; licence terms change, so check before use.
 
 {.next}
 Next: [what MAPICO built from these data](mapico.md).
