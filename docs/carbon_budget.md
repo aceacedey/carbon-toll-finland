@@ -37,7 +37,7 @@ destinations **inferred from each user's phone records**, chained into tours fro
 :class-card: research
 Does the modelled week of travel for those nine visits fit within 7 kg CO₂e?
 
-answered **per person**, **per mode**, **per place**
+The study compares modelled weekly travel with the benchmark for each person and travel mode, and reports how the results vary by area.
 :::
 ::::
 
@@ -71,9 +71,9 @@ A larger share of modelled itineraries met the benchmark when the study assigned
 
 ## Uses in planning
 
-- {octicon}`arrow-right` expresses a national reduction pathway as a weekly amount per person, against which the travel of a place or a mode can be compared
-- {octicon}`arrow-right` identifies places where modelled **electric-car travel still exceeds the benchmark**, where cycling and public-transport alternatives could be tested
-- {octicon}`arrow-right` keeps **decent mobility**: cuts that still let people make the weekly trips tested here, to work, friends, recreation and shops
+- {octicon}`arrow-right` A weekly benchmark per person lets planners compare travel emissions across areas and modes.
+- {octicon}`arrow-right` Where modelled **electric-car travel still exceeds the benchmark**, planners could test cycling and public-transport alternatives.
+- {octicon}`arrow-right` Planners can use the **decent mobility** approach to ask whether a policy would still let people make the weekly trips tested in the study, to work, friends, recreation and shops.
 
 {.fine}
 The Explorer offers a carbon-budget view: from a chosen origin, the destinations reachable within the budget, by mode → [MAPICO](mapico.md).

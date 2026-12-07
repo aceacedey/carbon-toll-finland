@@ -1,7 +1,7 @@
 # Finland's transport emissions policy, 1990–2028
 
 {.msg}
-Finland has **priced** carbon since 1990, **estimated** transport emissions with national models since the 1990s and, since 2015, **assessed** packages of measures with scenario models; the timeline shows these lines side by side.
+Finland introduced a carbon tax in 1990 and began estimating transport emissions with national models in the 1990s. Since 2015, VTT has used scenario models to assess how transport measures work together.
 
 ::::{div} timeline
 | | Year | What happened, and what it added | Source |
@@ -36,12 +36,12 @@ Finland has **priced** carbon since 1990, **estimated** transport emissions with
 The obligation, subsidies, EU CO₂ limits and emissions trading overlap; in its 2022 study for Traficom, VTT added the measures in [300 random orders](explain/random-orders.md){.explain} and reported each measure's mean effect (Markkanen 2022)
 :::
 
-:::{grid-item-card} {octicon}`clock;1.4em` Lower now, costlier later
+:::{grid-item-card} {octicon}`clock;1.4em` A lower biofuel obligation delays some cuts
 :class-card: bad
 A lower short-term obligation postpones some cuts; the Climate Change Panel estimates it is cheaper to 2030 but costlier once later climate action is counted
 :::
 
-:::{grid-item-card} {octicon}`location;1.4em` Place enters as a share
+:::{grid-item-card} {octicon}`location;1.4em` Estimating the effects of national measures in the Helsinki region
 :class-card: research
 In the Helsinki-region study the starting fleet was regional, and several national measures were allocated by the region's **share of mileage or vehicles** (Aittoniemi et al. 2023, printed pp. 17 and 23)
 :::

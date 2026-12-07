@@ -3,7 +3,7 @@
 {.quick}
 **What is one hour, one accident or one tonne of CO₂ worth?** Unit values are the agreed euro values that turn modelled changes into money in a [cost-benefit analysis](cost-benefit.md){.explain}. In Finland, the Finnish Transport Infrastructure Agency (Väylävirasto) publishes them for road, rail and waterway projects and updates them about every four years. <span class="access open">published</span>
 
-For one tonne of CO₂ several euro values exist, each answering a different question; appraisal guidance chooses which one the unit value is based on.
+A tax or allowance price gives the amount charged per tonne of CO₂. An appraisal uses the value specified in its guidance to compare CO₂ with effects such as travel time or safety.
 
 ```{raw} html
 <figure class="fig-wrap">

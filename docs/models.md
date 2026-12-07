@@ -2,7 +2,7 @@
 # How Finland estimates and projects transport emissions
 
 {.msg}
-The speed-limit appraisal on the [previous page](economics.md) needed the tonnes of CO₂ that a lower limit would avoid. Such estimates come from two kinds of model. Road transport accounted for 95% of the emissions of domestic transport in 2024 ([Statistics Finland 2026, printed p. 106](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=107)), and for it Statistics Finland's inventory estimates past fuel use and emissions from vehicle activity, fuel-sales statistics and emission factors, whereas scenario models estimate what could change under stated policies. Each explanation window gives a model's inputs, calculation and outputs.
+The [speed-limit appraisal](economics.md) estimated how much less CO₂ cars and vans would emit on the selected roads under a lower limit. The national inventory and the scenario models answer two other questions. The inventory estimates how much fuel road vehicles used and how much they emitted in past years, whereas scenario models estimate how fuel use and emissions could change under proposed policies. Road transport accounted for 95% of the emissions of domestic transport in 2024 ([Statistics Finland 2026, printed p. 106](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=107)), so the examples here focus on road transport. For the inventory, Statistics Finland uses vehicle activity, fuel-sales statistics and emission factors.
 
 (counting-from-kilometres-to-tonnes)=
 ## Estimating past emissions: from kilometres to tonnes
@@ -79,7 +79,7 @@ ELIISA can take a regional fleet as input (printed p. 11). In the 2023 Helsinki-
 :::
 ::::
 
-Trip-based estimates, such as those of our [MAPICO](mapico.md) work, could help refine the regional assumptions about how much vehicles are driven; this link is a proposal that has not been tested. Neither line of models gives the fuel use of a household.
+Trip counts and modelled route distances from our [MAPICO](mapico.md) work could help refine estimates of how far vehicles are driven in each region. We have yet to test this approach. Estimating household fuel use would require data on individual households.
 
 Finland publishes its inventory as annual totals, and the published ELIISA scenarios give annual estimates. These annual figures leave open how much emissions vary between winter and summer.
 

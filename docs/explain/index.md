@@ -1,7 +1,7 @@
 # Explanations
 
 {.msg}
-Every model, dataset and term that the pages open in a window. Each also works as a normal page.
+The models, datasets and terms used on this site, each with a short explanation. The same explanations open as windows from the links in the text.
 
 ## Models
 

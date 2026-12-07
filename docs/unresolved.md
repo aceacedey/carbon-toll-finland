@@ -1,7 +1,7 @@
 # What our results answer, and what is still open
 
 {.msg}
-The four questions on the [start page](index.md), after the results: the first two have **first answers under stated conditions**; for the last two, this page lists **what still has to be estimated**.
+Our studies estimate emissions from trips that start in each neighbourhood and test whether weekly travel fits within a carbon budget. Of the [four questions we are working on](index.md), two remain open. We still need to estimate who pays more for fuel and where measures can reduce emissions for a given cost.
 
 ## The four questions, after the results
 
@@ -48,14 +48,14 @@ The items on costs and appraisal are my reading of the documents listed in [Refe
 
 **Why planners care:** the Social Climate Fund and local compensation need to know who is affected
 
-**What would answer it:** the litres of each fuel that households buy and the increase in price per litre they would face under ETS2, compared across areas and income groups by a stated grouping rule
+**What would answer it:** the litres of each fuel that households buy and the increase in price per litre they would face under ETS2, and a rule for assigning households to areas and income groups
 :::
 
 :::{grid-item-card} {octicon}`tag;1.6em` For questions 3 and 4 · How do people respond to price?
 :class-card: research
 **What exists:** ELIISA has no price variable; the effect of energy prices can be entered through the average kilometres driven each year, taken from an economic model (Markkanen et al. 2023, printed p. 13), and the 2022 scenarios entered the EU emissions trading for transport fuels as lower car and van mileage (Markkanen 2022, p. 21)
 
-**What is missing:** the kilometres driven each year under a price, by trip type and area
+**What is missing:** annual kilometres driven at different fuel prices, by trip type and area
 
 **Why planners care:** To estimate how much ETS2 could cut road emissions, planners need to know how much people might drive at different fuel prices.
 
@@ -68,9 +68,9 @@ The items on costs and appraisal are my reading of the documents listed in [Refe
 
 **What could be added:** where the trips affected by a measure start and end
 
-**Why planners care:** cycle lanes, transit and charging are placed street by street
+**Why planners care:** cycle lanes, public-transport services and charging sites are placed street by street
 
-**What would answer it:** trip-level demand as a model input where a measure acts on particular places
+**What would answer it:** estimated numbers of trips that start or end near a proposed cycle lane, public-transport service or charging site
 :::
 
 :::{grid-item-card} {octicon}`law;1.6em` For question 4 · Is it worth it, here?
@@ -79,7 +79,7 @@ The items on costs and appraisal are my reading of the documents listed in [Refe
 
 **What could be added:** unit values and local costs attached to scenario results
 
-**Why planners care:** budgets need € per tonne and co-benefits (health, time, safety)
+**Why planners care:** planners need to compare the cost per tonne of CO₂ avoided and the effects on health, travel time and safety
 
 **What would answer it:** unit values attached to scenario results, measure by measure and place by place
 :::
@@ -90,4 +90,4 @@ The items on costs and appraisal are my reading of the documents listed in [Refe
 A household's added annual spending is, for each fuel, the litres it buys in a year times the ETS2-related increase in price per litre, as long as its purchases stay the same. The price increase rests on assumptions about the allowance price and about how much suppliers pass on, whereas comparing households requires their fuel purchases or an estimate of their fuel use. The [worked example under Costs and carbon pricing](#what-does-a-carbon-price-change-for-a-household-carbon-pricing) shows the three steps for two households.
 
 {.next}
-Next: [what we are building next, and which question each piece serves](ongoing.md).
+Next: [our work on travel data, commuting alternatives and household costs](ongoing.md).

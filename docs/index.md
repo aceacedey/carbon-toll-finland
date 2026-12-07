@@ -8,7 +8,7 @@ How much CO₂ does everyday travel generate across Finland, and who would pay m
 
 Transport moves people and goods in road vehicles, trains, ships and aircraft. Where these burn fossil fuels, they emit carbon dioxide (CO₂), which contributes to global warming. With this warming, extreme heat events have increased, and they have caused illness and deaths in all regions ([IPCC 2023, Summary for Policymakers, A.2.5](https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/)). The costs of such effects fall on people and public services far from where the fuel was burned. Economists call costs imposed on others [external costs](explain/externality.md){.explain} (Pigou 1920; [Schroten et al. 2019, chapter 5](https://doi.org/10.2832/27212)).
 
-A transport measure is a change that a public authority makes to the transport system, such as a lower speed limit, a new tram line or a higher biofuel share. Any such measure can change how much CO₂ is emitted, and with it these costs, even when its purpose is a different one, such as road safety. To assess a proposed measure, transport planners therefore estimate how emissions would change compared with keeping current conditions. For a lower speed limit, for example, the estimate lets them compare the climate benefit with the changes in safety and travel time. [Cost-benefit analysis](explain/cost-benefit.md){.explain} makes this comparison in euros where an effect can be priced, using agreed values per unit, the [unit values](explain/unit-values.md){.explain}, such as euros per hour of travel time and per tonne of CO₂ (Dupuit 1844; Schroten et al. 2019). The value per tonne can reflect the [social cost of carbon](explain/social-cost-carbon.md){.explain}, an estimate of the present monetary value of the harm from one more tonne (Stern 2006). Where an emissions target is already set, planners instead compare the options by their cost per tonne of CO₂ avoided.
+A transport measure is a change that a public authority makes to the transport system, such as a lower speed limit, a new tram line or a higher biofuel share. A measure introduced for road safety can also change CO₂ emissions and the climate costs associated with them. To assess a proposed measure, transport planners therefore estimate how emissions would change compared with keeping current conditions. For a lower speed limit, for example, the estimate lets them compare the climate benefit with the changes in safety and travel time. [Cost-benefit analysis](explain/cost-benefit.md){.explain} makes this comparison in euros where an effect can be priced, using agreed values per unit, the [unit values](explain/unit-values.md){.explain}, such as euros per hour of travel time and per tonne of CO₂ (Dupuit 1844; Schroten et al. 2019). The value per tonne can reflect the [social cost of carbon](explain/social-cost-carbon.md){.explain}, an estimate of the present monetary value of the harm from one more tonne (Stern 2006). Where an emissions target is already set, planners instead compare the options by their cost per tonne of CO₂ avoided.
 
 [Carbon pricing](explain/carbon-pricing.md){.explain} puts a price on greenhouse gas emissions, typically through a carbon tax or an emissions trading system ([World Bank, Carbon Pricing Dashboard](https://carbonpricingdashboard.worldbank.org/)). Finland has taxed CO₂ from fossil fuels since 1990 ([IEA](https://www.iea.org/policies/3934-co2-tax-on-fossil-fuels)). From 2028, the EU's [ETS2](explain/ets2.md){.explain} will cover emissions from road fuels: fuel suppliers face the cost of allowances, and households may pay more at the pump if suppliers pass that cost on ([European Commission on ETS2](https://climate.ec.europa.eu/areas-action/carbon-markets/ets2-buildings-road-transport-and-additional-sectors_en)). How much more a household then spends depends on how much fuel it buys and which trips it can change.
 
@@ -17,7 +17,7 @@ A transport measure is a change that a public authority makes to the transport s
 
 Statistics Finland estimates past transport emissions for the national inventory, which covers domestic transport by road, rail, water and air. Road transport accounted for 95% of these emissions in 2024 ([Statistics Finland 2026, printed pp. 105–106](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=106)). For road transport, the estimates use vehicle activity, fuel-sales statistics and [emission factors](explain/emission-factor.md){.explain}, such as grams per kilometre or kilograms per litre. VTT’s [LIISA](explain/liisa.md){.explain} was the road model within [LIPASTO](explain/lipasto.md){.explain}. The 2026 submission retains LIISA results for 1990–2016 and uses [COPERT](explain/copert.md){.explain} within Statistics Finland’s [LIIKE](explain/liike.md){.explain} from 2017 ([Statistics Finland 2026, printed p. 107](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=108)).
 
-VTT’s [ELIISA](explain/eliisa.md){.explain} estimates how the vehicle fleet, energy use and greenhouse gas emissions could change under specified policies. ELIISA itself has no price variable, so an economic model can supply annual estimates of how far vehicles would be driven at assumed prices, and ELIISA uses those distances to estimate fuel use and emissions (Markkanen et al. 2023, printed p. 13). For some national measures in the 2023 Helsinki-region study, VTT allocated effects using the region’s share of [vehicle-kilometres](explain/vehicle-km.md){.explain}. The authors identify more detailed information about the regional transport system as a way to improve such estimates (Aittoniemi et al. 2023, printed p. 23).
+VTT’s [ELIISA](explain/eliisa.md){.explain} estimates how the vehicle fleet, energy use and greenhouse gas emissions could change under specified policies. ELIISA itself has no price variable, so an economic model can supply annual estimates of how far vehicles would be driven at assumed prices, and ELIISA uses those distances to estimate fuel use and emissions (Markkanen et al. 2023, printed p. 13). For some national measures in the 2023 Helsinki-region study, VTT allocated effects using the region’s share of [vehicle-kilometres](explain/vehicle-km.md){.explain}. The authors suggest using more detailed regional transport data to improve these estimates (Aittoniemi et al. 2023, printed p. 23).
 
 The inventory helps Finland track progress towards its target of halving domestic transport emissions by 2030 from the 2005 level ([Ministry of Transport and Communications 2022](https://valtioneuvosto.fi/en/-/transport-emissions-can-be-halved-by-2030-through-national-and-eu-measures)). Transport emitted 9.6 million tonnes of CO₂-equivalent in 2024, 2% more than in 2023, whereas the preliminary estimate for 2025 shows a fall of 0.7 million tonnes ([Statistics Finland 2026, printed p. 105](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=106); [Statistics Finland, May 2026](https://stat.fi/en/publication/cmg0dqrnn5sz007t73i2bqrnl)).
 
@@ -66,7 +66,7 @@ mode shift, electrification and pricing compared place by place, in euros per to
 
 For the first question, our MAPICO research estimates life-cycle CO₂ for trips between small areas in the Helsinki Metropolitan Area, by private car and by five public-transport modes: bus, tram, metro, train and ferry. The [GEMMAT](explain/gemmat.md){.explain} framework combines origin–destination travel demand from Locomizer app-based mobile-phone data, cross-checked with Telia data, with mode-specific routing and life-cycle emission factors calibrated to Finland’s energy mix. We route public transport with r5r and cars on the Digiroad network, and report estimated emissions by origin on the Uber H3 grid at resolution 9 ([Dey, Marín-Flores and Tenkanen 2026](https://doi.org/10.1016/j.scs.2026.107226)).
 
-For the second question, in separate work with University College London, we compare modelled weekly itineraries in four Finnish city regions with an emissions benchmark derived from one pathway (Marín-Flores et al. 2026). However, neither study attaches costs or prices to the emissions it estimates. I therefore want to extend them to the third and fourth questions: which households would face higher fuel spending, and where a change in transport services could reduce emissions. The spending calculation requires household fuel use and a price change per litre, whereas comparing transport measures requires estimates of their costs and of the emissions they would avoid.
+For the second question, in separate work with University College London, we compare modelled weekly itineraries in four Finnish city regions with an emissions benchmark derived from one pathway (Marín-Flores et al. 2026). However, neither study attaches costs or prices to the emissions it estimates. I therefore want to estimate which households would spend more on fuel and where a change in transport services could reduce emissions. The spending calculation requires household fuel use and a price change per litre, whereas comparing transport measures requires estimates of their costs and of the emissions they would avoid.
 
 ## Five Finnish city regions
 
@@ -86,10 +86,10 @@ For the second question, in separate work with University College London, we com
 
 Helsinki · Turku · Tampere · Jyväskylä · Oulu
 
-- ![](_static/icons/pin_fact.svg){.ico} all five in the [Mobility Explorer](mapico.md)
-- ![](_static/icons/walker_good.svg){.ico} four in the [carbon-budget study](carbon_budget.md)
+- ![](_static/icons/pin_fact.svg){.ico} the [Mobility Explorer](mapico.md) covers all five city regions
+- ![](_static/icons/walker_good.svg){.ico} the [carbon-budget study](carbon_budget.md) covers four city regions
 - ![](_static/icons/grid_research.svg){.ico} every result on a fine hexagon grid
-- ![](_static/icons/pin_research.svg){.ico} the other main cities: next areas of interest
+- ![](_static/icons/pin_research.svg){.ico} other Finnish cities we could study
 :::
 ::::
 
@@ -102,56 +102,56 @@ Helsinki · Turku · Tampere · Jyväskylä · Oulu
 :class-card: bad
 :link: motivation
 :link-type: doc
-two households facing the same price increase per litre, and the data that the answer needs
+At the same price increase per litre, a household that buys more petrol pays more. An early-shift worker may still need to drive if the first bus arrives after work starts.
 :::
 
 :::{grid-item-card} {octicon}`alert;1.6em` What planners need to know about transport emissions
 :class-card: fact
 :link: problem
 :link-type: doc
-what each data source sees, and what it misses
+What an emissions inventory, a travel survey and phone data each record, and what planners cannot learn from each.
 :::
 
 :::{grid-item-card} {octicon}`history;1.6em` Finland's transport emissions policy, 1990–2028
 :class-card: fact
 :link: finland
 :link-type: doc
-targets, measures and results
+How Finland began taxing CO₂, estimating transport emissions and assessing transport measures with scenario models.
 :::
 
 :::{grid-item-card} {octicon}`law;1.6em` What do transport emissions cost, and who pays?
 :class-card: fact
 :link: economics
 :link-type: doc
-costs and carbon pricing: a speed-limit appraisal, a household's fuel bill and the cheapest way to a target
+A speed-limit appraisal, a worked example of household fuel costs and a comparison of ways to meet an emissions target.
 :::
 
 :::{grid-item-card} {octicon}`cpu;1.6em` How Finland estimates and projects transport emissions
 :class-card: fact
 :link: models
 :link-type: doc
-the national inventory and the scenario models, step by step
+How the inventory estimates past emissions and how scenario models estimate the effects of policies.
 :::
 
-:::{grid-item-card} {octicon}`sun;1.6em` Do road transport emissions differ between winter and summer?
+:::{grid-item-card} <svg class="season-pair" viewBox="0 0 37 16" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M8 1L8 15M14.1 4.5L1.9 11.5M14.1 11.5L1.9 4.5M8 11.6L9.8 13.2M8 11.6L6.2 13.2M4.8 9.8L4.4 12.1M4.8 9.8L2.6 9.1M4.8 6.2L2.6 6.9M4.8 6.2L4.4 3.9M8 4.4L6.2 2.8M8 4.4L9.8 2.8M11.2 6.2L11.6 3.9M11.2 6.2L13.4 6.9M11.2 9.8L13.4 9.1M11.2 9.8L11.6 12.1"/><g><circle cx="28" cy="8" r="3.1"/><path d="M33 8L35 8M31.6 11.6L32.9 12.9M28 13L28 15M24.4 11.6L23.1 12.9M23 8L21 8M24.4 4.4L23.1 3.1M28 3L28 1M31.6 4.4L32.9 3.1"/></g></svg> Do road transport emissions differ between winter and summer?
 :class-card: fact
 :link: seasons
 :link-type: doc
-cold starts, winter travel and what they cost
+How cold starts change petrol use and why electric buses can use more electricity in winter.
 :::
 
 :::{grid-item-card} {octicon}`database;1.6em` Data in a nutshell
 :class-card: fact
 :link: data
 :link-type: doc
-what data exist, who holds them, open or paid
+What each dataset records, who provides it and how to obtain it.
 :::
 
 :::{grid-item-card} {octicon}`location;1.6em` MAPICO: CO₂ from car and public-transport trips, by the neighbourhood where they start
 :class-card: research
 :link: mapico
 :link-type: doc
-what we have published, in five Finnish city regions
+Published research on trip emissions and an explorer covering five Finnish city regions.
 :::
 
 :::{grid-item-card} {octicon}`goal;1.6em` Can everyday travel fit a 2030 carbon budget?
@@ -165,21 +165,21 @@ what we have published, in five Finnish city regions
 :class-card: research
 :link: unresolved
 :link-type: doc
-the four questions after the results, and what each open one needs
+Which questions our research answers and what we still need to estimate household costs and compare measures.
 :::
 
 :::{grid-item-card} {octicon}`tools;1.6em` What we are building next
 :class-card: research
 :link: ongoing
 :link-type: doc
-ongoing and planned work, and which open question each would help answer
+Our work on travel data, commuting alternatives and household costs.
 :::
 
 :::{grid-item-card} {octicon}`goal;1.6em` Goal: emissions, costs and people in one picture
 :class-card: research
 :link: goal
 :link-type: doc
-where this research is heading
+Estimate where policies cut emissions, who pays and which travel alternatives people can use.
 :::
 ::::
 

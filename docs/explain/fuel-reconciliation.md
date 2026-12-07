@@ -1,9 +1,9 @@
 # fuel reconciliation
 
 {.quick}
-**Make the modelled fuel use add up to the fuel actually sold.**
+**How does modelled fuel use match national fuel sales?**
 
-Kilometres × consumption gives one estimate of fuel; [national fuel sales](fuel-sales.md){.explain} give a measured total. [LIISA](liisa.md){.explain} shared the sold fuel between vehicle groups and uses so the two agreed. So fuel is an **input** (the national total) and an **output** (fuel per vehicle group or municipality) at once (Mäkelä and Auvinen 2012, pp. 24–25).
+Multiplying kilometres driven by fuel consumption per kilometre gives an estimate of fuel use. [National fuel sales](fuel-sales.md){.explain} give a measured total. [LIISA](liisa.md){.explain} adjusted its estimates for vehicle groups and uses to match the national fuel total. National fuel sales are an **input**. The resulting estimates of fuel use by vehicle group or municipality are **outputs** (Mäkelä and Auvinen 2012, pp. 24–25).
 
 {.fine}
 Read more: [Mäkelä and Auvinen 2012, LIISA 2011](https://publications.vtt.fi/julkaisut/muut/2012/VTT-R-03246-12.pdf#page=11)

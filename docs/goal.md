@@ -14,7 +14,7 @@ trip-level travel estimates with national fleet and scenario models
 
 :::{grid-item-card} {octicon}`graph;1.6em` Assess
 :class-card: research
-emissions, costs and benefits of technologies and policies, place by place
+emissions, costs and benefits of technologies and policies in different places
 :::
 
 :::{grid-item-card} {octicon}`share;1.6em` Deliver

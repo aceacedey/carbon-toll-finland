@@ -1,7 +1,7 @@
 # What we are building next
 
 {.msg}
-Two of the four questions are still open: who bears the cost of carbon pricing, and which measures cut most for their cost. The work below is aimed at them. The [Mobility Explorer](mapico.md) already shows modelled travel distances and emissions in five Finnish city regions, whereas the accompanying data paper and the methods below are not yet published.
+Two of the four questions are still open: who bears the cost of carbon pricing, and which measures cut most for their cost. The [Mobility Explorer](mapico.md) already shows modelled travel distances and emissions in five Finnish city regions, whereas the accompanying data paper and the methods below are not yet published.
 
 ::::{grid} 1 1 2 2
 :gutter: 3
@@ -27,7 +27,7 @@ Would help answer question 1 for five city regions: CO₂ from car and public-tr
 - five city regions
 
 {.fine}
-Would help estimate question 4: which measures cut most, and where
+The scenarios would estimate where switching commute trips could cut CO₂.
 :::
 
 :::{grid-item-card} {octicon}`cpu;1.6em` Emissions where trip data are unavailable
@@ -37,7 +37,7 @@ Would help estimate question 4: which measures cut most, and where
 - test whether features of places (place embeddings) can predict hexagon emissions
 
 {.fine}
-Tests whether emissions can be estimated where phone-based travel estimates are unavailable
+The trial asks whether neighbourhood characteristics can help estimate emissions where phone-based travel estimates are unavailable.
 :::
 
 :::{grid-item-card} {octicon}`device-mobile;1.6em` Travel modes where phone traces are available
@@ -47,7 +47,7 @@ Tests whether emissions can be estimated where phone-based travel estimates are 
 - test whether travel mode can be detected from phone traces
 
 {.fine}
-Tests whether the mode of a trip can be read from the traces themselves
+The trial asks whether phone traces can distinguish which mode someone used for a trip.
 :::
 
 :::{grid-item-card} {octicon}`light-bulb;1.6em` Who pays, where
@@ -59,7 +59,7 @@ Tests whether the mode of a trip can be read from the traces themselves
 - unit values for time, health and CO2 per measure
 
 {.fine}
-Would help estimate questions 3 and 4: who bears carbon costs, and what measures are worth, by place
+These estimates would help compare household fuel costs and the costs and benefits of measures across neighbourhoods.
 :::
 ::::
 

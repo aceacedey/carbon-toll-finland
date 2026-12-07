@@ -8,11 +8,11 @@
 ```
 
 {.msg}
-Combine **phone data**, **routing** and **life-cycle factors** to see emissions by **neighbourhood** and **mode**.
+We combine **phone data**, **routing** and **life-cycle emission factors** to estimate emissions by **neighbourhood** and **mode**.
 
 ## The GEMMAT method
 
-[GEMMAT](explain/gemmat.md){.explain} starts with estimated numbers of trips between pairs of grid cells. The method uses travel-survey mode shares and modelled routes to estimate life-cycle CO₂ for each flow, then sums the estimates by the grid cell where the trips began. It covers trips by private car and by five public-transport modes: bus, tram, metro, train and ferry ([Dey, Marín-Flores and Tenkanen 2026, p. 7](https://doi.org/10.1016/j.scs.2026.107226)). The five steps show how the data enter that calculation.
+[GEMMAT](explain/gemmat.md){.explain} starts with estimated numbers of trips between pairs of grid cells. The method uses travel-survey mode shares and modelled routes to estimate life-cycle CO₂ for each flow, then sums the estimates by the grid cell where the trips began. It covers trips by private car and by five public-transport modes: bus, tram, metro, train and ferry ([Dey, Marín-Flores and Tenkanen 2026, p. 7](https://doi.org/10.1016/j.scs.2026.107226)).
 
 ::::{grid} 1 2 3 3
 :gutter: 2
@@ -39,7 +39,7 @@ life-cycle factors per passenger-km, for cars and for each public-transport mode
 
 :::{grid-item-card} ![](_static/icons/grid_research.svg){.ico} 5 · Map
 :class-card: research
-by origin, on H3 hexagons; annual totals compared with municipal inventories (different boundaries)
+We assign each trip’s emissions to its H3 grid cell of origin and compare annual totals with municipal inventories. The inventories count emissions where vehicles drive.
 :::
 ::::
 
@@ -123,7 +123,7 @@ The Explorer shows modelled travel time, distance and life-cycle CO₂ for car a
 - {octicon}`tag` no **costs** or **prices**: emissions only
 - {octicon}`sync` no **behavioural response**: shifts are scenarios, not predictions
 
-The map compares estimated life-cycle CO₂ from the trips that start in each neighbourhood, whereas the [carbon-budget study](carbon_budget.md) uses these estimates to ask a different question: whether a person's modelled weekly trips fit within an emissions benchmark.
+The map shows estimated life-cycle CO₂ from trips that start in each neighbourhood, whereas the [carbon-budget study](carbon_budget.md) uses emissions estimates to compare a person’s modelled weekly travel with an emissions benchmark.
 
 ## Credits for this research
 
