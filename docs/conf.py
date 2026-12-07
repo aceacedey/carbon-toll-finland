@@ -29,7 +29,7 @@ import glob, hashlib
 _here = os.path.dirname(os.path.abspath(__file__))
 _explain_v = hashlib.md5(b"".join(open(f, "rb").read() for f in sorted(glob.glob(os.path.join(_here, "explain", "*.md"))))).hexdigest()[:8]
 explain_data_file = f"explain_data_{_explain_v}.js"
-html_js_files = [explain_data_file, "explain.js"]
+html_js_files = [explain_data_file, "explain.js", "links.js"]
 html_logo = "_static/brand/logo.svg"
 html_favicon = "_static/brand/logo.svg"
 html_theme_options = {

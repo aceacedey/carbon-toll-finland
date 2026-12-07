@@ -18,7 +18,7 @@ Concept and framework: César Marín-Flores and Henrikki Tenkanen, Aalto Univers
 {.bignum}
 7 kg CO2e
 
-per person per week (≈ 1 kg a day): the study's weekly benchmark, from the 72% reduction pathway. CO₂e (CO₂-equivalent) counts all greenhouse gases as CO₂
+per person per week (≈ 1 kg a day): the study's weekly benchmark, from the 72% reduction pathway. CO₂e (CO₂-equivalent) expresses the warming effect of all greenhouse gases as an amount of CO₂
 :::
 
 :::{grid-item-card} ![](_static/icons/home_fact.svg){.ico} 2 · Needs

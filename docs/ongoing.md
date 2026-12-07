@@ -1,7 +1,7 @@
 # What we are building next
 
 {.msg}
-Each piece of work below would help answer one of the open questions on the [previous page](unresolved.md); none of its results are published yet.
+Each piece of work below would help answer one of the open questions on the [previous page](unresolved.md). The [Mobility Explorer](mapico.md) already shows modelled travel times, distances and life-cycle CO₂ for five city regions, whereas the papers and method trials below are not yet published.
 
 ::::{grid} 1 1 2 2
 :gutter: 3

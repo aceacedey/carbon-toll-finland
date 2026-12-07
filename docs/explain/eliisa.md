@@ -20,7 +20,7 @@ One row is **all vehicles of one type, powertrain and manufacture year** in one 
 
 ELIISA is a national-level model, and in principle it can take any vehicle fleet, for example a regional one, as input (printed p. 11). VTT's 2023 Helsinki-region study did so: its starting fleet was that of the region's 15 municipalities, from Traficom's open data, whereas the effects of several measures were allocated from national estimates by the region's share of mileage or vehicles (Aittoniemi et al. 2023, printed pp. 17 and 23).
 
-**Note:** ELIISA "does not contain any price-related variables"; the effect of prices enters through the kilometres driven each year, modelled with economic models (VTT Technology 413, printed p. 13).
+**Note:** ELIISA "does not contain any price-related variables"; the effect of energy prices can be entered through the average kilometres driven each year, taken from an economic model (VTT Technology 413, printed p. 13). In that report's scenarios the cost of driving entered only through the national kilometre projection used as input, and it was the same in every scenario (printed pp. 40–41).
 
 ```{raw} html
 <figure class="fig-wrap">

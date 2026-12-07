@@ -53,7 +53,7 @@ The items on costs and appraisal are my reading of the documents listed in [Refe
 
 :::{grid-item-card} {octicon}`tag;1.6em` For questions 3 and 4 · How do people respond to price?
 :class-card: research
-**What exists:** ELIISA takes the effect of prices as the kilometres driven each year, modelled with economic models (Markkanen et al. 2023, printed p. 13), and the 2022 scenarios entered the EU emissions trading for transport fuels in this way (Markkanen 2022, p. 21)
+**What exists:** ELIISA has no price variable; the effect of energy prices can be entered through the average kilometres driven each year, taken from an economic model (Markkanen et al. 2023, printed p. 13), and the 2022 scenarios entered the EU emissions trading for transport fuels as lower car and van mileage (Markkanen 2022, p. 21)
 
 **What is missing:** the kilometres driven each year under a price, by trip type and area
 

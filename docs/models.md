@@ -68,7 +68,7 @@ VTT for HSL (2023), printed p. 22; results of [scenarios, not predictions](expla
 
 :::{grid-item-card} {octicon}`tag;1.4em` Prices, as kilometres driven each year
 :class-card: research
-ELIISA "does not contain any price-related variables"; the effect of prices is embedded in the kilometres driven each year, modelled with economic models (VTT Technology 413, printed p. 13). In the 2022 scenarios the EU emissions trading for transport fuels entered in this way, as lower car and van mileage (Markkanen 2022, p. 21)
+ELIISA "does not contain any price-related variables"; the effect of energy prices can be entered through the average kilometres driven each year, taken from an economic model (VTT Technology 413, printed p. 13). In that report's scenarios the cost of driving entered only through the national kilometre projection used as input, and it was the same in every scenario (printed pp. 40–41). In the 2022 scenarios the EU emissions trading for transport fuels entered as lower car and van mileage (Markkanen 2022, p. 21)
 :::
 
 :::{grid-item-card} {octicon}`location;1.4em` Regions, as a regional fleet
