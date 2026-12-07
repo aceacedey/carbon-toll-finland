@@ -1,7 +1,7 @@
 # GEMMAT
 
 {.quick}
-**How much CO₂ does daily travel from each neighbourhood cause, by mode?** GEMMAT, the method of our MAPICO work, is a hybrid bottom-up framework: it combines origin–destination travel demand from mobile-phone data with mode-specific routing and life-cycle emission factors, on Uber H3 hexagons (Dey, Marín-Flores and Tenkanen 2026).
+**How much CO₂ does daily travel from each neighbourhood cause, by mode?** GEMMAT, the method of our MAPICO work, is a hybrid bottom-up framework: it combines origin–destination travel demand from mobile-phone data with mode-specific routing and life-cycle emission factors, on Uber H3 hexagons (Dey, Marín-Flores and Tenkanen 2026). It covers trips by private car and by five public-transport modes: bus, tram, metro, train and ferry (p. 7).
 
 ```{raw} html
 <div class="blackbox">
@@ -17,7 +17,7 @@
 
 | Origin hexagon | Destination hexagon | Time window | Travellers | Mode | Route km | CO₂ |
 |---|---|---|---|---|---|---|
-| H3 cell A | H3 cell B | weekday morning | from phone data | car or public transport | from routing | km × factor × travellers |
+| H3 cell A | H3 cell B | weekday morning | from phone data | private car, bus, tram, metro, train or ferry | from routing | km × factor × travellers |
 
 One row is **people travelling between two small areas**, not a vehicle, a road or a whole municipality.
 

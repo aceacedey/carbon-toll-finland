@@ -123,7 +123,7 @@ The Explorer shows modelled travel time, distance and life-cycle CO₂ for car a
 - {octicon}`tag` no **costs** or **prices**: emissions only
 - {octicon}`sync` no **behavioural response**: shifts are scenarios, not predictions
 
-A map by origin shows where travel emits more, but it does not say whether a person's travel is compatible with a climate target. The [carbon-budget study](carbon_budget.md) uses these emission estimates to ask that question for a modelled week of necessary visits.
+The map compares estimated life-cycle CO₂ from the trips that start in each neighbourhood, whereas the [carbon-budget study](carbon_budget.md) uses these estimates to ask a different question: whether a person's modelled weekly trips fit within an emissions benchmark.
 
 ## Credits for this research
 
