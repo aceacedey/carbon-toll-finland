@@ -1,7 +1,7 @@
 # Data in a nutshell
 
 {.msg}
-To estimate transport emissions, a model needs travel activity, vehicle information and emission factors. To compare outcomes between areas or estimate household costs, analysts also need information about who lives there or who buys the fuel. Access conditions differ by dataset.
+Traffic counts and travel surveys answer different questions about when, where and how people travel. To estimate transport emissions, a model combines such travel activity with vehicle information and emission factors. To compare outcomes between areas or estimate household costs, analysts also need information about who lives there or who buys the fuel. Access conditions differ by dataset.
 
 ## 1 · Activity: how much travel, where
 
