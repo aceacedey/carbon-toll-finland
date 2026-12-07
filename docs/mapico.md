@@ -10,9 +10,6 @@
 {.msg}
 Combine **phone data**, **routing** and **life-cycle factors** to see emissions by **neighbourhood** and **mode**.
 
-{.fine}
-MAPICO: Mapping Commute Related Carbon Emissions with high spatial resolution · Aalto University, GIST Lab · funded by the Research Council of Finland (grant 354342)
-
 ## The GEMMAT method
 
 [GEMMAT](explain/gemmat.md){.explain} starts with estimated numbers of trips between pairs of grid cells. The method uses travel-survey mode shares and modelled routes to estimate life-cycle CO₂ for each flow, then sums the estimates by the grid cell where the trips began. The five steps show how the data enter that calculation.
@@ -137,7 +134,7 @@ A map by origin shows where travel emits more, but it does not say whether a per
 | {octicon}`person` | **Ngoc Chau** | co-author of the 2024 AGILE paper |
 | {octicon}`person` | **Subhrasankha Dey** | first author of the GEMMAT paper; co-author of the 2024 AGILE paper and the carbon-budget preprint |
 | {octicon}`organization` | **Where** | GIST Lab, Department of Built Environment, School of Engineering, Aalto University |
-| {octicon}`trophy` | **Funding** | Research Council of Finland, MAPICO project (grant 354342) |
+| {octicon}`trophy` | **Funding** | Research Council of Finland, project MAPICO: Mapping Commute Related Carbon Emissions with high spatial resolution (grant 354342) |
 | {octicon}`device-mobile` | **Mobile-phone data** | Locomizer; Telia Crowd Insights |
 | {octicon}`server` | **Computing** | CSC – IT Center for Science; Geoportti research infrastructure |
 

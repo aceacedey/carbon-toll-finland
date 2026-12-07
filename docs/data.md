@@ -3,8 +3,6 @@
 {.msg}
 To estimate transport emissions, a model needs travel activity, vehicle information and emission factors. To compare outcomes between areas or estimate household costs, analysts also need information about who lives there or who buys the fuel. Access conditions differ by dataset.
 
-Click any dataset for what one row means, its columns and units, and which model uses it.
-
 ## 1 · Activity: how much travel, where
 
 ::::{grid} 1 1 2 2

@@ -3,9 +3,6 @@
 {.msg}
 Could people make the trips they need each week within 7 kg CO₂e? In the preprint, we compare modelled weekly itineraries, inferred from a sample of phone records in four Finnish city regions, with this weekly benchmark, which is derived from one emissions pathway.
 
-{.fine}
-Concept and framework: César Marín-Flores and Henrikki Tenkanen, Aalto University, with Xiuning Zhang and Elsa Arcaute (UCL CASA) · routing and emission estimation: Subhrasankha Dey
-
 ## How the budget test works
 
 ::::{grid} 1 2 2 4
@@ -91,7 +88,7 @@ Sources: Marín-Flores, Dey, Zhang, Arcaute, Tenkanen (2026), preprint, [doi:10.
 | {octicon}`person` | **César Marín-Flores** (Aalto University) | conceived the carbon-budget and decent-mobility framework with Henrikki Tenkanen and built it; first author |
 | {octicon}`person` | **Xiuning Zhang** and **Elsa Arcaute** | University College London, Centre for Advanced Spatial Analysis (CASA); co-authors |
 | {octicon}`person` | **Henrikki Tenkanen** (Aalto University) | co-conceived the framework; leads the MAPICO project; co-author |
-| {octicon}`person` | **Subhrasankha Dey** (Aalto University) | co-author; the trip-level emission data for the Finnish city regions come from our [MAPICO](mapico.md) work |
+| {octicon}`person` | **Subhrasankha Dey** (Aalto University) | co-author; routing and emission estimation; the trip-level emission data for the Finnish city regions come from our [MAPICO](mapico.md) work |
 | {octicon}`trophy` | **Funding and data** | as acknowledged in the preprint |
 
 {.next}
