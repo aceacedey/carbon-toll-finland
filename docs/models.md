@@ -2,7 +2,7 @@
 # How Finland estimates and projects transport emissions
 
 {.msg}
-The speed-limit appraisal on the [previous page](economics.md) needed the tonnes of CO₂ that a lower limit would avoid. Such estimates come from two kinds of model. Statistics Finland's inventory estimates past fuel use and emissions from vehicle activity, fuel-sales statistics and emission factors, whereas scenario models estimate what could change under stated policies. Each explanation window gives a model's inputs, calculation and outputs.
+The speed-limit appraisal on the [previous page](economics.md) needed the tonnes of CO₂ that a lower limit would avoid. Such estimates come from two kinds of model. Road transport accounted for 95% of the emissions of domestic transport in 2024 ([Statistics Finland 2026, printed p. 106](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=107)), and for it Statistics Finland's inventory estimates past fuel use and emissions from vehicle activity, fuel-sales statistics and emission factors, whereas scenario models estimate what could change under stated policies. Each explanation window gives a model's inputs, calculation and outputs.
 
 (counting-from-kilometres-to-tonnes)=
 ## Estimating past emissions: from kilometres to tonnes

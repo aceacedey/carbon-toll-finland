@@ -12,7 +12,7 @@ Combine **phone data**, **routing** and **life-cycle factors** to see emissions 
 
 ## The GEMMAT method
 
-[GEMMAT](explain/gemmat.md){.explain} starts with estimated numbers of trips between pairs of grid cells. The method uses travel-survey mode shares and modelled routes to estimate life-cycle CO₂ for each flow, then sums the estimates by the grid cell where the trips began. The five steps show how the data enter that calculation.
+[GEMMAT](explain/gemmat.md){.explain} starts with estimated numbers of trips between pairs of grid cells. The method uses travel-survey mode shares and modelled routes to estimate life-cycle CO₂ for each flow, then sums the estimates by the grid cell where the trips began. It covers trips by private car and by five public-transport modes: bus, tram, metro, train and ferry ([Dey, Marín-Flores and Tenkanen 2026, p. 7](https://doi.org/10.1016/j.scs.2026.107226)). The five steps show how the data enter that calculation.
 
 ::::{grid} 1 2 3 3
 :gutter: 2
@@ -34,7 +34,7 @@ route distance by car and by public transport on the real network
 
 :::{grid-item-card} ![](_static/icons/exhaust_bad.svg){.ico} 4 · Emissions
 :class-card: bad
-life-cycle factors per passenger-km
+life-cycle factors per passenger-km, for cars and for each public-transport mode; the factors of electric vehicles, trams, metro and trains use Finland's electricity mix
 :::
 
 :::{grid-item-card} ![](_static/icons/grid_research.svg){.ico} 5 · Map
