@@ -133,6 +133,13 @@ costs and carbon pricing: a speed-limit appraisal, a household's fuel bill and t
 the national inventory and the scenario models, step by step
 :::
 
+:::{grid-item-card} {octicon}`sun;1.6em` Do road transport emissions differ between winter and summer?
+:class-card: fact
+:link: seasons
+:link-type: doc
+cold starts, winter travel and what they cost
+:::
+
 :::{grid-item-card} {octicon}`database;1.6em` Data in a nutshell
 :class-card: fact
 :link: data
@@ -224,6 +231,7 @@ The data problem <problem>
 Finland so far <finland>
 Costs and carbon pricing <economics>
 The models <models>
+Winter and summer <seasons>
 Data in a nutshell <data>
 MAPICO <mapico>
 The carbon budget <carbon_budget>

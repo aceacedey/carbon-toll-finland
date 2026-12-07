@@ -81,8 +81,10 @@ ELIISA can take a regional fleet as input (printed p. 11). In the 2023 Helsinki-
 
 Trip-based estimates, such as those of our [MAPICO](mapico.md) work, could help refine the regional assumptions about how much vehicles are driven; this link is a proposal that has not been tested. Neither line of models gives the fuel use of a household.
 
+Finland publishes its inventory as annual totals, and the published ELIISA scenarios give annual estimates. Within a year, however, the fuel or electricity that a kilometre needs and the trips that people make both change between winter and summer.
+
 {.fine}
 Sources: Mäkelä and Auvinen 2009, 2012; Nylund et al. 2015; Markkanen 2022; Markkanen, Lauhkonen and Niemi 2023 (VTT Technology 413, printed p. 13); Aittoniemi et al. 2023 (HSL 1/2023); Markkanen and Aittoniemi 2025; Statistics Finland 2026. [All explanations](explain/index.md) · [References](references.md).
 
 {.next}
-Next: [the data behind these models](data.md).
+Next: [do road transport emissions differ between winter and summer?](seasons.md)
