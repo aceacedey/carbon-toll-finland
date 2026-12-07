@@ -1,7 +1,7 @@
 # Can everyday travel fit a 2030 carbon budget?
 
 {.msg}
-A personal **carbon budget** for travel: can each person reach the places they **need** each week without exceeding a **Paris-compatible** limit? Results from a **preprint**, for a **modelled weekly itinerary** of each phone user in four Finnish city regions.
+Could people make the trips they need each week within 7 kg CO₂e? In the preprint, we compare modelled weekly itineraries, inferred from a sample of phone records in four Finnish city regions, with this weekly benchmark, which is derived from one emissions pathway.
 
 {.fine}
 Concept and framework: César Marín-Flores and Henrikki Tenkanen, Aalto University, with Xiuning Zhang and Elsa Arcaute (UCL CASA) · routing and emission estimation: Subhrasankha Dey
@@ -18,7 +18,7 @@ Concept and framework: César Marín-Flores and Henrikki Tenkanen, Aalto Univers
 {.bignum}
 7 kg CO2e
 
-per person per week (≈ 1 kg a day): the study's weekly benchmark, from the 72% reduction pathway. CO₂e (CO₂-equivalent) expresses the warming effect of all greenhouse gases as an amount of CO₂
+The study uses a benchmark of 7 kg CO₂e per person per week, based on the 72% reduction pathway shown above. Carbon dioxide equivalent (CO₂e) expresses greenhouse gases in a common unit using their warming effects relative to CO₂ over a specified period.
 :::
 
 :::{grid-item-card} ![](_static/icons/home_fact.svg){.ico} 2 · Needs
@@ -38,7 +38,7 @@ destinations **inferred from each user's phone records**, chained into tours fro
 
 :::{grid-item-card} ![](_static/icons/grid_research.svg){.ico} 4 · Test
 :class-card: research
-week's CO2 for those 9 visits ≤ 7 kg?
+Does the modelled week of travel for those nine visits fit within 7 kg CO₂e?
 
 answered **per person**, **per mode**, **per place**
 :::
@@ -68,13 +68,13 @@ by public transport, 80–85% within budget in the lowest-income areas of Oulu a
 
 :::{grid-item-card} {octicon}`alert;1.4em` Real trips matter
 :class-card: research
-assigning each user the **nearest** destination of each category, instead of the destinations observed in the phone data, overstated compliance by **more than 20%** in all four cities (preprint, p. 14)
+A larger share of modelled itineraries met the benchmark when the study assigned users the nearest destination in each category than when it used destinations inferred from phone records (preprint, p. 14).
 :::
 ::::
 
 ## Uses in planning
 
-- {octicon}`arrow-right` turns a national target into a **test for each person and place**
+- {octicon}`arrow-right` expresses a national reduction pathway as a weekly amount per person, against which the travel of a place or a mode can be compared
 - {octicon}`arrow-right` identifies places where modelled **electric-car travel still exceeds the benchmark**, where cycling and public-transport alternatives could be tested
 - {octicon}`arrow-right` keeps **decent mobility**: cuts that still let people make the weekly trips tested here, to work, friends, recreation and shops
 

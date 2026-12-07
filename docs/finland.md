@@ -1,7 +1,7 @@
 # Finland's transport emissions policy, 1990–2028
 
 {.msg}
-Finland has **priced** carbon since 1990, **counted** transport emissions with national models since the 1990s and, since 2015, **assessed** packages of measures with scenario models; the timeline shows these lines side by side.
+Finland has **priced** carbon since 1990, **estimated** transport emissions with national models since the 1990s and, since 2015, **assessed** packages of measures with scenario models; the timeline shows these lines side by side.
 
 ::::{div} timeline
 | | Year | What happened, and what it added | Source |
@@ -49,7 +49,7 @@ In the Helsinki-region study the starting fleet was regional, and several nation
 
 ## From policy to costs
 
-From 2028, [ETS2](explain/ets2.md){.explain} will put an additional cost on fuel suppliers for covered emissions. How much reaches drivers depends on what suppliers pass on at the pump. What, then, does a price on emissions change for households? And because the measures overlap and budgets are limited, what do planners need to compare when they choose a transport measure?
+From 2028, [ETS2](explain/ets2.md){.explain} will put an additional cost on fuel suppliers for covered emissions. How much reaches drivers depends on what suppliers pass on at the pump. Because the measures overlap and budgets are limited, what do planners need to compare when they choose a transport measure? And what does a price on emissions change for households?
 
 {.next}
 Next: [what do transport emissions cost, and who pays?](economics.md)

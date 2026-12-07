@@ -10,7 +10,7 @@
 </figure>
 ```
 
-**Example (synthetic):** the same cars give two kinds of result: an **annual total** of 115 t CO₂ a year, and a **unit factor** of 57.5 g CO₂ per passenger-km with two people on board. See the worked example in [LIISA](liisa.md){.explain}.
+In the worked example under LIISA, the cars emit **115 t CO₂** over a year. With two people in each car, the same emissions amount to **57.5 g CO₂ per passenger-km**. See the worked example in [LIISA](liisa.md){.explain}.
 
 :::{dropdown} More detail: inputs, outputs, boundary and vintage
 - **In:** for each mode, the amount of travel and transport (vehicle-km, and for unit factors passenger-km or tonne-km), vehicles and their consumption, and emission factors. For road, these came through [LIISA](liisa.md){.explain}.

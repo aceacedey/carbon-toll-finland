@@ -1,14 +1,16 @@
-# How Finland counts and forecasts transport emissions
+(how-finland-counts-and-forecasts-transport-emissions)=
+# How Finland estimates and projects transport emissions
 
 {.msg}
-The [previous page](economics.md) ended with the quantities that its examples depend on: **litres of fuel** and **tonnes of CO₂**. Finland estimates them with two lines of models: one **counts** the fuel used and the emissions of past years from vehicle activity, the other **estimates what could change under stated policy assumptions**. Click any name for what goes in, what happens inside and what comes out.
+The speed-limit appraisal on the [previous page](economics.md) needed the tonnes of CO₂ that a lower limit would avoid. Such estimates come from two kinds of model. Statistics Finland's inventory estimates past fuel use and emissions from vehicle activity, fuel-sales statistics and emission factors, whereas scenario models estimate what could change under stated policies. Each explanation window gives a model's inputs, calculation and outputs.
 
-## Counting: from kilometres to tonnes
+(counting-from-kilometres-to-tonnes)=
+## Estimating past emissions: from kilometres to tonnes
 
 ```{raw} html
 <figure class="fig-wrap">
 <svg class="fig" viewBox="0 0 360 222" role="img" aria-labelledby="funitsmm-t funitsm-d" xmlns="http://www.w3.org/2000/svg"><title id="funitsmm-t">One quantity of fuel gives both an energy and a mass of CO2</title><desc id="funitsmm-d">50,000 litres from 1,000,000 vehicle-km at 5 litres per 100 km branch into fuel energy, 1,600,000 MJ or about 0.444 GWh, and exhaust CO2, 115 tonnes; with two people on board that is 57.5 g CO2 per passenger-km.</desc><rect x="40" y="4" width="280" height="52" rx="10" class="p-neutral"/><g transform="translate(52 16) scale(1.1)" class="pump"><rect x="0" y="0" width="13" height="20" rx="2"/><rect class="win" x="2.5" y="3" width="8" height="5" rx="1"/><path d="M13 6h2.5q1.5 0 1.5 1.5V15q0 1.5 1.5 1.5T20 15V5" fill="none" stroke-width="1.8" class="hose"/></g><text x="196" y="24" font-size="12.5" text-anchor="middle">1,000,000 vehicle-km × 5 L/100 km</text><text x="196" y="46" font-size="14" text-anchor="middle" font-weight="700">= 50,000 litres</text><g class="arr"><line x1="140" y1="58" x2="101.2" y2="80.9" stroke-width="2"/><path d="M96 84L105.2 83.8L100.6 76.1Z"/></g><g class="arr"><line x1="240" y1="58" x2="261.8" y2="79.8" stroke-width="2"/><path d="M266 84L263.5 75.2L257.2 81.5Z"/></g><rect x="4" y="86" width="172" height="92" rx="10" class="p-fact"/><g transform="translate(14 96) scale(1.0)" class="bolt"><path d="M9 0 1 12H7L5 22 14 8H8Z"/></g><text x="98" y="106" font-size="13.5" text-anchor="middle" font-weight="700" class="t-fact">Fuel energy</text><text x="90" y="128" font-size="12.5" text-anchor="middle">50,000 L × 32 MJ/L</text><text x="90" y="148" font-size="12.5" text-anchor="middle" font-weight="700">= 1,600,000 MJ</text><text x="90" y="168" font-size="12.5" text-anchor="middle" font-weight="700">≈ 0.444 GWh</text><rect x="184" y="86" width="172" height="92" rx="10" class="p-bad"/><g transform="translate(190 94) scale(0.9)" class="cloud"><circle cx="7" cy="11" r="6"/><circle cx="14" cy="7" r="7"/><circle cx="21" cy="11" r="6"/><rect x="7" y="10" width="14" height="7"/></g><text x="280" y="106" font-size="13.5" text-anchor="middle" font-weight="700" class="t-bad">Exhaust CO₂</text><text x="270" y="128" font-size="12.5" text-anchor="middle">50,000 L × 2.3 kg/L</text><text x="270" y="148" font-size="12.5" text-anchor="middle" font-weight="700">= 115 tonnes</text><text x="354" y="198" font-size="12" text-anchor="end" class="t-mute">÷ 2,000,000 passenger-km (2 on board)</text><text x="354" y="216" font-size="12.5" text-anchor="end" font-weight="700" class="t-mute">= 57.5 g CO₂ per passenger-km</text></svg>
-<figcaption>Synthetic teaching values, not a model run: 1,000,000 vehicle-km at 5 litres per 100 km, with two people on board.</figcaption>
+<figcaption>Suppose cars travel 1,000,000 vehicle-km, use 5 litres per 100 km and carry two people each.</figcaption>
 </figure>
 ```
 
@@ -68,7 +70,7 @@ VTT for HSL (2023), printed p. 22; results of [scenarios, not predictions](expla
 
 :::{grid-item-card} {octicon}`tag;1.4em` Prices, as kilometres driven each year
 :class-card: research
-ELIISA "does not contain any price-related variables"; the effect of energy prices can be entered through the average kilometres driven each year, taken from an economic model (VTT Technology 413, printed p. 13). In that report's scenarios the cost of driving entered only through the national kilometre projection used as input, and it was the same in every scenario (printed pp. 40–41). In the 2022 scenarios the EU emissions trading for transport fuels entered as lower car and van mileage (Markkanen 2022, p. 21)
+ELIISA "does not contain any price-related variables". An economic model can therefore supply the average kilometres driven each year at the assumed fuel prices, and ELIISA uses these distances to estimate fuel use and emissions (VTT Technology 413, printed p. 13). In that report, the cost of driving entered only through the national kilometre projection and was the same in every scenario, so a change in energy prices did not change driving in the results (printed pp. 40–41). In the 2022 scenarios, VTT represented emissions trading for transport fuels as lower car and van mileage (Markkanen 2022, p. 21).
 :::
 
 :::{grid-item-card} {octicon}`location;1.4em` Regions, as a regional fleet
@@ -77,7 +79,7 @@ ELIISA can take a regional fleet as input (printed p. 11). In the 2023 Helsinki-
 :::
 ::::
 
-Trip-based estimates, such as those of our [MAPICO](mapico.md) work, could help refine the regional assumptions about how much vehicles are driven; this link is a proposal that has not been tested. Neither line of models gives the fuel use of a household: estimating a household's added cost requires its fuel purchases, or a defensible estimate of its fuel use.
+Trip-based estimates, such as those of our [MAPICO](mapico.md) work, could help refine the regional assumptions about how much vehicles are driven; this link is a proposal that has not been tested. Neither line of models gives the fuel use of a household.
 
 {.fine}
 Sources: Mäkelä and Auvinen 2009, 2012; Nylund et al. 2015; Markkanen 2022; Markkanen, Lauhkonen and Niemi 2023 (VTT Technology 413, printed p. 13); Aittoniemi et al. 2023 (HSL 1/2023); Markkanen and Aittoniemi 2025; Statistics Finland 2026. [All explanations](explain/index.md) · [References](references.md).

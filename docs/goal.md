@@ -1,4 +1,5 @@
-# Goal: emissions, costs and people in one picture
+(goal-emissions-costs-and-people-in-one-picture)=
+# Goal: estimate where a policy cuts emissions, who pays and which alternatives people have
 
 {.msg}
 I want to estimate **where a transport policy cuts emissions**, **who gains or pays**, and **which travel alternatives people can use**.
@@ -18,7 +19,7 @@ emissions, costs and benefits of technologies and policies, place by place
 
 :::{grid-item-card} {octicon}`share;1.6em` Deliver
 :class-card: research
-open data and maps for cities, agencies and companies
+open data and neighbourhood-level maps of estimated changes in emissions and travel costs, for cities, agencies and companies
 :::
 ::::
 

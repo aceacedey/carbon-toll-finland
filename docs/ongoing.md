@@ -1,7 +1,7 @@
 # What we are building next
 
 {.msg}
-Each piece of work below would help answer one of the open questions on the [previous page](unresolved.md). The [Mobility Explorer](mapico.md) already shows modelled travel times, distances and life-cycle CO₂ for five city regions, whereas the papers and method trials below are not yet published.
+Two of the four questions are still open: who bears the cost of carbon pricing, and which measures cut most for their cost. The work below is aimed at them. The [Mobility Explorer](mapico.md) already shows modelled travel distances and emissions in five Finnish city regions, whereas the accompanying data paper and the methods below are not yet published.
 
 ::::{grid} 1 1 2 2
 :gutter: 3
@@ -15,7 +15,7 @@ Each piece of work below would help answer one of the open questions on the [pre
 - the data behind the public [Mobility Explorer](https://mapico-site.a3s.fi/index.html)
 
 {.fine}
-Would help answer question 1, where travel emissions arise, for five city regions
+Would help answer question 1 for five city regions: CO₂ from car and public-transport trips, by origin
 :::
 
 :::{grid-item-card} ![](_static/icons/bus_good.svg){.ico} Where commuters could switch
@@ -64,4 +64,4 @@ Would help estimate questions 3 and 4: who bears carbon costs, and what measures
 ::::
 
 {.next}
-Next: [what I want to do about it](goal.md).
+Next: [how I plan to compare transport policy costs and emissions by neighbourhood](goal.md).

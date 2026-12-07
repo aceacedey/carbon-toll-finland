@@ -21,7 +21,7 @@
 ::::{grid} 1 1 2 2
 :gutter: 3
 
-:::{grid-item-card} {octicon}`location;1.6em` MAPICO: travel emissions trip by trip
+:::{grid-item-card} {octicon}`location;1.6em` MAPICO: CO₂ from car and public-transport trips, by the neighbourhood where they start
 :class-card: research
 :link: mapico
 :link-type: doc

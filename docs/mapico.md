@@ -1,4 +1,5 @@
-# MAPICO: travel emissions trip by trip
+(mapico-travel-emissions-trip-by-trip)=
+# MAPICO: CO₂ from car and public-transport trips, by the neighbourhood where they start
 
 ```{image} _static/brand/mapico_banner.jpg
 :alt: MAPICO banner: Mapping Commute Related Carbon Emissions with high spatial resolution
@@ -14,7 +15,7 @@ MAPICO: Mapping Commute Related Carbon Emissions with high spatial resolution ·
 
 ## The GEMMAT method
 
-[GEMMAT](explain/gemmat.md){.explain} estimates the CO₂ of car and public-transport trips in five steps:
+[GEMMAT](explain/gemmat.md){.explain} starts with estimated numbers of trips between pairs of grid cells. The method uses travel-survey mode shares and modelled routes to estimate life-cycle CO₂ for each flow, then sums the estimates by the grid cell where the trips began. The five steps show how the data enter that calculation.
 
 ::::{grid} 1 2 3 3
 :gutter: 2
@@ -55,7 +56,7 @@ by origin, on H3 hexagons; annual totals compared with municipal inventories (di
 {.bignum}
 over 50 ×
 
-In the suburban periphery of the Helsinki Metropolitan Area, estimated car travel emissions were more than 50 times public-transport emissions. The highest totals lie 10–20 km from the centre, and high-emission clusters align with areas of high income and low job density (car and public transport only).
+In the suburban periphery of the Helsinki Metropolitan Area, estimated CO₂ emissions from car trips were more than 50 times those from public transport. The highest totals lie 10–20 km from the centre, and high-emission clusters align with areas of high income and low job density (car and public transport only).
 
 {.fine}
 Dey, Marín-Flores, Tenkanen 2026, *Sustainable Cities and Society*
@@ -89,7 +90,7 @@ Marín-Flores, Dey, Zhang, Arcaute, Tenkanen 2026 · **see the carbon budget →
 ## The Mobility Explorer
 
 {.msg}
-Explore routed travel time, distance and life-cycle CO2 for **five Finnish city regions**, by **car**, **public transport** and **bike**, hexagon by hexagon.
+The Explorer shows modelled travel time, distance and life-cycle CO₂ for car and public transport in **five Finnish city regions**. Its cycling layers show distance and CO₂ in **four** regions.
 
 ```{raw} html
 <div class="explorer-frame">
@@ -124,6 +125,8 @@ Explore routed travel time, distance and life-cycle CO2 for **five Finnish city 
 
 - {octicon}`tag` no **costs** or **prices**: emissions only
 - {octicon}`sync` no **behavioural response**: shifts are scenarios, not predictions
+
+A map by origin shows where travel emits more, but it does not say whether a person's travel is compatible with a climate target. The [carbon-budget study](carbon_budget.md) uses these emission estimates to ask that question for a modelled week of necessary visits.
 
 ## Credits for this research
 

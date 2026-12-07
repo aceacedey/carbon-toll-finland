@@ -1,10 +1,7 @@
 # Data in a nutshell
 
 {.msg}
-The transport estimates on this site draw on **four kinds of data**: how much people travel, in what vehicles, what each km emits, and who the people are. Some are **open**, some need **permission**, some must be **bought**.
-
-{.legend}
-[open]{.access .open} free to download and reuse · [permission]{.access .permit} released on request, with conditions · [paid]{.access .paid} commercial or chargeable licence · [not established]{.access .unknown} access unclear · as checked on 6 December 2026
+To estimate transport emissions, a model needs travel activity, vehicle information and emission factors. To compare outcomes between areas or estimate household costs, analysts also need information about who lives there or who buys the fuel. Access conditions differ by dataset.
 
 Click any dataset for what one row means, its columns and units, and which model uses it.
 
@@ -112,7 +109,7 @@ fuel and travel spending by household; incomes by person
 | [GEMMAT](explain/gemmat.md){.explain} (MAPICO) | phone OD flows | GTFS, OSM, Digiroad | life-cycle factors | travellers by origin and destination |
 
 {.res}
-In this table, only MAPICO has a **people** column: the documented fleet and inventory models do not themselves give trip origins and destinations or who pays. GEMMAT estimates emissions from trip demand, routes and emission factors, and the published analysis then compares these estimates with area income and job density (Dey, Marín-Flores and Tenkanen 2026). What a household spends on fuel is the open quantity, with the data needs listed below.
+GEMMAT uses estimated trip counts between pairs of grid cells. The published analysis then compares the emissions estimates with area income and job density (Dey, Marín-Flores and Tenkanen 2026).
 
 ## Data still needed
 
@@ -121,7 +118,7 @@ In this table, only MAPICO has a **people** column: the documented fleet and inv
 
 :::{grid-item-card} ![](_static/icons/car_research.svg){.ico} Linked, dated odometer readings
 :class-card: research
-annual km per vehicle, allocated to the user's municipality and powertrain → with consumption, fossil share, a carbon price and a pass-through assumption: fuel and ETS2 cost by area of residence
+Two dated readings give an estimate of a vehicle's annual distance. With fuel use per kilometre, the fossil share and an assumed increase in the pump price, the added fuel cost of each vehicle could be estimated and summed by the registered user's municipality and powertrain.
 
 **Who:** open snapshots describe the fleet; linked, dated inspection records or official mileage statistics would be needed (Traficom, Statistics Finland); access not established here
 :::
@@ -148,5 +145,8 @@ household spending linked to home grid square and income
 :::
 ::::
 
+{.legend}
+[open]{.access .open} free to download and reuse · [permission]{.access .permit} released on request, with conditions · [paid]{.access .paid} commercial or chargeable licence · [not established]{.access .unknown} access unclear · as checked on 6 December 2026
+
 {.next}
-Next: [what MAPICO built from these data](mapico.md).
+Next: [how MAPICO combines trip counts, routes and emission factors](mapico.md).
