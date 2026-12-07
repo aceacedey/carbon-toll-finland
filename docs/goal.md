@@ -1,7 +1,7 @@
 # Goal: emissions, costs and people in one picture
 
 {.msg}
-The goal: link **who travels where** to **what a measure changes** and **what it costs whom**.
+I want to estimate **where a transport policy cuts emissions**, **who gains or pays**, and **which travel alternatives people can use**.
 
 ::::{grid} 1 1 3 3
 :gutter: 3
@@ -26,9 +26,12 @@ open data and maps for cities, agencies and companies
 
 | | | |
 |---|---|---|
-| [{octicon}`git-branch`]{.fact} | **Transport modelling** | PhD, University of Melbourne: traffic state and origin–destination estimation from sparse trajectories |
+| [{octicon}`git-branch`]{.fact} | **Transport modelling** | PhD, University of Melbourne: traffic state estimation from crowd-sourced trajectory data; link-count and origin–destination flow estimation, validated against field and loop-detector data |
 | [{octicon}`location`]{.fact} | **Spatial emission estimation** | MAPICO at Aalto: trip-level CO2 from mobile-phone data; published method and open code |
 | [{octicon}`people`]{.fact} | **Partners** | Aalto GIST Lab; UCL Centre for Advanced Spatial Analysis (CASA); mobile-phone data from Locomizer and Telia |
+| [{octicon}`zap`]{.fact} | **Transport energy** | TCS Research: electric-vehicle charging and discharging schedules with building HVAC loads, using PyBaMM battery models |
+| [{octicon}`git-merge`]{.fact} | **Multimodal data** | with CSIRO: origin–destination datasets for Sydney's train and metro services and Queensland's bus, rail, tram and ferry services |
+| [{octicon}`pencil`]{.fact} | **Proposals and supervision** | TRACE (Academy Research Fellowship proposal, lead applicant, submitted 2026); contribution to the funded CHIST-ERA Geo-R2LLM proposal; six completed Master's theses and one doctoral co-supervision |
 | [{octicon}`mortar-board`]{.fact} | **Teaching** | GeoAI lectures at Aalto; this site follows the same icon-based style |
 
 ## Contact

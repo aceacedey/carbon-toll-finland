@@ -7,7 +7,7 @@
 ```
 
 {.msg}
-Combine **phone data**, **routing** and **life-cycle factors** to see emissions by **neighbourhood**, **mode** and **traveller**.
+Combine **phone data**, **routing** and **life-cycle factors** to see emissions by **neighbourhood** and **mode**.
 
 {.fine}
 MAPICO: Mapping Commute Related Carbon Emissions with high spatial resolution · Aalto University, GIST Lab · funded by the Research Council of Finland (grant 354342)
@@ -56,7 +56,7 @@ by origin, on H3 hexagons; annual totals compared with municipal inventories (di
 {.bignum}
 over 50 ×
 
-car and public transport only, published GEMMAT analysis: suburban car emissions vs public-transport emissions; highest totals 10–20 km from the centre; hotspots in high-income, low-job-density areas
+In the suburban periphery of the Helsinki Metropolitan Area, estimated car travel emissions were more than 50 times public-transport emissions. The highest totals lie 10–20 km from the centre, and high-emission clusters align with areas of high income and low job density (car and public transport only).
 
 {.fine}
 Dey, Marín-Flores, Tenkanen 2026, *Sustainable Cities and Society*

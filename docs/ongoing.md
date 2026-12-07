@@ -30,22 +30,31 @@ Would help answer question 1, where travel emissions arise, for five city region
 Would help estimate question 4: which measures cut most, and where
 :::
 
-:::{grid-item-card} {octicon}`cpu;1.6em` Emissions without origin–destination data
+:::{grid-item-card} {octicon}`cpu;1.6em` Emissions where trip data are unavailable
 :class-card: research
-{octicon}`beaker` **exploratory** · method trials
+{octicon}`beaker` **exploratory** · method trial
 
 - test whether features of places (place embeddings) can predict hexagon emissions
-- test whether travel mode can be detected from phone traces
 
 {.fine}
 Tests whether emissions can be estimated where phone-based travel estimates are unavailable
+:::
+
+:::{grid-item-card} {octicon}`device-mobile;1.6em` Travel modes where phone traces are available
+:class-card: research
+{octicon}`beaker` **exploratory** · method trial
+
+- test whether travel mode can be detected from phone traces
+
+{.fine}
+Tests whether the mode of a trip can be read from the traces themselves
 :::
 
 :::{grid-item-card} {octicon}`light-bulb;1.6em` Who pays, where
 :class-card: research
 {octicon}`light-bulb` **planned**
 
-- covered fossil CO₂ × ETS2 permit price × assumed pass-through, per household
+- covered fossil CO₂ × ETS2 allowance price × assumed pass-through, per household
 - by neighbourhood and income group
 - unit values for time, health and CO2 per measure
 

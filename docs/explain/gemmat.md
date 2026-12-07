@@ -7,7 +7,7 @@
 <div class="blackbox">
   <div class="in"><strong>In</strong><br><a class="explain" href="phone-data.html">phone OD flows</a> on H3 hexagons · <a class="explain" href="network-data.html">GTFS, OpenStreetMap, Digiroad</a> · life-cycle <a class="explain" href="emission-factor.html">emission factors</a></div>
   <div class="arrow">→</div>
-  <div class="box"><strong>GEMMAT</strong><br>route every OD pair by car and public transport, split trips by mode, multiply km by g CO₂/passenger-km</div>
+  <div class="box"><strong>GEMMAT</strong><br>split the travellers of every OD pair by mode, route the pair by car and public transport, then multiply: travellers by mode × route km × g CO₂ per passenger-km</div>
   <div class="arrow">→</div>
   <div class="out"><strong>Out</strong><br>CO₂ per hexagon, mode and time window, by origin; annual totals compared with municipal inventories, which use different boundaries</div>
 </div>

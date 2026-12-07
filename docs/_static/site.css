@@ -142,3 +142,14 @@ body[data-theme="dark"] svg.fig .car .body { fill: #AEBBC8; } body[data-theme="d
 svg.fig .bar-good { fill: var(--c-good); } svg.fig .bar-bad { fill: var(--c-bad); }
 svg.fig .sign-ring { fill: #C8102E; } svg.fig .sign-face { fill: #fff; } svg.fig text.sign-num { fill: #111; }
 svg.fig .p-res { fill: var(--b-res); stroke: var(--l-res); } svg.fig .t-res { fill: var(--c-res); }
+
+/* Finland timeline: one block per row on phones, instead of four narrow columns */
+@media (max-width: 600px) {
+  .timeline .table-wrapper { overflow: visible; }
+  .timeline table.docutils, .timeline table.docutils tbody, .timeline table.docutils tr, .timeline table.docutils td { display: block; width: auto; }
+  .timeline table.docutils thead { display: none; }
+  .timeline table.docutils tr { padding: .55em 0; border-bottom: 1px solid var(--color-background-border); }
+  .timeline table.docutils td { border: 0; padding: .1em .3em; }
+  .timeline table.docutils td:nth-child(1), .timeline table.docutils td:nth-child(2) { display: inline-block; font-weight: 700; }
+  .timeline table.docutils td:nth-child(4) { font-size: .85em; }
+}

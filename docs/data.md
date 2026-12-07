@@ -109,10 +109,10 @@ fuel and travel spending by household; incomes by person
 | [LIISA](explain/liisa.md){.explain} (road series 1990–2016 in the 2026 inventory) | road volumes, fuel sales | fleet | Finnish factors | – |
 | [LIIKE](explain/liike.md){.explain} + [COPERT](explain/copert.md){.explain} (from 2017) | traffic counts, inspection mileage | register by Euro class | COPERT | – |
 | [ELIISA](explain/eliisa.md){.explain} scenarios | km per vehicle, calibrated to statistics | open register, sales assumptions | energy per km, fuel heat values | – |
-| [GEMMAT](explain/gemmat.md){.explain} (MAPICO) | phone OD flows | GTFS, OSM, Digiroad | life-cycle factors | area income (carbon-budget study) |
+| [GEMMAT](explain/gemmat.md){.explain} (MAPICO) | phone OD flows | GTFS, OSM, Digiroad | life-cycle factors | travellers by origin and destination |
 
 {.res}
-In this table, only MAPICO has a **people** column: the documented fleet and inventory models do not themselves give trip origins and destinations or who pays. Linking trip-level emissions to income is a prospective application, with the data needs listed below.
+In this table, only MAPICO has a **people** column: the documented fleet and inventory models do not themselves give trip origins and destinations or who pays. GEMMAT estimates emissions from trip demand, routes and emission factors, and the published analysis then compares these estimates with area income and job density (Dey, Marín-Flores and Tenkanen 2026). What a household spends on fuel is the open quantity, with the data needs listed below.
 
 ## Data still needed
 

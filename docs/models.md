@@ -1,7 +1,7 @@
 # How Finland counts and forecasts transport emissions
 
 {.msg}
-Two lines of models: one **counts** what happened, one **estimates what could happen under stated policy assumptions**. Click any name for what goes in, what happens inside and what comes out.
+The [previous page](economics.md) ended with the quantities that its examples depend on: **litres of fuel** and **tonnes of CO₂**. Finland estimates them with two lines of models: one **counts** the fuel used and the emissions of past years from vehicle activity, the other **estimates what could change under stated policy assumptions**. Click any name for what goes in, what happens inside and what comes out.
 
 ## Counting: from kilometres to tonnes
 
@@ -51,7 +51,7 @@ VTT, 2022 · vehicle cohorts → km → energy → fuel blend → GHG, to 2050 �
 |---|---|---|
 | [{octicon}`list-unordered`]{.fact} | List measures | obligation, purchase subsidy, remote work |
 | [{octicon}`gear`]{.fact} | Change model inputs | fleet, vehicle-km or fuel use |
-| [{octicon}`sync`]{.fact} | Add them in [300 random orders](explain/random-orders.md){.explain} (VTT's 2022 study for Traficom) | average each measure's contribution across the orders |
+| [{octicon}`sync`]{.fact} | Add them in [300 random orders](explain/random-orders.md){.explain} (VTT's 2022 study for Traficom) | report each measure's mean effect, with a 95% confidence interval |
 | [{octicon}`graph`]{.fact} | Compare [WEM and WAM](explain/wem-wam.md){.explain} | with existing measures (WEM) vs with additional measures (WAM) |
 
 {.bignum}
@@ -60,21 +60,24 @@ Helsinki region, 2040 vs 2005: −59% with existing measures (WEM), −82% with 
 {.fine}
 VTT for HSL (2023), printed p. 22; results of [scenarios, not predictions](explain/scenario.md){.explain}.
 
-## Limits of the national models
+(limits-of-the-national-models)=
+## How prices and regions enter the scenarios
 
 ::::{grid} 1 1 2 2
 :gutter: 3
 
-:::{grid-item-card} {octicon}`tag;1.4em` Prices enter as assumed mileage
+:::{grid-item-card} {octicon}`tag;1.4em` Prices, as kilometres driven each year
 :class-card: research
-ELIISA takes mileage assumptions as input, which can reflect an externally estimated response to prices; in the 2023 method it "does not contain any price-related variables" (printed pp. 13 and 18)
+ELIISA "does not contain any price-related variables"; the effect of prices is embedded in the kilometres driven each year, modelled with economic models (VTT Technology 413, printed p. 13). In the 2022 scenarios the EU emissions trading for transport fuels entered in this way, as lower car and van mileage (Markkanen 2022, p. 21)
 :::
 
-:::{grid-item-card} {octicon}`location;1.4em` Place by mileage shares (one study)
+:::{grid-item-card} {octicon}`location;1.4em` Regions, as a regional fleet
 :class-card: research
-in the 2023 Helsinki-region study, some national measures were allocated by the region's share of [vehicle-km](explain/vehicle-km.md){.explain} (Aittoniemi et al. 2023)
+ELIISA can take a regional fleet as input (printed p. 11). In the 2023 Helsinki-region study the fleet was regional and several measures were allocated by the region's share of [vehicle-km](explain/vehicle-km.md){.explain} or vehicles (Aittoniemi et al. 2023, printed pp. 17 and 23)
 :::
 ::::
+
+Trip-based estimates, such as those of our [MAPICO](mapico.md) work, could help refine the regional assumptions about how much vehicles are driven; this link is a proposal that has not been tested. Neither line of models gives the fuel use of a household: estimating a household's added cost requires its fuel purchases, or a defensible estimate of its fuel use.
 
 {.fine}
 Sources: Mäkelä and Auvinen 2009, 2012; Nylund et al. 2015; Markkanen 2022; Markkanen, Lauhkonen and Niemi 2023 (VTT Technology 413, printed p. 13); Aittoniemi et al. 2023 (HSL 1/2023); Markkanen and Aittoniemi 2025; Statistics Finland 2026. [All explanations](explain/index.md) · [References](references.md).

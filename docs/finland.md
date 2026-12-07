@@ -5,6 +5,7 @@ Finland has **priced** carbon since 1990, **counted** transport emissions with n
 
 Each row says what happened, what it added to Finland's policy, and where to check it.
 
+::::{div} timeline
 | | Year | What happened, and what it added | Source |
 |---|---|---|---|
 | [{octicon}`law`]{.good} | 1990 | Finland introduces the world's first carbon tax on fossil fuels: **a price on carbon** | [IEA policy database](https://www.iea.org/policies/3934-co2-tax-on-fossil-fuels) |
@@ -15,15 +16,16 @@ Each row says what happened, what it added to Finland's policy, and where to che
 | [{octicon}`alert`]{.bad} | 2022 | To lower fuel prices after Russia's invasion of Ukraine, the obligation is cut by 7.5 percentage points for 2022 and 2023, while the 34% level for 2030 is kept: **a lower short-term requirement postpones some cuts** | [Ministry of Economic Affairs and Employment, April 2022](https://valtioneuvosto.fi/-/1410877/jakeluvelvoitetta-vuosina-2022-ja-2023-alentava-lakiesitys-lausunnolle) |
 | [{octicon}`cpu`]{.fact} | 2022–23 | VTT's [ELIISA](explain/eliisa.md){.explain} scenario model, and its use for the Helsinki region: **measure-by-measure scenarios** | [Markkanen et al. 2023](https://sarjaweb.vtt.fi/pdf/technology/2023/T413.pdf); [Aittoniemi et al. 2023](https://staticfiles.hsl.fi/globalassets/hsl/mal/mal-julkaisut/2023/tieliikenteen-toimenpiteiden-kasvihuonekaasupaastojen-vahennysten-vaikutusarviot-helsingin-seudulla.pdf#page=23) |
 | [{octicon}`alert`]{.bad} | 2024 | The government lowers the obligation for 2025–2027. The Climate Change Panel estimates that this path costs about €480 million less in 2023–2030, but more once the later costs of delayed climate action are counted: **a price on delay** | [Finnish Climate Change Panel 1/2024](https://ilmastopaneeli.fi/hallinta/wp-content/uploads/2024/08/ilmastopaneelin-raportti-1-2024-tieliikenteen-paastovahennystoimet-ja-niiden-vaikutukset.pdf), summary |
-| [{octicon}`arrow-up`]{.bad} | 2024 | Transport emissions rise by about 0.4 million tonnes CO₂-eq, mainly because less biofuel is blended: **the cut shows in the inventory** | [Statistics Finland, May 2025](https://stat.fi/en/publication/cm193ucyn9cjn08w9tbxx6jdn) |
-| [{octicon}`sync`]{.fact} | 2026 | Statistics Finland's [LIIKE](explain/liike.md){.explain} produces the inventory, with [COPERT](explain/copert.md){.explain} 5.8.1 for road years 2017–2024 and [LIISA](explain/liisa.md){.explain} kept for 1990–2016: **Statistics Finland uses COPERT for road years 2017–2024 in the 2026 submission** | [Statistics Finland 2026, section 3.2.5](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=120) |
-| [{octicon}`flame`]{.good} | 2028 | ETS2 puts a carbon price on fuel for buildings, road transport and smaller industry; its cap aims to bring emissions from all these sectors together 42% below 2005 by 2030: **a common EU price** | [European Commission, ETS2](https://climate.ec.europa.eu/eu-action/carbon-markets/ets2-buildings-road-transport-and-additional-sectors_en) |
+| [{octicon}`arrow-up`]{.bad} | 2024–25 | Transport emissions rise by 2% in 2024, to 9.6 Mt CO₂-eq, as the biofuel share of petrol and diesel falls; the preliminary estimate for 2025 shows a fall of 0.7 Mt, as the share rises again and less petrol and diesel is used: **emissions follow the biofuel share and fuel use** | [Statistics Finland 2026, printed p. 105](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=106); [Statistics Finland, May 2026](https://stat.fi/en/publication/cmg0dqrnn5sz007t73i2bqrnl) |
+| [{octicon}`sync`]{.fact} | 2026 | Statistics Finland's [LIIKE](explain/liike.md){.explain} produces the inventory, with [COPERT](explain/copert.md){.explain} 5.8.1 for road years 2017–2024 and [LIISA](explain/liisa.md){.explain} kept for 1990–2016: **Statistics Finland uses COPERT for road years 2017–2024 in the 2026 submission** | [Statistics Finland 2026, printed pp. 107 and 119](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=108) |
+| [{octicon}`flame`]{.good} | 2028 | ETS2 puts an additional cost on suppliers of fuel for buildings, road transport and smaller industry, who must surrender allowances for the emissions it covers; its cap aims to bring emissions from all these sectors together 42% below 2005 by 2030: **an EU allowance price, faced first by fuel suppliers** | [European Commission, ETS2](https://climate.ec.europa.eu/areas-action/carbon-markets/ets2-buildings-road-transport-and-additional-sectors_en) |
+::::
 
-```{figure} _static/figs/inventory_chain.png
-:alt: Six boxes from LIISA in the early 1990s to LIIKE and COPERT in 2026, ending in the open question of VTT's role in scenarios and impact assessment.
-:width: 100%
-
-Finland's emissions were counted by VTT for three decades; since 2026 Statistics Finland counts them.
+```{raw} html
+<figure class="fig-wrap">
+<svg class="fig" viewBox="0 0 360 318" role="img" aria-labelledby="finv-t finv-d" xmlns="http://www.w3.org/2000/svg"><title id="finv-t">Who produces Finland's transport inventory, and where VTT's models are used in scenario work</title><desc id="finv-d">Three boxes. Up to the 2025 inventory submission, VTT's LIPASTO models counted transport emissions: LIISA for road, RAILI for rail, MEERI for waterborne transport and TYKO for working machines. From the 2026 submission, Statistics Finland's LIIKE system does, with COPERT 5.8.1 for road years 2017 to 2024 and LIISA results kept for 1990 to 2016. Alongside the inventory, VTT's models are used for scenarios and impact assessment: ELIISA since 2022, and ELIISA, RAILI, MEERI and TYKO in the KEITO scenarios of 2025.</desc><rect x="4" y="6" width="352" height="92" rx="10" class="p-fact"/><text x="14" y="26" font-size="12.5" text-anchor="start" font-weight="700" class="t-fact">Inventory, up to the 2025 submission</text><text x="14" y="44" font-size="12" text-anchor="start">VTT's LIPASTO models count transport:</text><text x="14" y="60" font-size="12" text-anchor="start">LIISA road · RAILI rail · MEERI waterborne ·</text><text x="14" y="76" font-size="12" text-anchor="start">TYKO working machines</text><text x="14" y="91" font-size="11.5" text-anchor="start" class="t-mute">first version LIPASTO 96, completed in 1997</text><g class="arr"><line x1="60" y1="100" x2="60" y2="121" stroke-width="2"/><path d="M60 128L55.5 120L64.5 120Z"/></g><text x="74" y="118" font-size="11.5" text-anchor="start" class="t-mute">from the 2026 submission</text><rect x="4" y="130" width="352" height="76" rx="10" class="p-fact"/><text x="14" y="150" font-size="12.5" text-anchor="start" font-weight="700" class="t-fact">Inventory, from the 2026 submission</text><text x="14" y="168" font-size="12" text-anchor="start">Statistics Finland's LIIKE system</text><text x="14" y="184" font-size="12" text-anchor="start">road: COPERT 5.8.1 for 2017–2024;</text><text x="14" y="200" font-size="12" text-anchor="start">LIISA results kept for 1990–2016</text><text x="14" y="222" font-size="11.5" text-anchor="start" class="t-mute">alongside the inventory:</text><rect x="4" y="228" width="352" height="84" rx="10" class="p-fact"/><text x="14" y="248" font-size="12.5" text-anchor="start" font-weight="700" class="t-fact">Scenarios and impact assessment: VTT</text><text x="14" y="266" font-size="12" text-anchor="start">ELIISA road scenarios since 2022</text><text x="14" y="282" font-size="12" text-anchor="start">KEITO 2025: ELIISA road, RAILI rail,</text><text x="14" y="298" font-size="12" text-anchor="start">MEERI waterborne, TYKO working machines</text></svg>
+<figcaption>VTT's LIPASTO models (LIISA, RAILI, MEERI and TYKO) produced the road, rail, waterborne and working-machine parts of the national inventory up to the 2025 submission; from the 2026 submission Statistics Finland's LIIKE does (<a href="https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=108">Statistics Finland 2026, printed p. 107</a>). VTT's models continue in scenario work: the 2025 KEITO scenarios use ELIISA for road, RAILI for rail, MEERI for waterborne transport and TYKO for working machines (<a href="https://publications.vtt.fi/pdf/technology/2025/T442.pdf#page=27">Koljonen et al. 2025, printed pp. 26–31</a>).</figcaption>
+</figure>
 ```
 
 ## Overlapping measures, delay and place
@@ -33,7 +35,7 @@ Finland's emissions were counted by VTT for three decades; since 2026 Statistics
 
 :::{grid-item-card} {octicon}`stack;1.4em` Measures interact
 :class-card: fact
-Obligation, taxes, ETS2 and EU car standards overlap; in a 2022 study for Traficom, VTT added them in [300 random orders](explain/random-orders.md){.explain} and averaged each measure's contribution across the orders
+The obligation, subsidies, EU CO₂ limits and emissions trading overlap; in its 2022 study for Traficom, VTT added the measures in [300 random orders](explain/random-orders.md){.explain} and reported each measure's mean effect
 :::
 
 :::{grid-item-card} {octicon}`clock;1.4em` Lower now, costlier later
@@ -41,14 +43,18 @@ Obligation, taxes, ETS2 and EU car standards overlap; in a 2022 study for Trafic
 A lower short-term obligation postpones some cuts; the Climate Change Panel estimates it is cheaper to 2030 but costlier once later climate action is counted
 :::
 
-:::{grid-item-card} {octicon}`location;1.4em` Place is missing
+:::{grid-item-card} {octicon}`location;1.4em` Place enters as a share
 :class-card: research
-In the Helsinki-region study, some national measures were allocated by the region's **mileage share**, not by trips
+In the Helsinki-region study the starting fleet was regional, and several national measures were allocated by the region's **share of mileage or vehicles** (Aittoniemi et al. 2023, printed pp. 17 and 23)
 :::
 ::::
 
 {.fine}
 Sources are linked in the table; the full list is under [References](references.md). The 300 random orders: Markkanen 2022.
 
+## From policy to costs
+
+From 2028, [ETS2](explain/ets2.md){.explain} will put an additional cost on fuel suppliers for covered emissions. How much reaches drivers depends on what suppliers pass on at the pump. What, then, does a price on emissions change for households? And because the measures overlap and budgets are limited, what do planners need to compare when they choose a transport measure?
+
 {.next}
-Next: [the economics behind prices and targets](economics.md).
+Next: [what do transport emissions cost, and who pays?](economics.md)

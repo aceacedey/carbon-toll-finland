@@ -13,7 +13,7 @@ Concept and framework: César Marín-Flores and Henrikki Tenkanen, Aalto Univers
 
 :::{grid-item-card} ![](_static/icons/co2_bad.svg){.ico} 1 · Budget
 :class-card: fact
-1.5 °C pathways for Finland: passenger transport −72% to −85% by 2030
+1.5 °C pathways for Finland: passenger transport emissions −72% to −85% by 2030, from pre-pandemic levels
 
 {.bignum}
 7 kg CO2e
@@ -23,12 +23,12 @@ per person per week (≈ 1 kg a day): the study's weekly benchmark, from the 72%
 
 :::{grid-item-card} ![](_static/icons/home_fact.svg){.ico} 2 · Needs
 :class-card: fact
-**decent mobility**: the minimum trips for a full everyday life
+**decent mobility**: the minimum set of trips that meets essential everyday needs (Arnz et al. 2025); the study represents it by
 
 {.bignum}
 9 visits
 
-a week: 4 work or study · 2 social · 2 recreation · 1 shopping
+a week: 4 to the primary activity (work or study) · 2 social and cultural · 2 recreation and outdoors · 1 shopping and errands
 :::
 
 :::{grid-item-card} ![](_static/icons/phone_fact.svg){.ico} 3 · Real trips
@@ -49,7 +49,7 @@ answered **per person**, **per mode**, **per place**
 | Mode | Typical week for 9 visits | Within 7 kg |
 |---|---|---|
 | ![](_static/icons/car_bad.svg){.ico} petrol or diesel car | about 20 kg (median) | **< 6%** |
-| ![](_static/icons/car_good.svg){.ico} electric car | median still above 7 kg | **38%** · 62% still over |
+| ![](_static/icons/car_good.svg){.ico} electric car | median above 7 kg in three of the four regions (Turku slightly below) | **38%** · 62% still over |
 | ![](_static/icons/bus_good.svg){.ico} public transport | 5–6 kg | **61%** (Oulu) to **70%** (Turku) |
 | ![](_static/icons/bike_good.svg){.ico} bike | mostly under 2 kg | **98–100%** |
 
@@ -68,14 +68,14 @@ by public transport, 80–85% within budget in the lowest-income areas of Oulu a
 
 :::{grid-item-card} {octicon}`alert;1.4em` Real trips matter
 :class-card: research
-assuming the **nearest** shop or park overstates compliance by **more than 20%** in all four cities
+assigning each user the **nearest** destination of each category, instead of the destinations observed in the phone data, overstated compliance by **more than 20%** in all four cities (the preprint's wording, p. 14; the detail is in its Supplementary Material D)
 :::
 ::::
 
 ## Uses in planning
 
 - {octicon}`arrow-right` turns a national target into a **test for each person and place**
-- {octicon}`arrow-right` shows where **electrification is not enough** and mode shift must carry the cut
+- {octicon}`arrow-right` identifies places where modelled **electric-car travel still exceeds the benchmark**, where cycling and public-transport alternatives could be tested
 - {octicon}`arrow-right` keeps **decent mobility**: cuts that still let people make the weekly trips tested here, to work, friends, recreation and shops
 
 {.fine}
