@@ -10,7 +10,7 @@
 </figure>
 ```
 
-Nobody is on board during these kilometres, so the workbook allocates the emissions from empty running to the passenger-kilometres the bus provides in service.
+Nobody is on board during these kilometres, so the emissions from empty running are allocated to the passenger-kilometres the bus provides in service.
 
 ```{raw} html
 <figure class="fig-wrap">
@@ -19,17 +19,17 @@ Nobody is on board during these kilometres, so the workbook allocates the emissi
 </figure>
 ```
 
-:::{dropdown} The exact numbers (combustion bus, workbook column `DQ`)
-1. **Empty running:** 10% of all bus kilometres (`Tech_Specs_Bus!B61`).
-2. **Distances:** 396,000 km in service (`0_Total!DQ7`) of 440,000 km in total (`0_Total!DQ22`), so 44,000 km are empty running.
-3. **Emissions of the empty kilometres:** producing and burning the fuel causes about 1.22 kg CO₂e per bus-km (`3_Use!DQ45` ÷ 396,000 km). The workbook assigns the same amount to each empty kilometre: 44,000 km × 1.22 kg ≈ 53.7 t CO₂e (`4_Operational_Services!DQ17`).
-4. **Passenger-kilometres in service:** 396,000 km × 17 passengers on average (`0_Total!DQ16`) = 6.732 million passenger-km.
-5. **Per passenger-km:** 53.7 t ÷ 6.732 million passenger-km = 7.98 g (`0_Total!DQ102`), the 8 in Table 5 of the GEMMAT paper.
+:::{dropdown} The exact numbers (combustion bus)
+1. **Empty running:** 10% of all bus kilometres.
+2. **Distances:** 396,000 km in service of 440,000 km in total, so 44,000 km are empty running.
+3. **Emissions of the empty kilometres:** producing and burning the fuel causes about 1.22 kg CO₂e per bus-km. An empty kilometre is assumed to cause the same emissions as a kilometre in service: 44,000 km × 1.22 kg ≈ 53.7 t CO₂e.
+4. **Passenger-kilometres in service:** 396,000 km × 17 passengers on average = 6.732 million passenger-km.
+5. **Per passenger-km:** 53.7 t ÷ 6.732 million passenger-km = 7.98 g, the 8 in Table 5 of the GEMMAT paper.
 :::
 
-The 10% is an assumption of the International Transport Forum (ITF) for this example; a note in the workbook describes it as an average in France. The workbook copy that [GEMMAT](gemmat.md){.explain} used keeps this value, and GEMMAT used the line information of Helsinki Region Transport (HSL) only to select which bus factor applies to a line. GEMMAT applies the full factor once to the bus leg, and the empty-running part is already inside it.
+The 10% is an assumption of the International Transport Forum (ITF), based on an average for France. [GEMMAT](gemmat.md){.explain} keeps this assumption and uses the line information of Helsinki Region Transport (HSL) only to select which bus factor applies to a line. GEMMAT applies the full factor once to the bus leg, and the empty-running part is already inside it.
 
-For the metro, the workbook records 0 in this category. The zero belongs to this workbook category, which has no service travel entered for the metro example; it is not a statement that metro trains never run empty.
+For the metro, this part is zero in the ITF method, because its metro example includes no empty running or other service travel. This is a simplification of the method and not a finding that metro trains never run empty.
 
 {.fine}
 Source: [ITF, *Good to Go?*, Annex A, “Operational services”, printed pp. 84–85](https://www.oecd.org/content/dam/oecd/en/publications/reports/2020/09/good-to-go-assessing-the-environmental-performance-of-new-mobility_fabe5eab/f5cd236b-en.pdf#page=85) · On this site: [how GEMMAT estimates emissions for a trip](../mapico-emission-factors.md)
