@@ -2,7 +2,7 @@
 # What do transport emissions cost, and who pays?
 
 {.msg}
-When planners consider a lower speed limit, they compare its effects on safety, travel time, noise and CO₂, and a Finnish appraisal makes this comparison in euros. When fuel suppliers pass on a carbon price, the extra cost to a household depends on the price increase per litre and on how much fuel it buys, which a worked example follows for two households. A third example compares two measures that each avoid 10,000 tonnes of CO₂ a year.
+A tonne of CO₂ enters a transport decision in three ways. An appraisal gives it a **value** and weighs it against safety and travel time. A carbon price turns it into a **cost** that someone pays at the pump. A target makes planners ask which measure avoids it at the **lowest cost**. This page follows one Finnish example of each, and ends with what all three need first: an estimate of the tonnes.
 
 Transport moves people and goods in road vehicles, trains, ships and aircraft. Where these burn fossil fuels, they emit CO₂, which contributes to global warming and to effects such as more frequent heat extremes. Some of the resulting costs fall on people other than those making the trip, and economists call these [external costs](explain/externality.md){.explain} (Pigou 1920; [Schroten et al. 2019, chapter 5](https://doi.org/10.2832/27212)). When a public authority considers a transport measure, such as a lower speed limit, a new tram line or a higher biofuel share, an appraisal compares the measure's effects and includes the CO₂ it would avoid, as VTT did in its speed-limit appraisal. [Carbon pricing](explain/carbon-pricing.md){.explain} puts a price on greenhouse gas emissions, typically through a carbon tax or an emissions trading system ([World Bank, Carbon Pricing Dashboard](https://carbonpricingdashboard.worldbank.org/)); Finland's fuel tax has included a CO₂ component since 1990 ([IEA](https://www.iea.org/policies/3934-co2-tax-on-fossil-fuels)).
 
@@ -25,8 +25,32 @@ CO₂ contributes to warming. Some costs of its effects are borne by others, as 
 :::
 ::::
 
+(from-tonnes-to-euros)=
+## How does a tonne of CO₂ become euros?
+
+{.msg}
+An emissions estimate gives the **tonnes of CO₂ avoided**. An appraisal multiplies those tonnes by an agreed **value in euros per tonne** for the year in which they are avoided.
+
+{.op}
+Climate benefit in one year = tonnes of CO₂ avoided × unit value per tonne for that year
+
+Suppose the same bus service in 2030 produces 120 tonnes of CO₂ with diesel buses and 70 tonnes with electric buses, counted over the same boundary. The electric buses then avoid 50 tonnes. Finland’s 2022 [unit values](explain/unit-values.md){.explain} give €280 per tonne for emissions in 2030, in 2022 prices, so the climate benefit for that year is 50 × €280 = **€14,000**. The service and its tonnes are chosen for the example. For an appraisal over several years, the benefit of each year is calculated with the value of that year and discounted to a present value.
+
+Three questions about such a measure lead to three different calculations:
+
+| Question | Calculation |
+|---|---|
+| What is the **climate benefit**? | tonnes avoided × unit value per tonne |
+| What does the **operator pay**? | buses, chargers, maintenance, fuel and electricity; a carbon charge that is already in the fuel or electricity price is part of this bill |
+| What does the measure **cost per tonne avoided**? | additional cost ÷ tonnes avoided, its cost-effectiveness |
+
+Finland’s table gives the value per tonne of CO₂. An estimate in CO₂e, or one that includes life-cycle stages, should therefore state which emissions it values. The three sections below take the questions in turn, each with a Finnish example. In the first, VTT valued 817 tonnes of CO₂ avoided a year at about €60,000 a year.
+
 (is-a-measure-worth-doing-cost-benefit-analysis)=
 ## Is a lower speed limit worth introducing?
+
+{.msg}
+**1 · Value.** An appraisal expresses the effects of a measure in euros, so that the CO₂ avoided can be compared with safety and travel time.
 
 For the Finnish Transport Infrastructure Agency (Väylävirasto), VTT assessed a proposed change: lowering the summer speed limit from 100 to 90 km/h on 304 km of selected main-road sections, with road safety as the reason ([Malin, Mesimäki and Aittoniemi 2023, English summary](https://www.doria.fi/bitstream/handle/10024/187828/vj_2023-58_978-952-405-101-9.pdf?isAllowed=y&sequence=1#page=7)). For these roads, VTT estimated that a lower limit would lengthen journeys and reduce noise and CO₂ emissions. The CO₂ estimate allowed the climate benefit to be compared with the changes in safety, travel time and noise.
 
@@ -68,7 +92,12 @@ The report concludes that lowering the summer limit to 90 km/h on these sections
 (what-does-a-carbon-price-change-for-a-household-carbon-pricing)=
 ## How can a carbon price affect what households pay?
 
+{.msg}
+**2 · Price.** A carbon price becomes a cost per litre of fuel, and what a household pays depends on the litres it buys.
+
+:::{dropdown} How the fuel tax and ETS2 set a carbon price
 Finland's fuel tax already includes a CO₂ component whose rate is set by law, so its price per tonne is known in advance (Pigou 1920). [ETS2](explain/ets2.md){.explain} works the other way round: it limits the supply of allowances, and trading determines their price (Coase 1960; Dales 1968). From 2028, fuel suppliers must surrender allowances for the emissions of the fuel they sell, by 31 May of the following year, so the first surrender falls in 2029 ([European Commission on ETS2](https://climate.ec.europa.eu/areas-action/carbon-markets/ets2-buildings-road-transport-and-additional-sectors_en)).
+:::
 
 The supplier’s allowance cost per litre is the allowance price per tonne multiplied by the tonnes of CO₂ that one litre of fuel releases. **Pass-through** is the share of that cost that the supplier passes on to drivers at the pump. If a household keeps buying the same amount of fuel, its extra spending is its litres multiplied by the price increase per litre. This spending is a different quantity from the unit value in the speed-limit appraisal, which assigns a monetary value to the emissions avoided.
 
@@ -79,7 +108,9 @@ The supplier’s allowance cost per litre is the allowance price per tonne multi
 </figure>
 ```
 
+:::{dropdown} Evidence: how much of a carbon price reaches the pump
 VTT's Helsinki-region study used the European Commission's example of the same arithmetic: at an allowance price of €48 per tonne, petrol would cost €0.11 more per litre and diesel €0.13 more ([Aittoniemi et al. 2023, printed p. 16](https://staticfiles.hsl.fi/globalassets/hsl/mal/mal-julkaisut/2023/tieliikenteen-toimenpiteiden-kasvihuonekaasupaastojen-vahennysten-vaikutusarviot-helsingin-seudulla.pdf#page=17)). For Finland's 2012 increase in the carbon tax on diesel, the pass-through was estimated at about 80% on average ([Harju, Kosonen, Laukkanen and Palanne 2022, p. 12](https://aaltodoc.aalto.fi/server/api/core/bitstreams/f7253779-c3f6-4bdb-8673-276365d0ac0b/content#page=13)). The estimates also differ between areas: by income, about 91% in the lowest-income areas against 76% in the highest-income areas, and by settlement, about 91% in the most rural areas against 77% in the most urban ones ([table 5, p. 14](https://aaltodoc.aalto.fi/server/api/core/bitstreams/f7253779-c3f6-4bdb-8673-276365d0ac0b/content#page=15)). As estimates for the 2012 reform, they show that pass-through can differ between places, whereas the pass-through of an ETS2 allowance cost has not yet been observed. What a household pays also depends on whether the national fuel tax is changed when ETS2 starts.
+:::
 
 The fuel-bill calculation shows how a given pump-price increase can affect households differently. The EU's Social Climate Fund is intended to support vulnerable households and transport users affected by ETS2 ([European Commission on ETS2](https://climate.ec.europa.eu/areas-action/carbon-markets/ets2-buildings-road-transport-and-additional-sectors_en)), and identifying who might need support requires estimates of household fuel spending, income and the alternatives to driving.
 
@@ -89,6 +120,9 @@ As vehicles use less fossil fuel, revenue from fuel taxes can fall. The Internat
 
 (which-measures-meet-a-target-at-the-lowest-cost-cost-effectiveness)=
 ## Which measures meet an emissions target at the lowest cost?
+
+{.msg}
+**3 · Choice.** When several measures can meet a target, planners compare their cost per tonne of CO₂ avoided and check whether the measures act on the same travel.
 
 Finland’s goal of halving domestic transport emissions by 2030 gives planners a reason to compare measures that could contribute, including biofuel, electric vehicles, public transport and cycling. For each measure, the quantity to compare is its **cost per tonne of CO₂ avoided**: the net cost of the measure divided by the emissions it avoids. When two options achieve the same reduction, this ratio shows which costs less.
 
@@ -107,7 +141,9 @@ Either measure meets the target of 10,000 tonnes a year, and measure A costs les
 
 Cost-effectiveness analysis compares what it costs to achieve an emissions reduction, so it needs no monetary value for the emissions themselves. A cost-benefit appraisal does: it multiplies the tonnes of CO₂ avoided by a unit value per tonne ([Halsnæs, Markandya and Sathaye 2001, printed p. 30](https://unfccc.int/sites/default/files/uneptptglobaloverlays.pdf#page=38)).
 
+:::{dropdown} The four values in words
 The [social cost of carbon](explain/social-cost-carbon.md){.explain} is an estimate of the present monetary value of the additional harm from emitting one tonne of CO₂ (Nordhaus 1992; Stern 2006). A **carbon price** is the amount charged per tonne under a tax or an emissions trading system; under ETS2 it is the allowance price that fuel suppliers face. The **shadow price** for an emissions target is the additional cost of tightening that target by one tonne, and an appraisal can use a value derived from the cost of meeting a climate target, such as a target consistent with the goals of the [Paris Agreement](https://unfccc.int/sites/default/files/english_paris_agreement.pdf). Appraisal guidance specifies which value planners use to convert avoided emissions to euros.
+:::
 
 ```{raw} html
 <figure class="fig-wrap">
@@ -116,7 +152,9 @@ The [social cost of carbon](explain/social-cost-carbon.md){.explain} is an estim
 </figure>
 ```
 
+:::{dropdown} Finland’s unit values for CO₂
 In Finland, the 2018 unit value was €77 per tonne of CO₂, set equal to the value then used for the CO₂ component of the energy tax ([Metsäranta et al. 2020, table 28, printed p. 25](https://www.doria.fi/bitstream/handle/10024/179995/vj_2020-48_tie_ja_rautatieliikenteen_hankearvioinnin_yksikkoarvojen_web.pdf#page=32)), whereas the 2022 values follow the European Investment Bank's shadow cost of carbon, which reflects the cost of the cuts needed to meet the Paris targets ([Metsäranta et al. 2024, printed p. 13](https://www.doria.fi/bitstream/handle/10024/190638/vj_2024-81_978-952-405-232-0.pdf?sequence=5#page=13)).
+:::
 
 ::::{dropdown} How these tools developed, 1844–2028
 ```{raw} html
@@ -139,6 +177,8 @@ In Finland, the 2018 unit value was €77 per tonne of CO₂, set equal to the v
 The speed-limit appraisal uses the change in tonnes of CO₂ on the selected roads. The household calculation uses litres purchased and the increase in price per litre. Comparing ways to meet an emissions target uses the tonnes of CO₂ each option could avoid.
 
 Before tonnes of CO₂ can be valued, they have to be estimated. Finland’s inventory estimates fuel use and emissions for past years, and scenario models estimate how both could change under a proposed policy. Neither gives the fuel that a household buys, which the household example needs. Our [MAPICO](mapico.md) research estimates life-cycle CO₂ for trips between small areas, and it does not give household fuel purchases either.
+
+So the three tools share one requirement. Value, price and choice can only be worked out for the people affected when the tonnes are known by road, by household and by measure. The next pages follow that estimate: how Finland’s models produce the tonnes, and how MAPICO places them trip by trip.
 
 {.fine}
 Sources: Dupuit 1844; Pigou 1920; Coase 1960; Dales 1968; Nordhaus 1992; Goodwin et al. 2004; Stern 2006; Schroten et al. 2019; Nylund et al. 2015; Metsäranta et al. 2020, 2024; Halsnæs et al. 2001; Harju et al. 2022; Aittoniemi et al. 2023; Malin et al. 2023; ITF 2023; United Nations 2015; World Bank, Carbon Pricing Dashboard; European Commission 2026. 2.3 kg CO₂ per litre of petrol is a general figure from fuel chemistry. [References](references.md).
