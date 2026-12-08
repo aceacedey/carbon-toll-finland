@@ -15,7 +15,7 @@ A combustion engine can use more fuel while it warms up, and electric buses in T
 
 :::{grid-item-card} {octicon}`people;1.4em` Choice of mode
 :class-card: fact
-A modal share is the proportion of trips made by one mode. Our Otaniemi study used survey-based modal shares for a winter and a non-winter scenario (Tenkanen, Chau and Dey 2024).
+A modal share is the proportion of trips made by one mode. Our study of travel to the Otaniemi campus of Aalto University used survey-based modal shares for a winter and a non-winter scenario (Tenkanen, Chau and Dey 2024).
 :::
 
 :::{grid-item-card} {octicon}`graph;1.4em` Amount of road traffic
@@ -50,7 +50,7 @@ For electric cars, VTT and its partners in the RekkEVidde project ran tests in t
 
 ## The modes people choose and the amount of traffic
 
-To compare travel in winter and outside winter in our Otaniemi study, we combined Telia's estimates of trips to the campus with the modal shares from a campus survey. For the time before the pandemic, the estimated daily direct CO₂ emissions were about 25% higher in the winter scenario than in the non-winter scenario ([Tenkanen, Chau and Dey 2024, p. 2](https://doi.org/10.5194/agile-giss-5-45-2024)). This is a difference between two modelled scenarios, and the paper does not separate the contribution of the modal shares from that of the number of trips.
+In our Otaniemi study (Tenkanen, Chau and Dey 2024), we estimated the emissions of travel to the campus in two scenarios. We combined Telia's estimates of trips to the campus before the pandemic with the modal shares of a campus travel survey, once for winter and once for the rest of the year. The estimated daily direct CO₂ emissions were about 25% higher in the winter scenario than in the non-winter scenario ([Tenkanen, Chau and Dey 2024, p. 2](https://doi.org/10.5194/agile-giss-5-45-2024)). This is a difference between two modelled scenarios, and the paper does not separate the contribution of the modal shares from that of the number of trips.
 
 Road traffic itself also varies with the season. From 2006 to 2010, the SMEAR III station in Helsinki measured the net exchange of CO₂ between the surface and the air, which is called the CO₂ flux. When the wind blew from the sector with a major road, the flux was slightly lower in summer. The authors link this mainly to lighter traffic during the holidays and partly to vegetation, which takes up CO₂ in summer (Järvi et al. 2012, [p. 8482](https://acp.copernicus.org/articles/12/8475/2012/acp-12-8475-2012.pdf#page=8) and [p. 8487](https://acp.copernicus.org/articles/12/8475/2012/acp-12-8475-2012.pdf#page=13)). To estimate seasonal transport emissions, we would combine the distances travelled and the modes used in that season with the fuel or electricity per kilometre and the corresponding emission factors.
 
@@ -104,7 +104,7 @@ Speed limits are a second measure that depends on the season, because Finland lo
 
 ## What a seasonal estimate of trips would need
 
-Our published trip-level estimates do not vary by season. To estimate annual emissions, [GEMMAT](explain/gemmat.md){.explain} multiplies the emissions of an average weekday by 365. The calculation therefore applies the same daily estimate to weekends and to every season, which the paper names as a limitation ([Dey, Marín-Flores and Tenkanen 2026, p. 15](https://doi.org/10.1016/j.scs.2026.107226)).
+Our published trip-level estimates do not vary by season. They come from [GEMMAT](explain/gemmat.md){.explain}, the method of our MAPICO research, which estimates life-cycle CO₂ for trips between small areas from mobile-phone data, routing and emission factors. To estimate annual emissions, GEMMAT multiplies the emissions of an average weekday by 365. The calculation therefore applies the same daily estimate to weekends and to every season, which the paper names as a limitation ([Dey, Marín-Flores and Tenkanen 2026, p. 15](https://doi.org/10.1016/j.scs.2026.107226)).
 
 A seasonal extension could add the fuel of cold starts: the number of cold starts made by combustion vehicles, multiplied by the extra fuel per cold start at the temperature of the season. Two things stand between GEMMAT's trips and this number. First, GEMMAT counts the trips of people, whereas a start belongs to a vehicle, and several people can share one car. Second, an engine may still be warm from its previous drive, so the estimate would need the time since that drive, the parking conditions, the temperature and the vehicle technology. Before adding extra fuel for cold starts, we would also check whether the emission factors for vehicle use already allow for it. The extra fuel would then be assigned to the area where each trip starts, as GEMMAT assigns its emissions. This extension is a proposal and has not been tested.
 

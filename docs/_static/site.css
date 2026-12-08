@@ -162,3 +162,34 @@ svg.season-pair { height: 1.6em; width: auto; vertical-align: -0.42em; margin-ri
   .timeline table.docutils td:nth-child(1), .timeline table.docutils td:nth-child(2) { display: inline-block; font-weight: 700; }
   .timeline table.docutils td:nth-child(4) { font-size: .85em; }
 }
+/* Page 'How GEMMAT estimates emissions for a trip': workbook excerpt, jump links, two figure classes */
+.jump { display: flex; flex-wrap: wrap; gap: .5em; margin: .6em 0 1.2em; }
+.jump a { display: inline-block; padding: .35em .95em; border-radius: 999px; border: 1px solid var(--l-fact); background: var(--b-fact); color: var(--c-fact); font-weight: 600; text-decoration: none; }
+.jump a.ext { border-color: var(--l-res); background: var(--b-res); color: var(--c-res); }
+.jump a:hover, .jump a:focus-visible { text-decoration: underline; }
+.xl-wrap { overflow-x: auto; margin: .8em 0 1em; }
+table.xl { border-collapse: collapse; margin: 0; font-size: .95em; font-variant-numeric: tabular-nums; font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
+table.xl caption { caption-side: top; text-align: left; font-size: .85em; color: var(--color-foreground-muted); padding-bottom: .3em; }
+table.xl th, table.xl td { border: 1px solid var(--color-background-border); padding: .28em .75em; text-align: right; white-space: nowrap; }
+table.xl th { background: var(--color-background-secondary); color: var(--color-foreground-muted); font-weight: 600; text-align: center; }
+table.xl td.lab { text-align: left; }
+table.xl td.hl { background: #FFF2A8; color: #1b1b1b; font-weight: 700; box-shadow: inset 0 0 0 2px var(--site-orange); }
+.xl-fx { font-size: .88em; color: var(--color-foreground-secondary); margin: .45em 0 0; }
+.xl-fx span { display: inline-block; font-weight: 700; padding: 0 .45em; border: 1px solid var(--color-background-border); border-radius: 4px; margin-right: .3em; }
+svg.fig .bar-fact { fill: var(--c-fact); }
+svg.fig .hl { fill: none; stroke: var(--site-orange); stroke-width: 2.4; }
+svg.fig .hl-line { fill: none; stroke: var(--site-orange); stroke-width: 2; }
+svg.fig text.t-ink { fill: #1b1b1b; }
+svg.fig text.t-onfact { fill: #fff; }
+@media (prefers-color-scheme: dark) { body:not([data-theme="light"]) svg.fig text.t-onfact { fill: #0e1b2a; } }
+body[data-theme="dark"] svg.fig text.t-onfact { fill: #0e1b2a; }
+@media (max-width: 600px) { table.xl { font-size: .86em; } table.xl th, table.xl td { padding: .25em .42em; } }
+/* Emission-factor page, revision: coal symbol and cells, fraction line, operation lines */
+svg.fig .coal-ic .ink-l { stroke: var(--c-bad); } svg.fig .coal-ic .ink { fill: var(--c-bad); }
+svg.fig .frac { stroke: var(--color-foreground-primary); stroke-width: 1.5; }
+table.xl td.coal { background: var(--b-bad); color: var(--c-bad); font-weight: 700; }
+table.xl tr.gap th, table.xl tr.gap td { border-left-color: transparent; border-right-color: transparent; background: none; text-align: center; padding-top: 0; padding-bottom: 0; }
+p.op { font-weight: 700; border-left: 5px solid var(--l-fact); padding: .2em 0 .2em .7em; margin: .3em 0 1.1em; }
+@media (max-width: 600px) { #ef-workbook .sd-card-body, #ef-metro-numbers .sd-card-body, #ef-cars .sd-card-body { padding-left: .45em; padding-right: .45em; } #ef-workbook table.xl th, #ef-workbook table.xl td { padding: .22em .32em; } }
+/* Emission-factor page: on phones, figures inside its expandable blocks use the block's full width */
+@media (max-width: 600px) { #ef-workbook .fig-wrap, #ef-cars .fig-wrap { margin-left: -.45em; margin-right: -.45em; max-width: none; } }

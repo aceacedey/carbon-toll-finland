@@ -35,6 +35,7 @@ The models, datasets and terms used on this site, each with a short explanation.
 - [vehicle-km](vehicle-km.md){.explain} · [passenger-km](passenger-km.md){.explain} · [tonne-km](tonne-km.md){.explain} · [emission factor](emission-factor.md){.explain}
 - [energy and power: GWh and GW](energy-power.md){.explain} · [fuel reconciliation](fuel-reconciliation.md){.explain}
 - [cold start](cold-start.md){.explain}
+- [infrastructure emissions](infrastructure-emissions.md){.explain} · [operational services emissions](operational-services.md){.explain}
 - [WEM and WAM scenarios](wem-wam.md){.explain} · [300 random orders](random-orders.md){.explain} · [scenario, not prediction](scenario.md){.explain}
 
 ```{toctree}
@@ -75,4 +76,6 @@ wem-wam
 random-orders
 scenario
 cold-start
+infrastructure-emissions
+operational-services
 ```

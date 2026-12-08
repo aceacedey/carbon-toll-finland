@@ -28,7 +28,7 @@ open data and neighbourhood-level maps of estimated changes in emissions and tra
 | | | |
 |---|---|---|
 | [{octicon}`git-branch`]{.fact} | **Transport modelling** | PhD, University of Melbourne: traffic state estimation from crowd-sourced trajectory data; link-count and origin–destination flow estimation, validated against field and loop-detector data |
-| [{octicon}`location`]{.fact} | **Spatial emission estimation** | MAPICO at Aalto: trip-level CO2 from mobile-phone data; published method and open code |
+| [{octicon}`location`]{.fact} | **Spatial emission estimation** | MAPICO at Aalto: trip-level CO₂ from mobile-phone data; published method and open code |
 | [{octicon}`people`]{.fact} | **Partners** | Aalto GIST Lab; UCL Centre for Advanced Spatial Analysis (CASA); mobile-phone data from Locomizer and Telia |
 | [{octicon}`zap`]{.fact} | **Transport energy** | TCS Research: electric-vehicle charging and discharging schedules with building HVAC loads, using PyBaMM battery models |
 | [{octicon}`git-merge`]{.fact} | **Multimodal data** | with CSIRO: origin–destination datasets for Sydney's train and metro services and Queensland's bus, rail, tram and ferry services |

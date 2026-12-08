@@ -31,7 +31,7 @@ One row is **people travelling between two small areas**, not a vehicle, a road 
 :::{dropdown} More detail: routing, factors and comparison
 - Public transport: GTFS timetables and the OpenStreetMap network with the r5r routing engine, departures in a one-hour window from 07:30.
 - Car: the Digiroad network with empirical congestion, shortest-time paths with Dijkstra's algorithm (NetworkX).
-- Factors: life-cycle g CO₂/passenger-km from the International Transport Forum tool (2020); separate factors for bus, tram, metro, train and ferry, route-specific for buses; the factors of electric vehicles, trams, metro and trains use Finland's electricity mix (Dey, Marín-Flores and Tenkanen 2026, p. 9).
+- Factors: life-cycle g CO₂/passenger-km from the International Transport Forum tool (2020); separate factors for bus, tram, metro, train and ferry, route-specific for buses; the factors of electric vehicles, trams, metro and trains use Finland's electricity mix (Dey, Marín-Flores and Tenkanen 2026, p. 9). The calculation, with the workbook cells and one worked trip: [how GEMMAT estimates emissions for a trip](../mapico-emission-factors.md).
 
 [LIISA](liisa.md){.explain} uses road activity to estimate past emissions, and [ELIISA](eliisa.md){.explain} uses projected driving to estimate emissions under stated policies. GEMMAT estimates emissions for flows between areas and assigns them to the area where trips begin. An origin map represents the emissions associated with travel from an area. It does not show the physical location of each emission.
 :::

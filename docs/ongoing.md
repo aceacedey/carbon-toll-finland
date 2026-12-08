@@ -10,7 +10,7 @@ Two of the four questions are still open: who bears the cost of carbon pricing, 
 :class-card: research
 {octicon}`tools` **in preparation** · data paper
 
-- origin–destination travel and CO2 for **five Finnish city regions**
+- origin–destination travel and CO₂ for **five Finnish city regions**
 - by car, public transport and bike, on H3 hexagons
 - the data behind the public [Mobility Explorer](https://mapico-site.a3s.fi/index.html)
 
@@ -22,7 +22,7 @@ Would help answer question 1 for five city regions: CO₂ from car and public-tr
 :class-card: research
 {octicon}`tools` **in preparation** · first-author paper
 
-- **workplace-level** CO2 accounting
+- **workplace-level** CO₂ accounting
 - scenarios: car → public transport, car → bike
 - five city regions
 
@@ -56,7 +56,7 @@ The trial asks whether phone traces can distinguish which mode someone used for 
 
 - covered fossil CO₂ × ETS2 allowance price × assumed pass-through, per household
 - by neighbourhood and income group
-- unit values for time, health and CO2 per measure
+- unit values for time, health and CO₂ per measure
 
 {.fine}
 These estimates would help compare household fuel costs and the costs and benefits of measures across neighbourhoods.

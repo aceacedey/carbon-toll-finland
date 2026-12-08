@@ -16,6 +16,8 @@
 | Rail | LIIKE railway model | from 2020 (earlier years: VTT's RAILI) |
 | Domestic navigation | LIIKE navigation model | 2024 |
 
+**Output, for road:** yearly estimates of road emissions for the inventory. For the road years from 2017, Statistics Finland calculates them with [COPERT](copert.md){.explain} inside LIIKE: road CO₂ comes from fuel quantities with country-specific factors, and the fuel use that COPERT calculates is adjusted to the total fuel use in the energy statistics ([Statistics Finland 2026, printed p. 119](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=120)).
+
 **Road inputs:** driving by vehicle group from Statistics Finland's transport statistics, which rest on vehicle inspection mileage ([Traficom data](vehicle-data.md){.explain}) and [traffic counts](traffic-counts.md){.explain}. The 2017 start marks the recalculated series, not Finland's first use of COPERT.
 
 {.fine}

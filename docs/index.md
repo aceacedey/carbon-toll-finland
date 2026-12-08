@@ -19,7 +19,7 @@ Statistics Finland estimates past transport emissions for the national inventory
 
 VTT’s [ELIISA](explain/eliisa.md){.explain} estimates how the vehicle fleet, energy use and greenhouse gas emissions could change under specified policies. ELIISA itself has no price variable, so an economic model can supply annual estimates of how far vehicles would be driven at assumed prices, and ELIISA uses those distances to estimate fuel use and emissions (Markkanen et al. 2023, printed p. 13). For some national measures in the 2023 Helsinki-region study, VTT allocated effects using the region’s share of [vehicle-kilometres](explain/vehicle-km.md){.explain}. The authors suggest using more detailed regional transport data to improve these estimates (Aittoniemi et al. 2023, printed p. 23).
 
-The inventory helps Finland track progress towards its target of halving domestic transport emissions by 2030 from the 2005 level ([Ministry of Transport and Communications 2022](https://valtioneuvosto.fi/en/-/transport-emissions-can-be-halved-by-2030-through-national-and-eu-measures)). Transport emitted 9.6 million tonnes of CO₂-equivalent in 2024, 2% more than in 2023, whereas the preliminary estimate for 2025 shows a fall of 0.7 million tonnes ([Statistics Finland 2026, printed p. 105](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=106); [Statistics Finland, May 2026](https://stat.fi/en/publication/cmg0dqrnn5sz007t73i2bqrnl)).
+The inventory helps Finland track progress towards its target of halving domestic transport emissions by 2030 from the 2005 level ([Ministry of Transport and Communications 2022](https://valtioneuvosto.fi/en/-/transport-emissions-can-be-halved-by-2030-through-national-and-eu-measures)). Domestic transport emitted 9.6 million tonnes of CO₂-equivalent in 2024, 2% more than in 2023, whereas the preliminary estimate for 2025 shows a fall of 0.7 million tonnes ([Statistics Finland 2026, printed p. 105](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=106); [Statistics Finland, May 2026](https://stat.fi/en/publication/cmg0dqrnn5sz007t73i2bqrnl)).
 
 ```{raw} html
 <figure class="fig-wrap">
@@ -158,7 +158,7 @@ Published research on trip emissions and an explorer covering five Finnish city 
 :class-card: good
 :link: carbon_budget
 :link-type: doc
-7 kg CO2e per person per week, tested by travel mode
+7 kg CO₂e per person per week, tested by travel mode
 :::
 
 :::{grid-item-card} {octicon}`question;1.6em` What our results answer, and what is still open

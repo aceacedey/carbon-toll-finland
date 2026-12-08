@@ -43,6 +43,15 @@ We assign each trip’s emissions to its H3 grid cell of origin and compare annu
 :::
 ::::
 
+{.next}
+Step 4 with its numbers: [how GEMMAT estimates emissions for a trip](mapico-emission-factors.md), from Finland’s electricity mix to one journey on the map.
+
+```{toctree}
+:hidden:
+
+Emissions for one trip <mapico-emission-factors>
+```
+
 ## Results: two published papers and a preprint
 
 ::::{grid} 1 1 3 3
@@ -64,7 +73,7 @@ Dey, Marín-Flores, Tenkanen 2026, *Sustainable Cities and Society*
 {.bignum}
 −9%
 
-modelled cut in commuting CO2 when car commutes under 5 km are made by e-bike in non-winter months, relative to the non-winter reference
+9% lower modelled commuting emissions when non-winter car trips under 5 km were replaced by e-bike trips, relative to the non-winter reference
 
 {.fine}
 Tenkanen, Chau, Dey 2024, *AGILE GIScience Series*
@@ -158,4 +167,4 @@ The map shows estimated life-cycle CO₂ from trips that start in each neighbour
 ::::
 
 {.next}
-Next: [can everyday travel fit a 2030 carbon budget?](carbon_budget.md)
+Next: [how GEMMAT estimates emissions for a trip](mapico-emission-factors.md)

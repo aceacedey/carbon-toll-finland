@@ -1,7 +1,7 @@
 # Can everyday travel fit a 2030 carbon budget?
 
 {.msg}
-Could people make the trips they need each week within 7 kg CO₂e? In the preprint, we compare modelled weekly itineraries, inferred from a sample of phone records in four Finnish city regions, with this weekly benchmark, which is derived from one emissions pathway.
+Could people make the trips they need each week within 7 kg of **life-cycle** CO₂e? Life-cycle emissions include producing the vehicles and supplying their energy as well as driving, so an electric car is not counted as zero. In the preprint, we compare modelled weekly itineraries, inferred from a sample of phone records in four Finnish city regions, with this weekly benchmark, which is derived from one emissions pathway.
 
 ## How the budget test works
 
@@ -13,9 +13,9 @@ Could people make the trips they need each week within 7 kg CO₂e? In the prepr
 1.5 °C pathways for Finland: passenger transport emissions −72% to −85% by 2030, from pre-pandemic levels
 
 {.bignum}
-7 kg CO2e
+7 kg CO₂e
 
-The study uses a benchmark of 7 kg CO₂e per person per week, based on the 72% reduction pathway shown above. Carbon dioxide equivalent (CO₂e) expresses greenhouse gases in a common unit using their warming effects relative to CO₂ over a specified period.
+The study uses a benchmark of 7 kg CO₂e per person per week, based on the 72% reduction pathway shown above, and compares it with the modelled **life-cycle** emissions of a week of travel. Carbon dioxide equivalent (CO₂e) expresses greenhouse gases in a common unit using their warming effects relative to CO₂ over a specified period.
 :::
 
 :::{grid-item-card} ![](_static/icons/home_fact.svg){.ico} 2 · Needs
@@ -43,7 +43,7 @@ The study compares modelled weekly travel with the benchmark for each person and
 
 ## Results for Helsinki, Tampere, Turku and Oulu
 
-| Mode | Typical week for 9 visits | Within 7 kg |
+| Mode | Typical week for 9 visits (modelled life-cycle CO₂e) | Within 7 kg |
 |---|---|---|
 | ![](_static/icons/car_bad.svg){.ico} petrol or diesel car | about 20 kg (median) | **< 6%** |
 | ![](_static/icons/car_good.svg){.ico} electric car | median above 7 kg in three of the four regions (Turku slightly below) | **38%** · 62% still over |
