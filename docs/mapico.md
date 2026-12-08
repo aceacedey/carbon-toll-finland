@@ -44,7 +44,7 @@ We assign each trip’s emissions to its H3 grid cell of origin and compare annu
 ::::
 
 {.next}
-Step 4 with its numbers: [how GEMMAT estimates emissions for a trip](mapico-emission-factors.md), from Finland’s electricity mix to one journey on the map.
+The emissions of each leg depend on its distance and on the factor of the vehicle that serves it: [how GEMMAT estimates emissions for a trip](mapico-emission-factors.md).
 
 ```{toctree}
 :hidden:
@@ -132,7 +132,7 @@ The Explorer shows modelled travel time, distance and life-cycle CO₂ for car a
 - {octicon}`tag` no **costs** or **prices**: emissions only
 - {octicon}`sync` no **behavioural response**: shifts are scenarios, not predictions
 
-The map shows estimated life-cycle CO₂ from trips that start in each neighbourhood, whereas the [carbon-budget study](carbon_budget.md) uses emissions estimates to compare a person’s modelled weekly travel with an emissions benchmark.
+The map shows estimated life-cycle CO₂ from trips that start in each neighbourhood. The [carbon-budget study](carbon_budget.md) uses the same kind of estimate for a person’s week of travel.
 
 ## Credits for this research
 
@@ -165,6 +165,8 @@ The map shows estimated life-cycle CO₂ from trips that start in each neighbour
 ```
 :::
 ::::
+
+A neighbourhood total on the map is a sum over journeys, and each journey is a sum over its legs. So the total begins with an estimate for each leg: its distance multiplied by the emissions assigned to one passenger-kilometre in the vehicle used.
 
 {.next}
 Next: [how GEMMAT estimates emissions for a trip](mapico-emission-factors.md)

@@ -1,7 +1,7 @@
 # Can everyday travel fit a 2030 carbon budget?
 
 {.msg}
-Could people make the trips they need each week within 7 kg of **life-cycle** CO₂e? Life-cycle emissions include producing the vehicles and supplying their energy as well as driving, so an electric car is not counted as zero. In the preprint, we compare modelled weekly itineraries, inferred from a sample of phone records in four Finnish city regions, with this weekly benchmark, which is derived from one emissions pathway.
+A person’s weekly travel emissions depend on which journeys they make, how far they travel and which modes they use. The carbon-budget study adds the **life-cycle** emissions of those journeys over one week of modelled travel, expressed in carbon dioxide equivalent (CO₂e), and compares the total with a weekly budget per person of 7 kg CO₂e, which is derived from one emissions pathway to 2030. Life-cycle emissions include producing the vehicles and supplying their energy as well as driving, so an electric car is not counted as zero. In the preprint, the weekly itineraries are inferred from a sample of phone records in four Finnish city regions.
 
 ## How the budget test works
 
@@ -15,7 +15,7 @@ Could people make the trips they need each week within 7 kg of **life-cycle** CO
 {.bignum}
 7 kg CO₂e
 
-The study uses a benchmark of 7 kg CO₂e per person per week, based on the 72% reduction pathway shown above, and compares it with the modelled **life-cycle** emissions of a week of travel. Carbon dioxide equivalent (CO₂e) expresses greenhouse gases in a common unit using their warming effects relative to CO₂ over a specified period.
+The study uses a benchmark of 7 kg CO₂e per person per week, based on the pathway in which passenger-transport emissions fall 72% from pre-pandemic levels, and compares it with the modelled **life-cycle** emissions of a week of travel. Carbon dioxide equivalent (CO₂e) expresses greenhouse gases in a common unit using their warming effects relative to CO₂ over a specified period.
 :::
 
 :::{grid-item-card} ![](_static/icons/home_fact.svg){.ico} 2 · Needs
