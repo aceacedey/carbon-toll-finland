@@ -99,9 +99,10 @@ a.explain::after { content: "ⓘ"; font-size: 0.75em; margin-left: 0.15em; verti
 .sidebar-tree > ul > li.toctree-l1:nth-child(8) > a.reference,
 .sidebar-tree > ul > li.toctree-l1:nth-child(10) > a.reference,
 .sidebar-tree > ul > li.toctree-l1:nth-child(11) > a.reference,
-.sidebar-tree > ul > li.toctree-l1:nth-child(12) > a.reference { color: var(--c-res); border-left-color: var(--l-res); }
+.sidebar-tree > ul > li.toctree-l1:nth-child(12) > a.reference,
+.sidebar-tree > ul > li.toctree-l1:nth-child(13) > a.reference { color: var(--c-res); border-left-color: var(--l-res); }
 .sidebar-tree > ul > li.toctree-l1:nth-child(9) > a.reference { color: var(--c-good); border-left-color: var(--l-good); }
-.sidebar-tree > ul > li.toctree-l1:nth-child(13) { margin-top: .8rem; }
+.sidebar-tree > ul > li.toctree-l1:nth-child(14) { margin-top: .8rem; }
 
 /* Teaching figures in the explanations (inline SVG). Categories are named in words in
    each figure; colours follow the site key: red = emissions (harm), green = electric
@@ -193,3 +194,14 @@ p.op { font-weight: 700; border-left: 5px solid var(--l-fact); padding: .2em 0 .
 @media (max-width: 600px) { #ef-workbook .sd-card-body, #ef-metro-numbers .sd-card-body, #ef-cars .sd-card-body { padding-left: .45em; padding-right: .45em; } #ef-workbook table.xl th, #ef-workbook table.xl td { padding: .22em .32em; } }
 /* Emission-factor page: on phones, figures inside its expandable blocks use the block's full width */
 @media (max-width: 600px) { #ef-workbook .fig-wrap, #ef-cars .fig-wrap { margin-left: -.45em; margin-right: -.45em; max-width: none; } }
+
+/* A three-column table that stacks its cells on a phone: each row becomes a block, with the
+   first cell as its heading and a label in front of the third cell. Used on plan.md. */
+@media (max-width: 600px) {
+  table.stack-sm, table.stack-sm tbody, table.stack-sm tr, table.stack-sm td { display: block; width: auto; }
+  table.stack-sm thead { position: absolute; left: -9999px; }
+  table.stack-sm tr { border-bottom: 1px solid var(--color-background-border); padding: .6em 0; }
+  table.stack-sm td { border: 0; padding: .15em 0; text-align: left; }
+  table.stack-sm td:nth-child(3) { color: var(--c-res); }
+  table.stack-sm td:nth-child(3)::before { content: "For my plan: "; font-weight: 700; }
+}

@@ -64,4 +64,4 @@ These estimates would help compare household fuel costs and the costs and benefi
 ::::
 
 {.next}
-Next: [how I plan to compare transport policy costs and emissions by neighbourhood](goal.md).
+Next: [my plan so far: the travel CO₂ of new homes, valued and compared](plan.md).

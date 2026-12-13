@@ -175,6 +175,13 @@ Which questions our research answers and what we still need to estimate househol
 Our work on travel data, commuting alternatives and household costs.
 :::
 
+:::{grid-item-card} {octicon}`home;1.6em` My plan so far: the travel CO₂ of new homes, valued and compared
+:class-card: research
+:link: plan
+:link-type: doc
+The assessment of a new building counts its materials and energy, and leaves out the travel of its residents. I plan to estimate that travel CO₂ for a proposed site, value it and compare the measures that could cut it.
+:::
+
 :::{grid-item-card} {octicon}`goal;1.6em` Goal: emissions, costs and people in one picture
 :class-card: research
 :link: goal
@@ -237,6 +244,7 @@ MAPICO <mapico>
 The carbon budget <carbon_budget>
 Still open <unresolved>
 Ongoing and planned <ongoing>
+My plan so far <plan>
 Goal <goal>
 References <references>
 Explanations <explain/index>

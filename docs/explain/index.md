@@ -29,6 +29,11 @@ The models, datasets and terms used on this site, each with a short explanation.
 
 - [externality](externality.md){.explain} · [cost-benefit analysis](cost-benefit.md){.explain} · [consumer surplus](consumer-surplus.md){.explain}
 - [carbon pricing](carbon-pricing.md){.explain} · [ETS2](ets2.md){.explain} · [social cost of carbon](social-cost-carbon.md){.explain}
+- [personal carbon trading](personal-carbon-trading.md){.explain} · [offset permanence](offset-permanence.md){.explain}
+
+## Homes and travel
+
+- [location efficiency](location-efficiency.md){.explain} · [climate declaration of a building](climate-declaration.md){.explain}
 
 ## Terms
 
@@ -66,6 +71,10 @@ consumer-surplus
 carbon-pricing
 ets2
 social-cost-carbon
+personal-carbon-trading
+offset-permanence
+location-efficiency
+climate-declaration
 vehicle-km
 passenger-km
 tonne-km

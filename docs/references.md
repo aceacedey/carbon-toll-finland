@@ -88,6 +88,47 @@ Every paper and report cited on the pages of this site, grouped by **who made it
 - International Energy Agency. [CO2 tax on fossil fuels (Finland, 1990)](https://www.iea.org/policies/3934-co2-tax-on-fossil-fuels). Policies database.
 - Ministry of Economic Affairs and Employment (29 April 2022). [Jakeluvelvoitetta vuosina 2022 ja 2023 alentava lakiesitys lausunnolle](https://valtioneuvosto.fi/-/1410877/jakeluvelvoitetta-vuosina-2022-ja-2023-alentava-lakiesitys-lausunnolle) (in Finnish).
 
+## {octicon}`home` New homes and the travel of their residents
+
+Sources of [My plan so far](plan.md) and of its four explanations.
+
+**Phone-based footprints and privacy**
+
+- Mun, M., Reddy, S., Shilton, K., Yau, N., Burke, J., Estrin, D., Hansen, M., Howard, E., West, R., Boda, P. (2009). PEIR, the personal environmental impact report, as a platform for participatory sensing systems research. *MobiSys '09*, Kraków, pp. 55–68. [doi:10.1145/1555816.1555823](https://doi.org/10.1145/1555816.1555823)
+- Shankari, K., Yin, M., Shanmugam, S., Culler, D. E., Katz, R. H. (2014). E-Mission: automated transportation emission calculation using smart phones. Technical Report UCB/EECS-2014-140, University of California, Berkeley. [PDF](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2014/EECS-2014-140.pdf)
+- Brändle, N. (2021). Inferring Modal Split from Mobile Phones: Principles, Issues and Policy Recommendations. ITF Discussion Papers 2021/07, OECD Publishing, Paris. [PDF](https://www.itf-oecd.org/sites/default/files/docs/inferring-modal-split-mobile-phones.pdf)
+- de Montjoye, Y.-A., Hidalgo, C. A., Verleysen, M., Blondel, V. D. (2013). Unique in the Crowd: the privacy bounds of human mobility. *Scientific Reports* 3, 1376. [doi:10.1038/srep01376](https://doi.org/10.1038/srep01376)
+
+**Trees, offsets and personal carbon trading**
+
+- UNFCCC. [Alipay Ant Forest: Using Digital Technologies to Scale up Climate Action | China](https://unfccc.int/node/199777). Web page.
+- Hu, J., Wei, S.-J., Xing, J., Zou, E. (2025). Mobilizing Green Support through Digital Technology. NBER Working Paper 34074. [NBER](https://www.nber.org/papers/w34074) (abstract read in the [RePEc record](https://ideas.repec.org/p/nbr/nberwo/34074.html))
+- Fawcett, T. (2010). Personal carbon trading: a policy ahead of its time? *Energy Policy* 38, 6868–6876. [doi:10.1016/j.enpol.2010.07.001](https://doi.org/10.1016/j.enpol.2010.07.001)
+- Parag, Y., Fawcett, T. (2014). Personal carbon trading: a review of research evidence and real-world experience of a radical idea. *Energy and Emission Control Technologies* 2, 23–32. [doi:10.2147/EECT.S56173](https://doi.org/10.2147/EECT.S56173)
+- Groom, B., Venmans, F. (2023). The social value of offsets. *Nature*. [doi:10.1038/s41586-023-06153-x](https://doi.org/10.1038/s41586-023-06153-x) (read through the [summary of the Grantham Research Institute, LSE](https://www.lse.ac.uk/granthaminstitute/publication/the-social-value-of-offsets/))
+- Balmford, A., Keshav, S., Venmans, F. et al. (2023). Realizing the social value of impermanent carbon credits. *Nature Climate Change* 13, 1172–1178. [doi:10.1038/s41558-023-01815-0](https://doi.org/10.1038/s41558-023-01815-0)
+- Austin, K. G., Baker, J. S., Sohngen, B. L. et al. (2020). The economic costs of planting, preserving, and managing the world's forests to mitigate climate change. *Nature Communications* 11, 5946. [doi:10.1038/s41467-020-19578-z](https://doi.org/10.1038/s41467-020-19578-z)
+- McLaren, D. P., Tyfield, D. P., Willis, R., Szerszynski, B., Markusson, N. O. (2019). Beyond "net-zero": a case for separate targets for emissions reduction and negative emissions. *Frontiers in Climate* 1, 4. [doi:10.3389/fclim.2019.00004](https://doi.org/10.3389/fclim.2019.00004)
+- Regulation (EU) 2024/3012 of 27 November 2024 establishing a Union certification framework for permanent carbon removals, carbon farming and carbon storage in products. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/3012/oj)
+
+**Housing location and transport**
+
+- Center for Transit-Oriented Development and Center for Neighborhood Technology (2006). The Affordability Index: A New Tool for Measuring the True Affordability of a Housing Choice. Brookings Institution, Metropolitan Policy Program, Market Innovation Brief. [PDF](https://www.brookings.edu/wp-content/uploads/2016/06/20060127_affindex.pdf)
+- Center for Neighborhood Technology. [H+T Affordability Index: FAQ](https://htaindex.cnt.org/faq/) (checked 13 December 2026).
+- Kirschen, M. (2016). Housing Plus Transportation Affordability Indices: Uses, Opportunities, and Challenges. International Transport Forum Discussion Papers 2016/14, OECD Publishing, Paris. [doi:10.1787/a1fc9b79-en](https://doi.org/10.1787/a1fc9b79-en)
+- Heinonen, J., Jalas, M., Juntunen, J. K., Ala-Mantila, S., Junnila, S. (2013). Situated lifestyles: II. The impacts of urban density, housing type and motorization on the greenhouse gas emissions of the middle-income consumers in Finland. *Environmental Research Letters* 8(3), 035050. [doi:10.1088/1748-9326/8/3/035050](https://doi.org/10.1088/1748-9326/8/3/035050)
+- Ottelin, J., Heinonen, J., Junnila, S. (2015). New energy efficient housing has reduced carbon footprints in outer but not in inner urban areas. *Environmental Science & Technology* 49(16), 9574–9583. [doi:10.1021/acs.est.5b02140](https://doi.org/10.1021/acs.est.5b02140) · [Publisher's PDF, Aalto University](https://acris.aalto.fi/ws/portalfiles/portal/61826622/ELEC_Ottelin_etal_New_Energy_EnvSciTech_finalpublishedversion.pdf)
+
+**Rules for the life-cycle emissions of buildings**
+
+- Construction Act (*rakentamislaki*) 751/2023, sections 2, 38 and 38a. Unofficial English translation, Ministry of the Environment. [PDF, Finlex](https://www.finlex.fi/api/media/statute-foreign-language-translation/1152522/mainPdf/main.pdf)
+- Decree of the Ministry of the Environment on the climate declaration of a building and the list of construction products (*Ympäristöministeriön asetus rakennuksen ilmastoselvityksestä ja rakennustuoteluettelosta*) 1027/2024, issued 23 December 2024, in force from 1 January 2026. [PDF, Finlex](https://www.finlex.fi/api/media/statute/418/mainPdf/main.pdf) (in Finnish)
+- TRIS notification 2025/0506/FI (8 September 2025). Draft Government Decree on carbon footprint limit values for new buildings. [European Commission, Technical Regulation Information System](https://technical-regulation-information-system.ec.europa.eu/en/notification/27245)
+- International Energy Agency. [Construction Act and Low-Carbon Building Requirements (751/2023)](https://www.iea.org/policies/31117-construction-act-and-low-carbon-building-requirements-7512023). Policies database.
+- Directive (EU) 2024/1275 of 24 April 2024 on the energy performance of buildings (recast), Articles 2 and 7 and Annex III. [EUR-Lex](https://eur-lex.europa.eu/eli/dir/2024/1275/oj)
+- European Commission (16 December 2025). Annex to the Commission Delegated Regulation amending Annex III to Directive (EU) 2024/1275 as regards the Union framework for the national calculation of life-cycle global warming potential. C(2025) 8723 final, as sent to the Council (document 16953/25 ADD 1). [PDF](https://data.consilium.europa.eu/doc/document/ST-16953-2025-ADD-1/en/pdf)
+- Dodd, N., Donatello, S., Cordella, M. (2020). Level(s) indicator 1.2: Life cycle Global Warming Potential (GWP). User manual: overview, instructions and guidance, publication version 1.0. European Commission, Joint Research Centre. [PDF](https://susproc.jrc.ec.europa.eu/product-bureau/sites/default/files/2020-10/20201013%20New%20Level(s)%20documentation_Indicator%201.2_Publication%20v1.0.pdf)
+
 ## {octicon}`book` Economics
 
 - Dupuit, J. (1844). De la mesure de l'utilité des travaux publics. *Annales des ponts et chaussées*. [English translation, PDF](https://competitionandappropriation.econ.ucla.edu/wp-content/uploads/sites/95/2016/08/On-the-Measurement-of-the-Utility-of-Public-Works-p.-255-283.pdf)
