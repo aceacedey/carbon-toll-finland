@@ -126,8 +126,48 @@ Sources of [My plan so far](plan.md) and of its four explanations.
 - TRIS notification 2025/0506/FI (8 September 2025). Draft Government Decree on carbon footprint limit values for new buildings. [European Commission, Technical Regulation Information System](https://technical-regulation-information-system.ec.europa.eu/en/notification/27245)
 - International Energy Agency. [Construction Act and Low-Carbon Building Requirements (751/2023)](https://www.iea.org/policies/31117-construction-act-and-low-carbon-building-requirements-7512023). Policies database.
 - Directive (EU) 2024/1275 of 24 April 2024 on the energy performance of buildings (recast), Articles 2 and 7 and Annex III. [EUR-Lex](https://eur-lex.europa.eu/eli/dir/2024/1275/oj)
-- European Commission (16 December 2025). Annex to the Commission Delegated Regulation amending Annex III to Directive (EU) 2024/1275 as regards the Union framework for the national calculation of life-cycle global warming potential. C(2025) 8723 final, as sent to the Council (document 16953/25 ADD 1). [PDF](https://data.consilium.europa.eu/doc/document/ST-16953-2025-ADD-1/en/pdf)
+- European Commission (2025). Commission Delegated Regulation (EU) 2026/52 of 16 December 2025 amending Annex III to Directive (EU) 2024/1275 as regards the Union framework for the national calculation of life-cycle global warming potential. *Official Journal of the EU*, 2026; annex, table 2 (B8.1), p. 8. [EUR-Lex PDF](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026R0052#page=8)
 - Dodd, N., Donatello, S., Cordella, M. (2020). Level(s) indicator 1.2: Life cycle Global Warming Potential (GWP). User manual: overview, instructions and guidance, publication version 1.0. European Commission, Joint Research Centre. [PDF](https://susproc.jrc.ec.europa.eu/product-bureau/sites/default/files/2020-10/20201013%20New%20Level(s)%20documentation_Indicator%201.2_Publication%20v1.0.pdf)
+
+## {octicon}`history` Transport pricing and land values
+
+- Walters, A. A. (1961). The theory and measurement of private and social cost of highway congestion. *Econometrica* 29(4), 676–699. [doi:10.2307/1911814](https://doi.org/10.2307/1911814)
+- Vickrey, W. S. (1963). Pricing in urban and suburban transport. *American Economic Review* 53(2), 452–465. [JSTOR](https://www.jstor.org/stable/1823886)
+- Ministry of Transport (1964). *Road Pricing: The Economic and Technical Possibilities* (Smeed Report). HMSO, London. [PDF, TRL](https://www.trl.co.uk/uploads/trl/documents/MISC17.pdf)
+- Alonso, W. (1964). *Location and Land Use: Toward a General Theory of Land Rent*. Harvard University Press. [doi:10.4159/harvard.9780674730854](https://doi.org/10.4159/harvard.9780674730854)
+- Coulson, N. E., Engle, R. F. (1987). Transportation costs and the rent gradient. *Journal of Urban Economics* 21(3), 287–297. [doi:10.1016/0094-1190(87)90003-9](https://doi.org/10.1016/0094-1190%2887%2990003-9)
+- Holtzclaw, J., Clear, R., Dittmar, H., Goldstein, D., Haas, P. (2002). Location efficiency: neighborhood and socio-economic characteristics determine auto ownership and use — studies in Chicago, Los Angeles and San Francisco. *Transportation Planning and Technology* 25(1), 1–27. [doi:10.1080/03081060290032033](https://doi.org/10.1080/03081060290032033)
+- Parry, I. W. H., Small, K. A. (2005). Does Britain or the United States have the right gasoline tax? *American Economic Review* 95(4), 1276–1289. [doi:10.1257/0002828054825510](https://doi.org/10.1257/0002828054825510)
+- Eliasson, J., Hultkrantz, L., Nerhagen, L., Smidfelt Rosqvist, L. (2009). The Stockholm congestion-charging trial 2006: overview of effects. *Transportation Research Part A* 43(3), 240–250. [doi:10.1016/j.tra.2008.09.007](https://doi.org/10.1016/j.tra.2008.09.007)
+- Eliasson, J. (2009). A cost–benefit analysis of the Stockholm congestion charging system. *Transportation Research Part A* 43(4), 468–480. [doi:10.1016/j.tra.2008.11.014](https://doi.org/10.1016/j.tra.2008.11.014)
+- Ewing, R., Cervero, R. (2010). Travel and the built environment: a meta-analysis. *Journal of the American Planning Association* 76(3), 265–294. [doi:10.1080/01944361003766766](https://doi.org/10.1080/01944361003766766)
+- Börjesson, M., Eliasson, J., Hugosson, M. B., Brundell-Freij, K. (2012). The Stockholm congestion charges – 5 years on. Effects, acceptability and lessons learnt. *Transport Policy* 20, 1–12. [doi:10.1016/j.tranpol.2011.11.001](https://doi.org/10.1016/j.tranpol.2011.11.001)
+- Molloy, R., Shan, H. (2013). The effect of gasoline prices on household location. *Review of Economics and Statistics* 95(4), 1212–1221. [doi:10.1162/REST_a_00331](https://doi.org/10.1162/REST_a_00331)
+- Agarwal, S., Koo, K. M., Sing, T. F. (2015). Impact of electronic road pricing on real estate prices in Singapore. *Journal of Urban Economics* 90, 50–59. [doi:10.1016/j.jue.2015.09.004](https://doi.org/10.1016/j.jue.2015.09.004)
+- Börjesson, M., Kristoffersson, I. (2018). The Swedish congestion charges: ten years on. *Transportation Research Part A* 107, 35–51. [doi:10.1016/j.tra.2017.11.001](https://doi.org/10.1016/j.tra.2017.11.001)
+- Harjunen, O. (2018). Metro investment and the housing market anticipation effect. City of Helsinki, Urban Research and Statistics, Working Papers 2018:2. [PDF](https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/18_01_25_tyopapereita_02_Harjunen.pdf)
+- Klenert, D., Mattauch, L., Combet, E., Edenhofer, O., Hepburn, C., Rafaty, R., Stern, N. (2018). Making carbon pricing work for citizens. *Nature Climate Change* 8(8), 669–677. [doi:10.1038/s41558-018-0201-2](https://doi.org/10.1038/s41558-018-0201-2)
+- Andersson, J. J. (2019). Carbon taxes and CO₂ emissions: Sweden as a case study. *American Economic Journal: Economic Policy* 11(4), 1–30. [doi:10.1257/pol.20170144](https://doi.org/10.1257/pol.20170144)
+- Yu, Y. (2024). Carbon taxes and CO₂ emissions: a replication of Andersson (American Economic Journal: Economic Policy, 2019). *Economics* 18(1), article 20220109. [doi:10.1515/econ-2022-0109](https://doi.org/10.1515/econ-2022-0109)
+- Telia (2021). Telia lanserar tjänst för kartläggning av koldioxidutsläpp från persontransporter (press release on Travel Emission Insights). [Telia](https://press.telia.se/pressreleases/telia-lanserar-tjaenst-foer-kartlaeggning-av-koldioxidutslaepp-fraan-persontransporter-3143317)
+
+## {octicon}`law` Transport taxes in Finland and Sweden
+
+- Ministry of Transport and Communications (2013). Working group chaired by Mr Jorma Ollila: towards kilometre-based taxation. Press release, 16 December 2013. [valtioneuvosto.fi](https://valtioneuvosto.fi/en/-/working-group-chaired-by-mr-jorma-ollila-towards-kilometre-based-taxation)
+- Government proposal HE 107/2024 vp (vehicle tax). [Finlex PDF](https://www.finlex.fi/api/media/government-proposal/690588/mainPdf/main.pdf?timestamp=2024-09-22T21%3A00%3A00.000Z)
+- Act 1052/2025 (liquid fuel excise, tax tables). [Finlex PDF](https://www.finlex.fi/api/media/statute/893581/mainPdf/main.pdf?timestamp=2025-12-02T08%3A13%3A03.151Z)
+- Ministry of Transport and Communications, Ministry of Finance (2026). *Liikenteen verotuksen ja rahoituksen uudistaminen: nykytilakuvaus ja analyysi* (reform of transport taxation and financing: current situation and analysis). Phase 1 official report, 25 March 2026. [PDF](https://api.hankeikkuna.fi/asiakirjat/b6137e95-97e7-490b-8524-e12a776e8120/d48eb0c8-2e75-497b-9243-70b5c4323c5d/KIRJE_20260327064430.PDF)
+- Finnish Tax Administration: [car tax statistics, description](https://www.vero.fi/en/About-us/statistics/content-description-of-the-statistics-database/description-of-the-car-tax-statistics-instructions-for-reading/) · [commuting expenses](https://www.vero.fi/en/individuals/deductions/travel-expenses/commuting-expenses/)
+- Traficom: [vehicle tax amount](https://www.traficom.fi/en/drivers-and-vehicles/vehicle-taxation/vehicle-tax-amount)
+- Government of Finland (2025). Valtioneuvoston kirjelmä eduskunnalle, U 35/2025 vp, 21 August 2025 (Eurovignette rules; no road-use charge in operation), printed p. 5. [Parliament PDF](https://api.eduskunta.fi/documents/fi/E203E8EA-CA36-4F12-9CFF-F60AB201F8E3.pdf#page=5)
+- Act 446/2007 on promoting the use of biofuels in transport, original section 5. [Finlex](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2007/446); as amended by Act 1134/2022, section 5. [Finlex](https://www.finlex.fi/fi/lainsaadanto/2007/446/muutoshistoria/20221134)
+- Act 841/2024 amending the distribution obligation, section 5, printed p. 2. [Finlex PDF](https://www.finlex.fi/api/media/statute/690339/mainPdf/main.pdf?timestamp=2024-12-18T22%3A00%3A00.000Z#page=2)
+- Government Offices of Sweden. [Sweden's carbon tax](https://www.government.se/government-policy/taxes-and-tariffs/swedens-carbon-tax/)
+- Transportstyrelsen (2018). [Utsläpp av koldioxid styr bonus och skatt för nya bilar](https://www.transportstyrelsen.se/globalassets/global/vag/fordon/utslapp-av-koldioxid-styr-bonus-och-skatt-for-nya-bilar.pdf) (bonus–malus from 1 July 2018)
+- Transportstyrelsen (2014). [Årsredovisning 2013](https://www.transportstyrelsen.se/globalassets/global/om-oss/finansiering/transportstyrelsens-arsredovisning-2013.pdf) (congestion tax in Gothenburg from 1 January 2013, p. 40)
+- Government of Sweden (2022). [Klimatbonusen upphör den 8 november](https://regeringen.se/pressmeddelanden/2022/11/klimatbonusen-upphor-den-8-november/)
+- Government bill 2023/24:28. [Sänkning av reduktionsplikten för bensin och diesel](https://data.riksdagen.se/dokument/HB0328.html)
+- Swedish Energy Agency. [Reduktionsplikt](https://www.energimyndigheten.se/klimat/transporter/reduktionsplikt/)
 
 ## {octicon}`book` Economics
 

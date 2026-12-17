@@ -4,31 +4,12 @@
 {.msg}
 For each proposed housing development, I plan to estimate **the travel CO₂ its residents are likely to cause**, to value it with **Finland's official unit values**, and to compare it with **the measures that could cut it**. The estimate would be made at planning stage, from mobile-phone data aggregated by area.
 
+The [comparison of Finland and Sweden](pricing/finland-sweden.md) ends with a gap that both countries share: neither a tax on fuel nor a congestion charge values the travel that the location of a home brings with it. This page sets out how I plan to estimate and value that travel.
+
 (why-a-new-home-is-also-a-travel-decision)=
 ## Why the site of a new home matters for travel emissions
 
-A housing development is a group of new homes planned on one site. Once the homes are built, their residents start their everyday trips from that site, so the choice of site also affects how far they travel and by which mode. Finland now assesses the emissions of a new building before it is used, whereas the travel of its residents is outside that assessment. I therefore want to estimate the **expected travel CO₂** of a site: the CO₂ that the everyday trips of its future residents would produce in a year, estimated before the homes are built.
-
-::::{grid} 1 1 3 3
-:gutter: 3
-
-:::{grid-item-card} ![](_static/icons/home_bad.svg){.ico} Travel differs by location
-:class-card: bad
-In the United States, transport takes less than 10% of an average household's spending in transit-rich areas and nearly 25% in many other areas ([Center for Transit-Oriented Development and CNT 2006, p. 2](https://www.brookings.edu/wp-content/uploads/2016/06/20060127_affindex.pdf)). The same report calls a neighbourhood [location efficient](explain/location-efficiency.md){.explain} when it offers convenient access to shops, services and jobs and low-cost alternatives to the car.
-
-In the Helsinki Metropolitan Area, our estimates of CO₂ from car and public-transport trips are highest 10–20 km from the centre ([Dey, Marín-Flores and Tenkanen 2026](https://doi.org/10.1016/j.scs.2026.107226)).
-:::
-
-:::{grid-item-card} ![](_static/icons/building_fact.svg){.ico} Finland's climate declaration counts the building
-:class-card: fact
-Since 2026, a [climate declaration](explain/climate-declaration.md){.explain} reports the carbon footprint of a new building: its construction products, the construction work, the energy it uses over 50 years and its demolition. The assessment leaves out the traffic related to the use of the building ([Decree 1027/2024, sections 4, 6 and 11](https://www.finlex.fi/api/media/statute/418/mainPdf/main.pdf)).
-:::
-
-:::{grid-item-card} ![](_static/icons/co2_fact.svg){.ico} EU rules make the residents' travel optional
-:class-card: fact
-The life-cycle global warming potential of a new building, its greenhouse gas emissions over the whole life cycle, must be calculated and shown in the energy performance certificate: from 2028 for new buildings larger than 1,000 m² and from 2030 for all new buildings ([Directive (EU) 2024/1275, Article 7(2)](https://eur-lex.europa.eu/eli/dir/2024/1275/oj)). The calculation framework lists the "transport of persons to and from the building" in an optional stage, which Member States may leave out ([Commission Delegated Regulation C(2025) 8723, annex, section 5 and table 2](https://data.consilium.europa.eu/doc/document/ST-16953-2025-ADD-1/en/pdf)).
-:::
-::::
+A housing development is a group of new homes planned on one site. Once the homes are built, their residents start their everyday trips from that site, so the choice of site also affects how far they travel and by which mode. For new buildings covered by Finland's Construction Act, a climate declaration reports the carbon footprint of the building and its site, and its boundary leaves out traffic related to the use of the building. I therefore want to estimate the **expected travel CO₂** of a site: the CO₂ that the everyday trips of its future residents would produce in a year, estimated before the homes are built.
 
 ```{raw} html
 <figure class="fig-wrap">
@@ -37,43 +18,16 @@ The life-cycle global warming potential of a new building, its greenhouse gas em
 </figure>
 ```
 
-So the emissions of the building are assessed before it is used, whereas the emissions of its residents' travel appear only afterwards, in estimates of past transport emissions. In the sources I checked, I have not found a Finnish rule or study that estimates the expected travel CO₂ of a proposed housing development and values it at planning stage.
-
-(what-already-exists)=
-## What already exists, part by part
-
-Most parts of the idea have been built or studied before. The table takes the parts one at a time, each with its source and with what it means for the plan.
-
-:::{table}
-:class: stack-sm
-
-| Part of the idea | What exists | What it means for my plan |
-|---|---|---|
-| **A phone that detects the travel mode and reports a personal footprint** | PEIR classified the GPS traces of phones into staying, walking and driving, and reported a transport CO₂ estimate to each user ([Mun et al. 2009, pp. 56–59](https://doi.org/10.1145/1555816.1555823)). E-Mission distinguishes car, bus, train and air travel and gives users their transport carbon footprint ([Shankari et al. 2014, p. 2](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2014/EECS-2014-140.pdf)). A review for the International Transport Forum notes that the accuracy reported for such methods is often lower on independent test data ([Brändle 2021, pp. 12–14](https://www.itf-oecd.org/sites/default/files/docs/inferring-modal-split-mobile-phones.pdf)). | Such an app would not be new, and detecting the mode remains error-prone. |
-| **Privacy of individual location traces** | In 15 months of mobile-phone data for 1.5 million people, four points in space and time were enough to identify 95% of the individuals uniquely ([de Montjoye et al. 2013](https://doi.org/10.1038/srep01376)). | I use flows between areas, which the data providers have already aggregated, and no individual tracks. |
-| **Turning low-carbon behaviour into trees** | Since 2016, Ant Forest in the Alipay app has rewarded low-carbon actions, such as walking to work instead of driving, with points that grow a virtual tree, which Alipay matches by planting a real tree or protecting a conservation area ([UNFCCC](https://unfccc.int/node/199777); [Hu et al. 2025](https://www.nber.org/papers/w34074)). | Ant Forest rewards a choice, whereas my first version charged for emissions. |
-| **Charging each person for their own CO₂** | In [personal carbon trading](explain/personal-carbon-trading.md){.explain}, each adult would hold a tradable allowance for the carbon from household energy and personal transport ([Fawcett 2010, p. 6869](https://doi.org/10.1016/j.enpol.2010.07.001)). The UK government's review of 2008 called it "an idea currently ahead of its time", with public acceptability and cost as the main concerns (Fawcett 2010, p. 6868). A later review states that its feasibility and effectiveness have not been demonstrated or tested ([Parag and Fawcett 2014](https://doi.org/10.2147/EECT.S56173)). | I do not charge individuals. The plan values the tonnes of a whole development in an appraisal. |
-| **Pricing a tonne of CO₂ by the cost of planting trees** | A forest stores carbon for a limited time, which the literature discusses as [offset permanence](explain/offset-permanence.md){.explain}. One estimate is that 2 to 3 tonnes must be stored in a forest to compensate for 1 tonne of fossil emissions, if the project "stops being additional" after 50 years ([Groom and Venmans 2023](https://www.lse.ac.uk/granthaminstitute/publication/the-social-value-of-offsets/)). The cost varies widely with the amount: global estimates of what forests could deliver run from 0.6 to 6.0 billion tonnes of CO₂ a year by 2055, at costs of 2 to 393 billion US dollars a year ([Austin et al. 2020](https://doi.org/10.1038/s41467-020-19578-z)). Attention to removals can also delay emission cuts, which McLaren et al. call mitigation deterrence ([McLaren et al. 2019](https://doi.org/10.3389/fclim.2019.00004)). | The cost of planting a tree is not the price of a tonne. I use the official unit values, and trees at most to show the size of a number. |
-| **EU certification of removals by forests** | Under the EU certification framework, units from carbon farming certify temporary removals. They expire at the end of the monitoring period unless continued monitoring proves long-term storage, and the carbon is then considered released ([Regulation (EU) 2024/3012, Articles 2(22), 6(5) and 12(5)](https://eur-lex.europa.eu/eli/reg/2024/3012/oj)). The recitals name afforestation among the practices (recital 25). | EU law also treats a planted forest as temporary storage. |
-| **Housing location and the cost of transport** | The Housing + Transportation Affordability Index adds the transport cost of a location to its housing cost, for neighbourhoods in the United States, and models the distance driven per household to estimate greenhouse gas emissions ([CNT, H+T Index FAQ](https://htaindex.cnt.org/faq/)). An International Transport Forum paper applies a modified index to the Mexico City metropolitan area ([Kirschen 2016](https://doi.org/10.1787/a1fc9b79-en)). | Counting travel together with housing is established for household costs. My plan does it for CO₂ in Finland, valued with appraisal values, for a site that is not yet built. |
-| **The residents' travel in the life-cycle assessment of a building** | The EU framework names the transport of persons to and from the building as part B8.1 of an optional stage (Commission Delegated Regulation C(2025) 8723, annex, table 2). The Level(s) manual, to which Annex III of the Directive refers, lists the use stage up to water use in its scope tables and does not list users' activities there ([Dodd, Donatello and Cordella 2020, pp. 9 and 22](https://susproc.jrc.ec.europa.eu/product-bureau/sites/default/files/2020-10/20201013%20New%20Level(s)%20documentation_Indicator%201.2_Publication%20v1.0.pdf)). | The life-cycle method has a place for this quantity, but no obligation to fill it. |
-| **Finland's rules for new buildings** | The climate declaration covers the building and its site, and its assessment excludes the traffic related to the use of the building (Decree 1027/2024, section 11). The limit value for the carbon footprint is based on the energy and materials that the building consumes over its life cycle ([Construction Act 751/2023, section 38a](https://www.finlex.fi/api/media/statute-foreign-language-translation/1152522/mainPdf/main.pdf)). | My estimate would stand beside the climate declaration, and it is not part of it. |
-| **Where people live and their carbon footprints in Finland** | Among Finnish middle-income households, differences in private driving explain the differences in emissions between area types, yet at equal income the total footprints "vary surprisingly little" ([Heinonen et al. 2013](https://doi.org/10.1088/1748-9326/8/3/035050)). New housing lowered emissions from housing energy in all areas, but in inner urban areas higher consumption reversed the gain ([Ottelin, Heinonen and Junnila 2015, p. 9574](https://doi.org/10.1021/acs.est.5b02140)). | Travel is one part of a resident's footprint. The plan covers travel CO₂ and makes no claim about the total footprint. |
-:::
-
-(my-first-version-and-why-i-changed-it)=
-## My first version, and why I changed it
-
-:::{dropdown} The first version, 13 December 2026, and the three problems with it
-My first version was an app. A phone would detect each person's travel mode without storing their tracks and add up their travel CO₂ with the emission factors of our MAPICO work. The CO₂ would then be converted into the number of trees needed to absorb it, and the cost of planting those trees would be charged and spent on reforestation. I also noted that a new residential building brings the future travel of its residents with it, and that this travel is not counted when the building is assessed.
-
-Three problems made me change it. First, a record of where one person travels can identify that person even without a name: four points in space and time identified 95% of 1.5 million people ([de Montjoye et al. 2013](https://doi.org/10.1038/srep01376)). Second, a planted forest stores carbon for a limited time, so the cost of planting it is not the cost of removing a tonne for good; EU certification lets such units expire ([Regulation (EU) 2024/3012, Article 12(5)](https://eur-lex.europa.eu/eli/reg/2024/3012/oj)), and one estimate requires 2 to 3 tonnes stored for each tonne emitted ([Groom and Venmans 2023](https://www.lse.ac.uk/granthaminstitute/publication/the-social-value-of-offsets/)). Third, charging each person for their own CO₂ was reviewed by the UK government in 2008, which called it "an idea currently ahead of its time" and named public acceptability and cost as its main concerns ([Fawcett 2010, p. 6868](https://doi.org/10.1016/j.enpol.2010.07.001)).
-
-I kept the part that I had not found elsewhere, the travel of a new building's residents, and changed the other three: data aggregated by area instead of individual tracking, official unit values instead of tree costs, and measures near the site instead of planting elsewhere.
-:::
+The declaration therefore covers the building, whereas the travel of its future residents is not part of it. I plan to estimate that travel for proposed housing sites before a site is chosen. In the sources I checked, I have not found a Finnish rule or study that estimates the expected travel CO₂ of a proposed housing development and values it at planning stage.
 
 (the-plan)=
 ## The plan in three steps
+
+Suppose the station site has shorter trips and a larger share by public transport or cycling, whereas trips from the edge site are longer and mostly by car. The drawing follows that assumption through the three steps below.
+
+```{raw} html
+:file: _static/pricing/fig_two_sites.html
+```
 
 ::::{grid} 1 1 3 3
 :gutter: 3
@@ -110,46 +64,6 @@ The same homes would bring 400 tonnes of travel CO₂ a year at site A and 1,200
 
 The unit value is a value used in an appraisal, and no resident pays it. What residents could pay from 2028 is the effect of ETS2 on the fuel price. Suppose a household at site B buys 1,000 litres of petrol a year. With the increase of 10.35 cents per litre from the [household example](#what-does-a-carbon-price-change-for-a-household-carbon-pricing), which assumes an allowance price of €45 per tonne and full pass-through, this household would pay 1,000 × €0.1035 ≈ €104 more a year before VAT.
 
-(what-each-step-needs)=
-## What each step needs
-
-::::{grid} 1 1 3 3
-:gutter: 3
-
-:::{grid-item-card} ![](_static/icons/grid_research.svg){.ico} For step 1 · Estimate
-:class-card: research
-**What exists:** our estimates of CO₂ from car and public-transport trips by origin hexagon, published for the Helsinki Metropolitan Area and shown for five city regions in the [Mobility Explorer](mapico.md)
-
-**What is missing:** a total by origin counts every trip that starts in a hexagon, including the trips of people who do not live there; an estimate per resident needs the trips that start from home and the number of residents
-
-**What would answer it:** home-based trips separated in the travel-demand data, the population of each area from the [Grid Database](explain/grid-database.md){.explain}, and a tested rule for carrying the estimate from today's neighbours to future residents
-
-**Partner:** a city that is comparing sites for new homes
-:::
-
-:::{grid-item-card} ![](_static/icons/euro_research.svg){.ico} For step 2 · Value
-:class-card: research
-**What exists:** Finland's [unit values](explain/unit-values.md){.explain} per tonne of CO₂ for each year, and the ETS2 arithmetic under [Costs and carbon pricing](economics.md)
-
-**What is missing:** GEMMAT estimates life-cycle CO₂, whereas ETS2 puts a price on the CO₂ of the fuel sold; the two calculations therefore need different parts of the estimate
-
-**What would answer it:** the estimate split into the CO₂ from burning fossil fuel and the other life-cycle stages, with the year in which each tonne is emitted
-
-**Partner:** transport economists who apply the unit values in appraisals
-:::
-
-:::{grid-item-card} ![](_static/icons/bus_research.svg){.ico} For step 3 · Compare
-:class-card: research
-**What exists:** scenarios in which a share of car trips moves to another mode; the MAPICO estimates include no behavioural response ([limits of the MAPICO estimates](mapico.md))
-
-**What is missing:** how many trips near the site a measure would change, and what the measure would cost
-
-**What would answer it:** changes in travel observed after comparable measures, and cost figures from the authority that would pay for the measure
-
-**Partner:** the public-transport authority and the city of the region concerned
-:::
-::::
-
 (what-is-still-open)=
 ## What is still open
 
@@ -159,8 +73,20 @@ The unit value is a value used in an appraisal, and no resident pays it. What re
 - {octicon}`law` **Who would use the number.** Whether the estimate should inform the choice of site, the conditions of a plan or a payment by the developer is a decision for planners and lawmakers. I have not examined the legal basis for any of these uses.
 - {octicon}`search` **Earlier work.** I have checked the sources listed on this page. A study or a rule that already does what the plan describes may exist outside them.
 
+(plan-more)=
+## More on the plan
+
+```{toctree}
+:maxdepth: 1
+
+What already exists <plan/prior-work>
+What each step needs <plan/step-needs>
+Who could use the estimate <plan/business-model>
+My first version <plan/first-version>
+```
+
 {.fine}
-Sources: Mun et al. 2009; Shankari et al. 2014; Brändle 2021; de Montjoye et al. 2013; UNFCCC, Alipay Ant Forest; Hu et al. 2025; Fawcett 2010; Parag and Fawcett 2014; Groom and Venmans 2023 (read through the summary on the authors' institute page); Austin et al. 2020; McLaren et al. 2019; Regulation (EU) 2024/3012; Center for Transit-Oriented Development and CNT 2006; CNT, H+T Index FAQ; Kirschen 2016; Directive (EU) 2024/1275; Commission Delegated Regulation C(2025) 8723; Dodd, Donatello and Cordella 2020; Construction Act 751/2023; Decree 1027/2024; Heinonen et al. 2013; Ottelin, Heinonen and Junnila 2015; Metsäranta et al. 2024; Dey, Marín-Flores and Tenkanen 2026. [References](references.md).
+Sources: Decree 1027/2024; Metsäranta et al. 2024; Dey, Marín-Flores and Tenkanen 2026; Heinonen et al. 2013; Ottelin, Heinonen and Junnila 2015. The sources for earlier work are on [What already exists](plan/prior-work.md). [References](references.md).
 
 {.next}
-Next: [where a policy cuts emissions, who pays and which alternatives people have](goal.md).
+Next: [What already exists, part by part](plan/prior-work.md)

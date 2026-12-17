@@ -237,6 +237,7 @@ Why it matters <motivation>
 The data problem <problem>
 Finland so far <finland>
 Costs and carbon pricing <economics>
+Why price transport emissions <pricing/index>
 The models <models>
 Winter and summer <seasons>
 Data in a nutshell <data>

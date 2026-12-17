@@ -205,3 +205,34 @@ p.op { font-weight: 700; border-left: 5px solid var(--l-fact); padding: .2em 0 .
   table.stack-sm td:nth-child(3) { color: var(--c-res); }
   table.stack-sm td:nth-child(3)::before { content: "For my plan: "; font-weight: 700; }
 }
+
+/* Transport pricing pages (Claude, 17 Dec 2026): Finland–Sweden comparison and timeline */
+.cmp-wrap { overflow-x: auto; margin: .6em 0 1.2em; }
+table.cmp { width: 100%; border-collapse: collapse; font-size: .92em; }
+table.cmp caption { caption-side: bottom; text-align: left; font-size: .85em; color: var(--color-foreground-muted); padding-top: .4em; }
+table.cmp th, table.cmp td { border-bottom: 1px solid var(--color-background-border); padding: .5em .5em; vertical-align: top; text-align: left; }
+table.cmp thead th { font-weight: 700; }
+table.cmp tbody th { font-weight: 700; white-space: nowrap; }
+table.cmp tbody th span { display: inline-block; vertical-align: middle; white-space: normal; max-width: 8.5em; }
+svg.fig.cmp-ico { display: inline-block; width: 40px; height: 28px; vertical-align: middle; margin-right: .35em; }
+@media (max-width: 600px) {
+  table.cmp, table.cmp tbody, table.cmp tr, table.cmp th, table.cmp td { display: block; width: auto; }
+  table.cmp thead { position: absolute; left: -9999px; }
+  table.cmp tr { padding: .5em 0; border-bottom: 1px solid var(--color-background-border); }
+  table.cmp tbody th, table.cmp td { border: 0; padding: .15em 0; }
+  table.cmp tbody th span { max-width: none; }
+  table.cmp td::before { content: attr(data-c) ": "; font-weight: 700; color: var(--site-green); }
+}
+@media (max-width: 600px) {
+  .cmp-timeline .table-wrapper { overflow: visible; }
+  .cmp-timeline table.docutils, .cmp-timeline table.docutils tbody, .cmp-timeline table.docutils tr, .cmp-timeline table.docutils td { display: block; width: auto; }
+  .cmp-timeline table.docutils thead { position: absolute; left: -9999px; }
+  .cmp-timeline table.docutils tr { padding: .55em 0; border-bottom: 1px solid var(--color-background-border); }
+  .cmp-timeline table.docutils td { border: 0; padding: .1em .3em; }
+  .cmp-timeline table.docutils td:nth-child(1) { font-weight: 700; }
+  .cmp-timeline table.docutils td:nth-child(2)::before { content: "Finland: "; font-weight: 700; color: var(--site-green); }
+  .cmp-timeline table.docutils td:nth-child(3)::before { content: "Sweden: "; font-weight: 700; color: var(--site-green); }
+  .cmp-timeline table.docutils td:nth-child(4) { font-size: .85em; }
+  .cmp-timeline table.docutils td:nth-child(4)::before { content: "Source: "; font-weight: 700; }
+  .cmp-timeline table.docutils td:empty, .cmp-timeline table.docutils td:has(> p:only-child:empty) { display: none; }
+}

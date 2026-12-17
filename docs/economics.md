@@ -178,10 +178,10 @@ The speed-limit appraisal uses the change in tonnes of CO₂ on the selected roa
 
 Before tonnes of CO₂ can be valued, they have to be estimated. Finland’s inventory estimates fuel use and emissions for past years, and scenario models estimate how both could change under a proposed policy. Neither gives the fuel that a household buys, which the household example needs. Our [MAPICO](mapico.md) research estimates life-cycle CO₂ for trips between small areas, and it does not give household fuel purchases either.
 
-So the three tools share one requirement. Value, price and choice can only be worked out for the people affected when the tonnes are known by road, by household and by measure. The next pages follow that estimate: how Finland’s models produce the tonnes, and how MAPICO places them trip by trip.
+The speed-limit appraisal and the comparison of measures need an estimate of the tonnes each option would avoid, whereas the household calculation needs the litres bought and the change in price per litre. The next pages explain why road charges and carbon prices use different information, and why choosing a housing site calls for a separate emissions estimate.
 
 {.fine}
 Sources: Dupuit 1844; Pigou 1920; Coase 1960; Dales 1968; Nordhaus 1992; Goodwin et al. 2004; Stern 2006; Schroten et al. 2019; Nylund et al. 2015; Metsäranta et al. 2020, 2024; Halsnæs et al. 2001; Harju et al. 2022; Aittoniemi et al. 2023; Malin et al. 2023; ITF 2023; United Nations 2015; World Bank, Carbon Pricing Dashboard; European Commission 2026. 2.3 kg CO₂ per litre of petrol is a general figure from fuel chemistry. [References](references.md).
 
 {.next}
-Next: [how Finland estimates fuel use and emissions under current and proposed policies](models.md).
+Next: [Why price transport emissions? A short history](pricing/index.md)

@@ -2,7 +2,7 @@
 # How Finland estimates and projects transport emissions
 
 {.msg}
-The [speed-limit appraisal](economics.md) estimated how much less CO₂ cars and vans would emit on the selected roads under a lower limit. The national inventory and the scenario models answer two other questions. The inventory estimates how much fuel road vehicles used and how much they emitted in past years, whereas scenario models estimate how fuel use and emissions could change under proposed policies. Road transport accounted for 95% of the emissions of domestic transport in 2024 ([Statistics Finland 2026, printed p. 106](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=107)), so the examples here focus on road transport. For the inventory, Statistics Finland uses vehicle activity, fuel-sales statistics and emission factors.
+The [pricing pages](pricing/index.md) ended by asking how much road transport emits. The national inventory and the scenario models answer that question in two ways. The inventory estimates how much fuel road vehicles used and how much they emitted in past years, whereas scenario models estimate how fuel use and emissions could change under proposed policies. Road transport accounted for 95% of the emissions of domestic transport in 2024 ([Statistics Finland 2026, printed p. 106](https://unfccc.int/sites/default/files/resource/FI_NID_UNFCCC_BTR2_2024_2026-04-15.pdf#page=107)), so the examples here focus on road transport. For the inventory, Statistics Finland uses vehicle activity, fuel-sales statistics and emission factors.
 
 (counting-from-kilometres-to-tonnes)=
 ## Estimating past emissions: from kilometres to tonnes
